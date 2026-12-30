@@ -14,7 +14,6 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function pad(n) { return String(n).padStart(2, '0'); }
   function asset(path) { return BASE + path; }
 
   var root = document.documentElement;
@@ -135,7 +134,6 @@
   var iconSearch = $('#icon-search');
   var iconClear = $('#icon-clear');
   var iconEmpty = $('#icon-empty');
-  var iconCount = $('#icon-count');
   var sizeControl = $('#size-control');
   var iconState = { query: '', category: 'all', size: 24, results: [] };
 
@@ -175,8 +173,6 @@
       '</article>';
     }).join('');
 
-    var total = ICON_DATA.icons.length;
-    iconCount.textContent = results.length === total ? 'showing all ' + total : 'showing ' + results.length + ' of ' + total;
     var none = results.length === 0;
     iconEmpty.hidden = !none;
     iconGrid.hidden = none;
@@ -316,17 +312,13 @@
   var iconGlyph = $('#icon-preview-glyph');
   var iconSizeRange = $('#icon-size-range');
   var iconSizeValue = $('#icon-size-value');
-  var iconCrumb = $('#dlg-icon-crumb');
-  var iconCat = $('#dlg-icon-category');
   var iconNameEl = $('#dlg-icon-name');
-  var iconTags = $('#dlg-icon-tags');
   var iconCodeEl = $('#dlg-icon-code');
   var iconCopyBtn = $('#dlg-icon-copy');
   var iconCodeCopyBtn = $('#dlg-icon-code-copy');
   var iconDownload = $('#dlg-icon-download');
   var iconPrevBtn = $('#dlg-icon-prev');
   var iconNextBtn = $('#dlg-icon-next');
-  var iconCountEl = $('#dlg-icon-count');
   var iconTabs = $$('[data-icon-tab]');
   var iconDetail = { name: null, tab: 'svg', size: 88, surface: 'night', inkId: 'paper', ink: '#F4F1EA' };
 
@@ -406,10 +398,7 @@
     var icon = iconByName.get(iconDetail.name);
     if (!icon) return;
 
-    iconCrumb.textContent = icon.name;
-    iconCat.textContent = catLabel(icon.category) + ' \u00B7 ' + ICON_DATA.grid + 'px grid \u00B7 ' + ICON_DATA.stroke + ' stroke';
     iconNameEl.textContent = icon.name;
-    iconTags.textContent = (icon.tags || []).length ? icon.tags.join(' \u00B7 ') : catLabel(icon.category);
 
     iconPreview.dataset.surface = iconDetail.surface;
     iconGlyph.style.color = iconDetail.ink;
@@ -431,7 +420,6 @@
 
     var nav = iconNav();
     var idx = nav.findIndex(function (i) { return i.name === icon.name; });
-    iconCountEl.textContent = pad(idx + 1) + ' / ' + pad(nav.length);
     var prev = nav[idx - 1];
     var next = nav[idx + 1];
     setBtn(iconPrevBtn, prev ? uiIcon('arrow-left') + '<span>' + esc(prev.name) + '</span>' : uiIcon('arrow-left') + '<span>prev</span>');
@@ -511,17 +499,11 @@
           '<span class="art-stage"><span class="art-mount" aria-hidden="true">' + art.svg + '</span></span>' +
           '<span class="art-card-meta">' +
             '<span>' +
-              '<span class="art-card-index">' + esc(art.index) + '</span>' +
               '<span class="art-card-title">' + esc(art.title) + '</span>' +
               '<span class="art-card-desc">' + esc(art.description) + '</span>' +
             '</span>' +
-            '<span class="art-card-arrow" aria-hidden="true">' + uiIcon('arrow-up-right') + '</span>' +
           '</span>' +
         '</button>' +
-        '<footer class="art-card-foot">' +
-          '<span class="art-card-tags" title="' + esc((art.tags || []).join(' \u00B7 ')) + '">' + esc((art.tags || []).join(' \u00B7 ')) + '</span>' +
-          '<button class="art-card-copy" type="button" data-copy-art="' + esc(art.name) + '" aria-label="copy ' + esc(art.title) + ' svg">' + uiIcon('copy') + '<span>copy</span></button>' +
-        '</footer>' +
       '</article>';
     }).join('');
   }
@@ -535,39 +517,32 @@
     try { localStorage.setItem('bomba-art-surface', gallerySurface); } catch (err) {}
   });
 
-  function copyArtworkSvg(name, btn, isDialog) {
+  function copyArtworkSvg(name, btn) {
     var art = artByName.get(name);
     if (!art) return;
     copyText(art.svg).then(function (ok) {
       if (!ok) { toast('copy failed \u2014 open the artwork and copy the source'); return; }
       toast('copied ' + art.title + ' svg');
-      if (isDialog) flashCopied(btn, 'copied');
-      else if (btn) flashIconOnly(btn);
+      flashCopied(btn, 'copied');
     });
   }
 
   artGrid.addEventListener('click', function (e) {
     var openBtn = e.target.closest('[data-open-art]');
-    if (openBtn) { navigateTo('#artwork/' + openBtn.dataset.openArt); return; }
-    var copyBtn = e.target.closest('[data-copy-art]');
-    if (copyBtn) copyArtworkSvg(copyBtn.dataset.copyArt, copyBtn, false);
+    if (openBtn) navigateTo('#artwork/' + openBtn.dataset.openArt);
   });
 
   /* ── artwork dialog ────────────────────────────────────────── */
   var artDialog = $('#art-dialog');
   var artPreview = $('#art-preview');
   var artMount = $('#art-preview-mount');
-  var artCrumb = $('#dlg-art-crumb');
-  var artIndexEl = $('#dlg-art-index');
   var artTitleEl = $('#dlg-art-title');
   var artDescEl = $('#dlg-art-desc');
-  var artTagsEl = $('#dlg-art-tags');
   var artCodeEl = $('#dlg-art-code');
   var artCopyBtn = $('#dlg-art-copy');
   var artDownload = $('#dlg-art-download');
   var artPrevBtn = $('#dlg-art-prev');
   var artNextBtn = $('#dlg-art-next');
-  var artCountEl = $('#dlg-art-count');
   var artDetail = { name: null, surface: 'night' };
 
   var ART_SURFACES = [
@@ -590,13 +565,9 @@
     var art = artByName.get(artDetail.name);
     if (!art) return;
     var idx = ART_DATA.artworks.indexOf(art);
-    var total = ART_DATA.artworks.length;
 
-    artCrumb.textContent = art.index;
-    artIndexEl.textContent = 'artwork ' + art.index + ' / ' + pad(total);
     artTitleEl.textContent = art.title;
     artDescEl.textContent = art.description;
-    artTagsEl.textContent = (art.tags || []).join(' \u00B7 ');
 
     artPreview.dataset.surface = artDetail.surface;
     if (artMount.dataset.art !== art.name) {
@@ -611,7 +582,6 @@
     artDownload.href = asset('artworks/' + art.name + '.svg');
     artDownload.setAttribute('download', art.name + '.svg');
 
-    artCountEl.textContent = pad(idx + 1) + ' / ' + pad(total);
     var prev = ART_DATA.artworks[idx - 1];
     var next = ART_DATA.artworks[idx + 1];
     setBtn(artPrevBtn, prev ? uiIcon('arrow-left') + '<span>' + esc(prev.title) + '</span>' : uiIcon('arrow-left') + '<span>prev</span>');
@@ -644,7 +614,7 @@
     var grid = $('.dlg-grid', artDialog);
     if (grid) grid.scrollTop = 0;
   }
-  artCopyBtn.addEventListener('click', function () { copyArtworkSvg(artDetail.name, artCopyBtn, true); });
+  artCopyBtn.addEventListener('click', function () { copyArtworkSvg(artDetail.name, artCopyBtn); });
   artPrevBtn.addEventListener('click', function () { stepArt(-1); });
   artNextBtn.addEventListener('click', function () { stepArt(1); });
 

@@ -22,7 +22,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
     <header class="section-header">
       <h2 class="section-title" id="icons-title">icons</h2>
     </header>
-    <p class="section-lede">24px grid, 1.75 stroke, round caps, currentColor. filled dots are the only fills. search by name or tag, click to inspect, copy svg or jsx.</p>
+    <p class="section-lede">24px grid, 1.75 stroke, round caps, currentColor.</p>
 
     <div class="icon-toolbar">
       <div class="toolbar-row">
@@ -45,7 +45,6 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
       </div>
       <div class="filter-row">
         <div class="filters" id="icon-chips" role="group" aria-label="filter by category"></div>
-        <span class="result-note" id="icon-count" aria-live="polite">showing all 63</span>
       </div>
     </div>
 
@@ -63,7 +62,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
     <header class="section-header">
       <h2 class="section-title" id="artworks-title">artworks</h2>
     </header>
-    <p class="section-lede">six 400 × 400 inline scenes built from bezels, screens, keys and small desk props. transparent canvas, two-stop metal and screen ramps, ids prefixed per scene.</p>
+    <p class="section-lede">400 × 400 transparent inline scenes.</p>
 
     <div class="art-controls">
       <span class="control-label" id="surface-label">surface</span>
@@ -83,59 +82,30 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
     <header class="section-header">
       <h2 class="section-title" id="usage-title">usage</h2>
     </header>
-    <p class="section-lede">every icon and artwork is a standalone svg. copy one from the gallery, inline it, or load it straight from the manifest.</p>
+    <p class="section-lede">standalone svg files. inline them, reference them, or copy a snippet.</p>
 
     <div class="usage-grid">
       <div class="usage-notes">
         <ol class="steps">
           <li>
-            <span class="step-no">01</span>
             <div>
               <h3>copy</h3>
               <p>open an icon or artwork and copy svg, or jsx for icons. jsx keeps camelCase attributes and is ready for react or vue. tint an icon by setting <code>color</code> on a parent.</p>
             </div>
           </li>
           <li>
-            <span class="step-no">02</span>
             <div>
               <h3>reference</h3>
               <p>load <code>icons/&lt;name&gt;.svg</code> or <code>artworks/&lt;name&gt;.svg</code> from a bundler, cdn or <code>&lt;img&gt;</code>. icons ship at 24 × 24; override size in css when needed.</p>
             </div>
           </li>
           <li>
-            <span class="step-no">03</span>
             <div>
               <h3>extend</h3>
-              <p>drop a new svg into <code>icons/</code> or <code>artworks/</code>, add its entry in <code>sources/</code>, then run the scripts below.</p>
+              <p>drop a new svg into <code>icons/</code> or <code>artworks/</code>, add its entry in <code>sources/</code>, then run <code>npm run verify</code>.</p>
             </div>
           </li>
         </ol>
-
-        <div class="spec">
-          <div class="spec-col">
-            <p class="spec-title">icons</p>
-            <ul>
-              <li>24 × 24 viewBox</li>
-              <li>1.75 stroke, round caps</li>
-              <li>currentColor, no hex</li>
-              <li>dots are the only fills</li>
-            </ul>
-          </div>
-          <div class="spec-col">
-            <p class="spec-title">artworks</p>
-            <ul>
-              <li>400 × 400 viewBox</li>
-              <li>transparent canvas</li>
-              <li>two-stop ramps, prefixed ids</li>
-              <li>no filters, rasters or fonts</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="script-strip">
-          <span><code>npm run build</code> rebuilds data/</span>
-          <span><code>npm run check</code> validates svgs</span>
-        </div>
       </div>
 
       <div class="code-card">
@@ -144,7 +114,6 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
             <button class="code-tab" type="button" role="tab" data-code-tab="html" aria-selected="true">html</button>
             <button class="code-tab" type="button" role="tab" data-code-tab="jsx" aria-selected="false">jsx</button>
             <button class="code-tab" type="button" role="tab" data-code-tab="artwork" aria-selected="false">artwork</button>
-            <button class="code-tab" type="button" role="tab" data-code-tab="manifest" aria-selected="false">manifest</button>
           </div>
           <button class="code-copy" type="button" id="usage-copy"></button>
         </div>
@@ -183,22 +152,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
     <span class="t">&lt;/defs&gt;</span>
     <span class="c">&lt;!-- desk, devices, screen ui, accessories --&gt;</span>
   <span class="t">&lt;/svg&gt;</span>
-<span class="t">&lt;/figure&gt;</span></code><code data-code-panel="manifest" hidden><span class="c">// data/icons.json</span>
-{
-  <span class="a">"name"</span>: <span class="s">"bomba-icons"</span>,
-  <span class="a">"grid"</span>: <span class="n">24</span>,
-  <span class="a">"stroke"</span>: <span class="n">1.75</span>,
-  <span class="a">"count"</span>: <span class="n">63</span>,
-  <span class="a">"categories"</span>: [{ <span class="a">"id"</span>: <span class="s">"interface"</span>, <span class="a">"label"</span>: <span class="s">"interface"</span>, <span class="a">"blurb"</span>: <span class="s">"…"</span> }],
-  <span class="a">"icons"</span>: [
-    {
-      <span class="a">"name"</span>: <span class="s">"search"</span>,
-      <span class="a">"category"</span>: <span class="s">"interface"</span>,
-      <span class="a">"tags"</span>: [<span class="s">"find"</span>, <span class="s">"magnifier"</span>, <span class="s">"query"</span>, <span class="s">"lookup"</span>],
-      <span class="a">"svg"</span>: <span class="s">"&lt;svg xmlns=…&gt;…&lt;/svg&gt;"</span>
-    }
-  ]
-}</code></pre>
+<span class="t">&lt;/figure&gt;</span></code></pre>
       </div>
     </div>
   </div>
