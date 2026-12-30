@@ -218,6 +218,131 @@ flutter:
             <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
           </div>
         </div>
+        <div class="framework-card">
+          <h4>plain html / css</h4>
+          <p>reference a file with <code>&lt;img&gt;</code>, inline it to tint with <code>color</code>, or mask it for a tintable css-only icon. no javascript needed.</p>
+          <div class="snippet">
+            <pre><code>.icon-search {
+  width: 24px; height: 24px;
+  background: currentColor;
+  mask: url("icons/search.svg") center / contain no-repeat;
+}</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>vanilla js / typescript</h4>
+          <p>fetch a file and inject it, or import it raw through a bundler with <code>?raw</code>. typescript uses the same imports with vite/client types.</p>
+          <div class="snippet">
+            <pre><code>const svg = await (await fetch('icons/search.svg')).text();
+document.querySelector('#search-slot').innerHTML = svg;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>web components / lit</h4>
+          <p>define one <code>&lt;bomba-icon&gt;</code> custom element that loads an icon by name, then use the same tag everywhere — lit, vue, angular, svelte, astro and htmx fragments included.</p>
+          <div class="snippet">
+            <pre><code>&lt;bomba-icon data-name="search" data-size="32"&gt;&lt;/bomba-icon&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>htmx</h4>
+          <p>no icon javascript at all: your server returns a fragment containing the inline svg and htmx swaps it in, on load or on click. any backend can serve the fragment.</p>
+          <div class="snippet">
+            <pre><code>&lt;span hx-get="/icons/search"
+      hx-trigger="load" hx-swap="innerHTML"&gt;&lt;/span&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>alpine.js</h4>
+          <p>fetch the file into alpine data and render it with <code>x-html</code>, or inline the svg and drive tint and visibility from alpine state.</p>
+          <div class="snippet">
+            <pre><code>&lt;div x-data="{ icon: '' }"
+     x-init="fetch('icons/search.svg').then(r =&gt; r.text()).then(h =&gt; icon = h)"&gt;
+  &lt;template x-if="icon"&gt;&lt;span x-html="icon"&gt;&lt;/span&gt;&lt;/template&gt;
+&lt;/div&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>vue / nuxt</h4>
+          <p>import the raw file through vite and render it with <code>v-html</code>, then size and tint with css. wrap it once in a local component for reuse. nuxt works the same way.</p>
+          <div class="snippet">
+            <pre><code>import searchSvg from
+  'bomba-icons/icons/search.svg?raw';
+
+&lt;span class="bomba-icon" v-html="searchSvg"&gt;&lt;/span&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>svelte / sveltekit</h4>
+          <p>the same raw import with <code>{@html}</code>, or paste the inline svg straight into a <code>.svelte</code> file. sveltekit inherits the pattern.</p>
+          <div class="snippet">
+            <pre><code>import searchSvg from
+  'bomba-icons/icons/search.svg?raw';
+
+&lt;span class="bomba-icon"&gt;{@html searchSvg}&lt;/span&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>angular</h4>
+          <p>paste the inline svg into a standalone component template — angular accepts svg elements and attributes natively. or load files with <code>HttpClient</code> and <code>[innerHTML]</code> for trusted local files only.</p>
+          <div class="snippet">
+            <pre><code>@Component({
+  selector: 'app-search-icon',
+  standalone: true,
+  template: `&lt;svg width="32" height="32" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="1.75"
+    stroke-linecap="round" stroke-linejoin="round"&gt;
+    &lt;circle cx="10.5" cy="10.5" r="6.5"/&gt;
+    &lt;path d="M15.3 15.3l5.2 5.2"/&gt;&lt;/svg&gt;`,
+})</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>solid / preact / qwik</h4>
+          <p>the jsx markup copies over as-is with kebab-case svg attributes. wrap it per framework — a plain function in solid and preact, a <code>component$</code> in qwik.</p>
+          <div class="snippet">
+            <pre><code>export const Search = (props) =&gt; (
+  &lt;svg viewBox="0 0 24 24" width={props.size ?? 24} height={props.size ?? 24}
+    fill="none" stroke="currentColor" stroke-width="1.75"
+    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
+    &lt;circle cx="10.5" cy="10.5" r="6.5" /&gt;
+    &lt;path d="M15.3 15.3l5.2 5.2" /&gt;
+  &lt;/svg&gt;
+);</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>astro</h4>
+          <p>inline svg works directly in <code>.astro</code> templates. to reuse shipped files, import one raw and inject it with <code>set:html</code>.</p>
+          <div class="snippet">
+            <pre><code>---
+import searchSvg from
+  'bomba-icons/icons/search.svg?raw';
+---
+&lt;Fragment set:html={searchSvg} /&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>server templates</h4>
+          <p>any backend that can include a text file can return the inline svg: php, python, ruby, go, elixir, java, asp.net and node templating all work the same way.</p>
+          <div class="snippet">
+            <pre><code>{% raw %}php:     &lt;?= file_get_contents('icons/search.svg') ?&gt;
+python:  {% include "icons/search.svg" %}
+ruby:    &lt;%= File.read("icons/search.svg").html_safe %&gt;
+go:      {{ template "search.svg" . }}{% endraw %}</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
       </div>
     </div>
   </div>

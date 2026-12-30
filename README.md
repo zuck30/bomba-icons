@@ -130,6 +130,8 @@ or inline it and tint it with `color` on a parent:
 
 icons ship with `width="24"` and `height="24"`. artworks use `viewBox="0 0 400 400"` with `preserveAspectRatio="xMidYMid slice"`.
 
+react, react native and flutter ship generated bundles or helpers below. every other frontend stack uses the plain svg files directly — inlined, fetched, imported raw, or included by the server — because svg is just text and the files already ship in the npm package under `icons/`. that covers plain html, css and vanilla javascript/typescript, web components and lit, htmx, alpine.js, vue/nuxt, svelte/sveltekit, angular, solidjs, preact, qwik, astro, and server-rendered templates in php, python, ruby, go, elixir, java, asp.net and node.
+
 ### react / next.js
 
 install from npm, then import components by name. `package.json` points `main` at the generated react bundle in `framework/react/`, so plain react and next.js both resolve it. the components are plain functions, so they work in next.js server components with no `"use client"` needed:
@@ -183,6 +185,190 @@ SvgPicture.asset(
 ```
 
 or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color.
+
+### plain html, css and vanilla javascript / typescript
+
+inline the svg for tinting, or reference it with `<img>`. for a tintable css-only icon, use the file as a mask over `currentColor`:
+
+```css
+.icon-search {
+  width: 24px;
+  height: 24px;
+  background: currentColor;
+  mask: url("icons/search.svg") center / contain no-repeat;
+}
+```
+
+in vanilla javascript (typescript is the same with vite/client types for `?raw` imports), fetch a file and inject it, or import it raw through a bundler:
+
+```js
+const svg = await (await fetch('icons/search.svg')).text();
+document.querySelector('#search-slot').innerHTML = svg;
+// or, with a bundler:
+import searchSvg from 'bomba-icons/icons/search.svg?raw';
+```
+
+jquery can do the same with `$('#search-slot').load('icons/search.svg')`.
+
+### web components and lit
+
+define one framework-agnostic custom element that loads an icon by name, then use the same tag in plain html, lit, vue, angular, svelte, astro, htmx fragments and anywhere else custom elements upgrade:
+
+```html
+<bomba-icon data-name="search" data-size="32"></bomba-icon>
+```
+
+```js
+class BombaIcon extends HTMLElement {
+  async connectedCallback() {
+    const name = this.dataset.name || 'search';
+    const size = this.dataset.size || '24';
+    const svg = await (await fetch(`icons/${name}.svg`)).text();
+    this.innerHTML = svg;
+    const root = this.querySelector('svg');
+    root?.setAttribute('width', size);
+    root?.setAttribute('height', size);
+  }
+}
+customElements.define('bomba-icon', BombaIcon);
+```
+
+in lit, a `<bomba-icon>` tag works as-is inside a template, or return the inline svg directly from `render()` for a typed lit component.
+
+### htmx
+
+htmx needs no icon javascript at all: the server returns a small html fragment containing the inline svg, and htmx swaps it in. any backend can serve that fragment — read the svg file and return it as `text/html`, or include it from a template (see server-rendered templates below).
+
+load one on page load:
+
+```html
+<span hx-get="/fragments/search-icon" hx-trigger="load" hx-swap="innerHTML"></span>
+```
+
+or swap a button for the icon on click:
+
+```html
+<button hx-get="/fragments/search-icon" hx-trigger="click" hx-swap="outerHTML">
+  <span>search</span>
+</button>
+```
+
+because the swapped svg is inline, it tints with css `color` like any other inline icon, and the same fragment can be swapped into many targets.
+
+### alpine.js
+
+inline the svg and drive visibility or tint from alpine state, or fetch a file into alpine data:
+
+```html
+<div x-data="{ icon: '' }" x-init="fetch('icons/search.svg').then(r => r.text()).then(h => icon = h)">
+  <template x-if="icon"><span x-html="icon"></span></template>
+</div>
+```
+
+### vue / nuxt
+
+import the raw svg through vite (nuxt is vite-based, so the same code works there) and render it with `v-html`, then size and tint it with css. for reuse, wrap this in one local `bomba-icon.vue` component that takes the raw string as a prop:
+
+```vue
+<script setup>
+import searchSvg from 'bomba-icons/icons/search.svg?raw';
+</script>
+
+<template>
+  <span class="bomba-icon" v-html="searchSvg"></span>
+</template>
+
+<style scoped>
+.bomba-icon { color: inherit; }
+.bomba-icon :deep(svg) { width: 32px; height: 32px; }
+</style>
+```
+
+pasting the inline svg straight into a `.vue` template works too.
+
+### svelte / sveltekit
+
+the vite `?raw` import works the same way with `{@html}`, and sveltekit inherits it:
+
+```svelte
+<script>
+  import searchSvg from 'bomba-icons/icons/search.svg?raw';
+</script>
+
+<span class="bomba-icon">{@html searchSvg}</span>
+
+<style>
+  .bomba-icon :global(svg) { width: 32px; height: 32px; }
+</style>
+```
+
+pasting the inline svg straight into a `.svelte` file works too, with `export let size` props if you need a configurable wrapper.
+
+### angular
+
+paste the inline svg into a component template — angular templates accept svg elements and attributes natively:
+
+```ts
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-search-icon',
+  standalone: true,
+  template: `<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3l5.2 5.2"/></svg>`,
+})
+export class SearchIconComponent {}
+```
+
+loading svg files at runtime with `[innerHTML]` also works, but only bypass sanitization for trusted local files:
+
+```ts
+this.http.get('assets/icons/search.svg', { responseType: 'text' }).subscribe((svg) => {
+  this.icon = this.sanitizer.bypassSecurityTrustHtml(svg);
+});
+```
+
+### solidjs, preact and qwik
+
+the jsx markup copies over as-is. solidjs and preact take the kebab-case svg attributes from the files, and qwik takes the same markup inside a `component$`:
+
+```jsx
+export const Search = (props) => (
+  <svg viewBox="0 0 24 24" width={props.size ?? 24} height={props.size ?? 24} fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="10.5" cy="10.5" r="6.5" />
+    <path d="M15.3 15.3l5.2 5.2" />
+  </svg>
+);
+```
+
+### astro
+
+astro templates accept inline svg directly. to reuse the shipped files, import one raw and inject it:
+
+```astro
+---
+import searchSvg from 'bomba-icons/icons/search.svg?raw';
+---
+<Fragment set:html={searchSvg} />
+```
+
+react, vue and svelte islands inside astro can use their own patterns above.
+
+### server-rendered templates
+
+any backend that can read or include a text file can return the inline svg — php, python, ruby, go, elixir, java, asp.net and node templating all work the same way. make one partial or helper per icon name, include the file, and tint the result with css `color`. typical includes:
+
+| backend | inline include |
+| --- | --- |
+| php / blade / twig | `<?= file_get_contents(__DIR__ . '/icons/search.svg') ?>` |
+| python / jinja2 / django | `{% include "icons/search.svg" %}` |
+| ruby / erb / rails | `<%= File.read(Rails.root.join('icons/search.svg')).html_safe %>` |
+| go `html/template` | `{{ template "search.svg" . }}` with the file parsed as a named template |
+| elixir / phoenix heex | `raw(File.read!("icons/search.svg"))` |
+| java / thymeleaf / jsp | `<jsp:include page="/icons/search.svg" />` |
+| asp.net razor / blazor | a `Search.cshtml` partial (or blazor component) containing the inline svg |
+| node / ejs / nunjucks / pug | `<%- include('../icons/search.svg') %>` |
+
+only mark the result as safe html (`html_safe`, `raw`, `<%-`) for these trusted local files, never for user-supplied svg.
 
 ## gallery
 
