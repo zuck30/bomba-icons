@@ -57,7 +57,7 @@
         "clipboard",
         "paste"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <rect x=\"8.5\" y=\"8.5\" width=\"11.5\" height=\"11.5\" rx=\"2.6\"/><path d=\"M5.5 15.5A2.5 2.5 0 0 1 4 13.2V6.5A2.5 2.5 0 0 1 6.5 4h6.7a2.5 2.5 0 0 1 2.3 1.5\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <rect x=\"8.5\" y=\"8.5\" width=\"11.5\" height=\"11.5\" rx=\"2.6\"/>\n  <path d=\"M6.5 4h6.5a2.5 2.5 0 0 1 2.5 2.5V8\"/>\n  <path d=\"M4 6.5A2.5 2.5 0 0 1 6.5 4M4 6.5v6.7a2.5 2.5 0 0 0 2.5 2.5H8\"/>\n</svg>"
     },
     {
       "name": "cursor",
@@ -145,7 +145,7 @@
         "query",
         "lookup"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.3 15.3l5.2 5.2\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <circle cx=\"11\" cy=\"11\" r=\"6.8\"/>\n  <path d=\"M15.9 15.9l4.7 4.7\"/>\n</svg>"
     },
     {
       "name": "sidebar",
@@ -343,7 +343,7 @@
         "doc",
         "text"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M6.5 3.5h7l5 5v10a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z\"/><path d=\"M13.5 3.5v5h5\"/><path d=\"M8.5 13.5h7M8.5 17h4.5\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M6.5 3.5h7l5 5v10a2 2 0 0 1-2 2h-10a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2z\"/>\n  <path d=\"M13.5 3.5v5h5z\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M13.5 3.5v5h5\"/>\n  <path d=\"M8.5 13.5h7M8.5 17h4.5\"/>\n</svg>"
     },
     {
       "name": "file-code",
@@ -365,7 +365,7 @@
         "group",
         "archive"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M3.5 7.5A2.5 2.5 0 0 1 6 5h3.2a2 2 0 0 1 1.5.7l1.1 1.3H18a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 18 19H6a2.5 2.5 0 0 1-2.5-2.5v-9z\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M3.5 7A2.5 2.5 0 0 1 6 5h3.2a2 2 0 0 1 1.5.7l1.1 1.3H18a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 18 19H6a2.5 2.5 0 0 1-2.5-2.5v-9z\"/>\n  <path d=\"M3.5 9.2V7.5A2.5 2.5 0 0 1 6 5h3.2a2 2 0 0 1 1.5.7l1.1 1.3v2.5z\" fill=\"currentColor\" stroke=\"none\"/>\n  <path d=\"M6 12.3h12\"/>\n</svg>"
     },
     {
       "name": "git-branch",
@@ -453,7 +453,7 @@
         "buy",
         "order"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M3 3.5h2l2.5 11.2a1.9 1.9 0 0 0 1.9 1.5h8.7a1.9 1.9 0 0 0 1.9-1.5l1.5-6.7H5.8\"/><circle cx=\"9.6\" cy=\"19.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17.3\" cy=\"19.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M3 3.5h2l2.5 11.2a1.9 1.9 0 0 0 1.9 1.5h8.7a1.9 1.9 0 0 0 1.9-1.5l1.5-6.7H5.8\"/>\n  <path d=\"M7.8 13.4h10.8\"/>\n  <circle cx=\"9.6\" cy=\"19.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n  <circle cx=\"17.3\" cy=\"19.8\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
     },
     {
       "name": "chart-bar",
@@ -618,7 +618,7 @@
         "saas",
         "storage"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 0 1 0 9z\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 0 1 0 9z\"/>\n  <path d=\"M5.4 13.6a4.8 4.8 0 0 1 7-5\"/>\n</svg>"
     },
     {
       "name": "cpu",
@@ -651,7 +651,7 @@
         "locale",
         "international"
       ],
-      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.5\"/><path d=\"M3.5 12h17\"/><ellipse cx=\"12\" cy=\"12\" rx=\"3.6\" ry=\"8.5\"/>\n</svg>"
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">\n  <circle cx=\"12\" cy=\"12\" r=\"8.5\"/>\n  <path d=\"M3.5 12h17\"/>\n  <ellipse cx=\"12\" cy=\"12\" rx=\"3.6\" ry=\"8.5\"/>\n  <path d=\"M7.8 5.4a8.5 8.5 0 0 0 0 13.2\"/>\n  <circle cx=\"17.2\" cy=\"8.4\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>\n</svg>"
     },
     {
       "name": "laptop",
