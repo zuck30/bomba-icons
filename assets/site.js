@@ -144,7 +144,7 @@
   if (iconChips) iconChips.innerHTML = chipsHtml;
 
   function filterIcons() {
-    var tokens = iconState.query.toLowerCase().split(/\s+/).filter(Boolean);
+    var tokens = iconState.query.toLowerCase().replace(/&/g, ' and ').split(/\s+/).filter(Boolean);
     return ICON_DATA.icons.filter(function (icon) {
       if (iconState.category !== 'all' && icon.category !== iconState.category) return false;
       if (!tokens.length) return true;
@@ -822,7 +822,7 @@
   );
 
   function renderPalette() {
-    var tokens = paletteInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var tokens = paletteInput.value.trim().toLowerCase().replace(/&/g, ' and ').split(/\s+/).filter(Boolean);
     paletteMatches = paletteCommands.filter(function (cmd) {
       var hay = (cmd.label + ' ' + cmd.kind + ' ' + cmd.terms).toLowerCase();
       return tokens.every(function (t) { return hay.indexOf(t) !== -1; });

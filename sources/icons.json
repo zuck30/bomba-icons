@@ -12,12 +12,12 @@
     },
     {
       "id": "files",
-      "label": "files & code",
+      "label": "files and code",
       "blurb": "docs, repos, shells, data"
     },
     {
       "id": "commerce",
-      "label": "commerce & data",
+      "label": "commerce and data",
       "blurb": "storefronts, payments, charts"
     },
     {
@@ -27,7 +27,7 @@
     },
     {
       "id": "devices",
-      "label": "devices & web",
+      "label": "devices and web",
       "blurb": "screens, network, browsers"
     }
   ],
