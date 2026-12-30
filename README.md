@@ -134,10 +134,10 @@ icons ship with `width="24"` and `height="24"`. artworks use `viewBox="0 0 400 4
 
 ### react / next.js
 
-install straight from github (there is no published npm package yet), then import components by name. `package.json` points `main` at the generated react bundle in `framework/react/`, so plain react and next.js both resolve it. the components are plain functions, so they work in next.js server components with no `"use client"` needed:
+install from npm, then import components by name. `package.json` points `main` at the generated react bundle in `framework/react/`, so plain react and next.js both resolve it. the components are plain functions, so they work in next.js server components with no `"use client"` needed:
 
 ```bash
-npm install github:zuck30/bomba-icons
+npm install bomba-icons
 ```
 
 ```jsx
@@ -147,14 +147,14 @@ import { Search, ArrowRight } from 'bomba-icons';
 <ArrowRight className="icon" />
 ```
 
-props spread onto the underlying svg, so `width`, `height`, `className` and `style` all work. tint with css `color`, since icons use `currentColor`. if you would rather not install from git, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
+props spread onto the underlying svg, so `width`, `height`, `className` and `style` all work. tint with css `color`, since icons use `currentColor`. if you would rather not install from npm, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
 
 ### react native
 
 install `react-native-svg`, then install the icons the same way. the `react-native` field in `package.json` points metro at the generated bundle in `framework/react-native/`:
 
 ```bash
-npm install github:zuck30/bomba-icons react-native-svg
+npm install bomba-icons react-native-svg
 ```
 
 ```jsx
