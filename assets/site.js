@@ -937,6 +937,45 @@
   if (artClear) artClear.innerHTML = uiIcon('x');
   renderThemeBtn();
 
+  /* ── hero typewriter ───────────────────────────────────────── */
+  var heroTyped = $('#hero-typed');
+  if (heroTyped && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var heroPhrases = [
+      'plain svg files, zero setup.',
+      'transparent canvas, sits anywhere.',
+      'tint them with currentColor.',
+      'no runtime, no dependencies.'
+    ];
+    var phraseIdx = 0;
+    var charIdx = 0;
+    var deleting = false;
+    var tick = function () {
+      var phrase = heroPhrases[phraseIdx];
+      if (!deleting) {
+        charIdx++;
+        heroTyped.textContent = phrase.slice(0, charIdx);
+        if (charIdx === phrase.length) {
+          deleting = true;
+          setTimeout(tick, 1800);
+          return;
+        }
+        setTimeout(tick, 48);
+      } else {
+        charIdx--;
+        heroTyped.textContent = phrase.slice(0, charIdx);
+        if (charIdx === 0) {
+          deleting = false;
+          phraseIdx = (phraseIdx + 1) % heroPhrases.length;
+          setTimeout(tick, 350);
+          return;
+        }
+        setTimeout(tick, 24);
+      }
+    };
+    heroTyped.textContent = '';
+    setTimeout(tick, 500);
+  }
+
   renderIcons();
   renderArtGrid();
   renderUsage();
