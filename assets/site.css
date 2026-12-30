@@ -1502,20 +1502,13 @@ code {
   }
 }
 
-/* 4 mac minis flanking the doc: 2 left, 2 right, like the usage desk scene */
-.framework-stage {
-  display: grid;
-  grid-template-columns: 120px minmax(0, 1fr) 120px;
-  gap: var(--spacing-lg);
-  align-items: start;
+/* the exact same desk image as the usage section, static for every button */
+.framework-desk {
+  margin: 0 auto var(--spacing-lg);
+  width: min(760px, 100%);
 }
 
-.framework-minis {
-  display: grid;
-  gap: var(--spacing-md);
-}
-
-.framework-minis img {
+.framework-desk img {
   display: block;
   width: 100%;
   height: auto;
@@ -2940,14 +2933,8 @@ dialog.dialog[open] {
     grid-template-columns: 1fr;
   }
 
-  .framework-stage {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  .framework-minis {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-width: 320px;
-    margin: 0 auto;
+  .framework-desk {
+    width: 100%;
   }
 
   .framework-showcase {
