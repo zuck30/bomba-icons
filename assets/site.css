@@ -326,21 +326,23 @@ h6 {
   font-weight: 600;
   color: var(--nav-ink);
   background: transparent;
-  border: 1px solid transparent;
-  border-radius: var(--radius-md);
-  transition: color var(--transition);
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
+  transition: color var(--transition), border-color var(--transition);
   white-space: nowrap;
   line-height: 1.5;
 }
 
 .nav-item:hover {
   color: var(--y-blue);
+  border-color: var(--y-blue);
   background: transparent;
   text-decoration: none;
 }
 
 .nav-item[aria-current='page'] {
   color: var(--y-blue);
+  border-color: var(--y-blue);
 }
 
 .nav-ico {
@@ -1450,28 +1452,33 @@ code {
   margin-bottom: var(--spacing-lg);
 }
 
+/* same design as the navbar right buttons (⌘K / theme / github): 38px, 2px purple border, 4px radius */
 .framework-tab {
+  height: 38px;
   padding: 8px 14px;
-  font-family: var(--font-mono);
-  font-size: 0.58rem;
+  font-family: var(--font-btn);
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
   text-transform: uppercase;
-  color: var(--text-primary);
+  color: var(--y-purple);
   background: transparent;
-  border: 0;
-  border-radius: 0;
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
 
 .framework-tab:hover {
   color: var(--y-blue);
+  border-color: var(--y-blue);
 }
 
 .framework-tab[aria-selected='true'] {
   color: var(--y-ink);
-  border-color: transparent;
+  border-color: var(--y-blue);
   background: var(--y-blue);
   cursor: default;
 }
