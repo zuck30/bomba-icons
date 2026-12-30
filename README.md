@@ -2,7 +2,7 @@
   <img src="assets/logo.svg" width="160" alt="bomba icons logo">
 </p>
 
-# bomba icons
+# Bomba Icons
 
 [![deploy](https://img.shields.io/badge/deploy-github%20pages-black)](https://github.com/zuck30/bomba-icons/actions/workflows/jekyll.yml)
 [![website](https://img.shields.io/website?url=https%3A%2F%2Fzuck30.github.io%2Fbomba-icons%2F&label=website)](https://zuck30.github.io/bomba-icons/)
@@ -13,11 +13,11 @@
 [![artworks](https://img.shields.io/badge/artworks-23-161616)](data/artworks.json)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 
-hand-drawn stroke icons and layered inline svg scenes for front-end interfaces, as plain svg files with transparent canvases shipped with a static jekyll gallery for browsing, copying, and deep links.
+Hand-drawn stroke icons and layered inline SVG scenes for front-end interfaces, as plain SVG files with transparent canvases shipped with a static Jekyll gallery for browsing, copying, and deep links.
 
-## examples
+## Examples
 
-every stroke icon in the set, rendered as plain files:
+Every stroke icon in the set, rendered as plain files:
 
 <div align="center">
 
@@ -107,17 +107,17 @@ every stroke icon in the set, rendered as plain files:
 
 </div>
 
-all icons and artworks are transparent svg files with no external dependencies.
+All icons and artworks are transparent SVG files with no external dependencies.
 
-## usage
+## Usage
 
-reference an icon as an image:
+Reference an icon as an image:
 
 ```html
 <img src="icons/search.svg" width="24" height="24" alt="">
 ```
 
-or inline it and tint it with `color` on a parent:
+Or inline it and tint it with `color` on a parent:
 
 ```html
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
@@ -128,13 +128,13 @@ or inline it and tint it with `color` on a parent:
 </svg>
 ```
 
-icons ship with `width="24"` and `height="24"`. artworks use `viewBox="0 0 400 400"` with `preserveAspectRatio="xMidYMid slice"`.
+Icons ship with `width="24"` and `height="24"`. Artworks use `viewBox="0 0 400 400"` with `preserveAspectRatio="xMidYMid slice"`.
 
-react, react native and flutter ship generated bundles or helpers below. every other frontend stack uses the plain svg files directly — inlined, fetched, imported raw, or included by the server — because svg is just text and the files already ship in the npm package under `icons/`. that covers plain html, css and vanilla javascript/typescript, web components and lit, htmx, alpine.js, vue/nuxt, svelte/sveltekit, angular, solidjs, preact, qwik, astro, and server-rendered templates in php, python, ruby, go, elixir, java, asp.net and node.
+React, React Native and Flutter ship generated bundles or helpers below. Every other frontend stack uses the plain SVG files directly — inlined, fetched, imported raw, or included by the server — because SVG is just text and the files already ship in the npm package under `icons/`. That covers plain HTML, CSS and vanilla JavaScript/TypeScript, Web Components and Lit, htmx, Alpine.js, Vue/Nuxt, Svelte/SvelteKit, Angular, SolidJS, Preact, Qwik, Astro, and server-rendered templates in PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node.
 
-### react / next.js
+### React / Next.js
 
-install from npm, then import components by name. `package.json` points `main` at the generated react bundle in `framework/react/`, so plain react and next.js both resolve it. the components are plain functions, so they work in next.js server components with no `"use client"` needed:
+Install from npm, then import components by name. `package.json` points `main` at the generated React bundle in `framework/react/`, so plain React and Next.js both resolve it. The components are plain functions, so they work in Next.js server components with no `"use client"` needed:
 
 ```bash
 npm install bomba-icons
@@ -147,11 +147,11 @@ import { Search, ArrowRight } from 'bomba-icons';
 <ArrowRight className="icon" />
 ```
 
-props spread onto the underlying svg, so `width`, `height`, `className` and `style` all work. tint with css `color`, since icons use `currentColor`. if you would rather not install from npm, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
+Props spread onto the underlying SVG, so `width`, `height`, `className` and `style` all work. Tint with CSS `color`, since icons use `currentColor`. If you would rather not install from npm, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
 
-### react native
+### React Native
 
-install `react-native-svg`, then install the icons the same way. the `react-native` field in `package.json` points metro at the generated bundle in `framework/react-native/`:
+Install `react-native-svg`, then install the icons the same way. The `react-native` field in `package.json` points Metro at the generated bundle in `framework/react-native/`:
 
 ```bash
 npm install bomba-icons react-native-svg
@@ -163,9 +163,9 @@ import { Search } from 'bomba-icons';
 <Search width={32} height={32} stroke="#333" />
 ```
 
-### flutter
+### Flutter
 
-icons are plain svg files, so `flutter_svg` works directly. copy `icons/` into your project as `assets/icons/`, declare them in `pubspec.yaml`, and tint with a color filter:
+Icons are plain SVG files, so `flutter_svg` works directly. Copy `icons/` into your project as `assets/icons/`, declare them in `pubspec.yaml`, and tint with a color filter:
 
 ```yaml
 dependencies:
@@ -184,11 +184,11 @@ SvgPicture.asset(
 )
 ```
 
-or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color.
+Or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color.
 
-### plain html, css and vanilla javascript / typescript
+### Plain HTML, CSS and Vanilla JavaScript / TypeScript
 
-inline the svg for tinting, or reference it with `<img>`. for a tintable css-only icon, use the file as a mask over `currentColor`:
+Inline the SVG for tinting, or reference it with `<img>`. For a tintable CSS-only icon, use the file as a mask over `currentColor`:
 
 ```css
 .icon-search {
@@ -199,7 +199,7 @@ inline the svg for tinting, or reference it with `<img>`. for a tintable css-onl
 }
 ```
 
-in vanilla javascript (typescript is the same with vite/client types for `?raw` imports), fetch a file and inject it, or import it raw through a bundler:
+In vanilla JavaScript (TypeScript is the same with Vite/client types for `?raw` imports), fetch a file and inject it, or import it raw through a bundler:
 
 ```js
 const svg = await (await fetch('icons/search.svg')).text();
@@ -208,11 +208,11 @@ document.querySelector('#search-slot').innerHTML = svg;
 import searchSvg from 'bomba-icons/icons/search.svg?raw';
 ```
 
-jquery can do the same with `$('#search-slot').load('icons/search.svg')`.
+jQuery can do the same with `$('#search-slot').load('icons/search.svg')`.
 
-### web components and lit
+### Web Components and Lit
 
-define one framework-agnostic custom element that loads an icon by name, then use the same tag in plain html, lit, vue, angular, svelte, astro, htmx fragments and anywhere else custom elements upgrade:
+Define one framework-agnostic custom element that loads an icon by name, then use the same tag in plain HTML, Lit, Vue, Angular, Svelte, Astro, htmx fragments and anywhere else custom elements upgrade:
 
 ```html
 <bomba-icon data-name="search" data-size="32"></bomba-icon>
@@ -233,19 +233,19 @@ class BombaIcon extends HTMLElement {
 customElements.define('bomba-icon', BombaIcon);
 ```
 
-in lit, a `<bomba-icon>` tag works as-is inside a template, or return the inline svg directly from `render()` for a typed lit component.
+In Lit, a `<bomba-icon>` tag works as-is inside a template, or return the inline SVG directly from `render()` for a typed Lit component.
 
-### htmx
+### HTMX
 
-htmx needs no icon javascript at all: the server returns a small html fragment containing the inline svg, and htmx swaps it in. any backend can serve that fragment — read the svg file and return it as `text/html`, or include it from a template (see server-rendered templates below).
+You need no icon JavaScript with htmx at all: the server returns a small HTML fragment containing the inline SVG, and htmx swaps it in. Any backend can serve that fragment — read the SVG file and return it as `text/html`, or include it from a template (see Server-Rendered Templates below).
 
-load one on page load:
+Load one on page load:
 
 ```html
 <span hx-get="/fragments/search-icon" hx-trigger="load" hx-swap="innerHTML"></span>
 ```
 
-or swap a button for the icon on click:
+Or swap a button for the icon on click:
 
 ```html
 <button hx-get="/fragments/search-icon" hx-trigger="click" hx-swap="outerHTML">
@@ -253,11 +253,11 @@ or swap a button for the icon on click:
 </button>
 ```
 
-because the swapped svg is inline, it tints with css `color` like any other inline icon, and the same fragment can be swapped into many targets.
+Because the swapped SVG is inline, it tints with CSS `color` like any other inline icon, and the same fragment can be swapped into many targets.
 
-### alpine.js
+### Alpine.js
 
-inline the svg and drive visibility or tint from alpine state, or fetch a file into alpine data:
+Inline the SVG and drive visibility or tint from Alpine state, or fetch a file into Alpine data:
 
 ```html
 <div x-data="{ icon: '' }" x-init="fetch('icons/search.svg').then(r => r.text()).then(h => icon = h)">
@@ -265,9 +265,9 @@ inline the svg and drive visibility or tint from alpine state, or fetch a file i
 </div>
 ```
 
-### vue / nuxt
+### Vue / Nuxt
 
-import the raw svg through vite (nuxt is vite-based, so the same code works there) and render it with `v-html`, then size and tint it with css. for reuse, wrap this in one local `bomba-icon.vue` component that takes the raw string as a prop:
+Import the raw SVG through Vite (Nuxt is Vite-based, so the same code works there) and render it with `v-html`, then size and tint it with CSS. For reuse, wrap this in one local `bomba-icon.vue` component that takes the raw string as a prop:
 
 ```vue
 <script setup>
@@ -284,11 +284,11 @@ import searchSvg from 'bomba-icons/icons/search.svg?raw';
 </style>
 ```
 
-pasting the inline svg straight into a `.vue` template works too.
+Pasting the inline SVG straight into a `.vue` template works too.
 
-### svelte / sveltekit
+### Svelte / SvelteKit
 
-the vite `?raw` import works the same way with `{@html}`, and sveltekit inherits it:
+The Vite `?raw` import works the same way with `{@html}`, and SvelteKit inherits it:
 
 ```svelte
 <script>
@@ -302,11 +302,11 @@ the vite `?raw` import works the same way with `{@html}`, and sveltekit inherits
 </style>
 ```
 
-pasting the inline svg straight into a `.svelte` file works too, with `export let size` props if you need a configurable wrapper.
+Pasting the inline SVG straight into a `.svelte` file works too, with `export let size` props if you need a configurable wrapper.
 
-### angular
+### Angular
 
-paste the inline svg into a component template — angular templates accept svg elements and attributes natively:
+Paste the inline SVG into a component template — Angular templates accept SVG elements and attributes natively:
 
 ```ts
 import { Component } from '@angular/core';
@@ -319,7 +319,7 @@ import { Component } from '@angular/core';
 export class SearchIconComponent {}
 ```
 
-loading svg files at runtime with `[innerHTML]` also works, but only bypass sanitization for trusted local files:
+Loading SVG files at runtime with `[innerHTML]` also works, but only bypass sanitization for trusted local files:
 
 ```ts
 this.http.get('assets/icons/search.svg', { responseType: 'text' }).subscribe((svg) => {
@@ -327,9 +327,9 @@ this.http.get('assets/icons/search.svg', { responseType: 'text' }).subscribe((sv
 });
 ```
 
-### solidjs, preact and qwik
+### SolidJS, Preact and Qwik
 
-the jsx markup copies over as-is. solidjs and preact take the kebab-case svg attributes from the files, and qwik takes the same markup inside a `component$`:
+The JSX markup copies over as-is. SolidJS and Preact take the kebab-case SVG attributes from the files, and Qwik takes the same markup inside a `component$`:
 
 ```jsx
 export const Search = (props) => (
@@ -340,9 +340,9 @@ export const Search = (props) => (
 );
 ```
 
-### astro
+### Astro
 
-astro templates accept inline svg directly. to reuse the shipped files, import one raw and inject it:
+Astro templates accept inline SVG directly. To reuse the shipped files, import one raw and inject it:
 
 ```astro
 ---
@@ -351,59 +351,59 @@ import searchSvg from 'bomba-icons/icons/search.svg?raw';
 <Fragment set:html={searchSvg} />
 ```
 
-react, vue and svelte islands inside astro can use their own patterns above.
+React, Vue and Svelte islands inside Astro can use their own patterns above.
 
-### server-rendered templates
+### Server-Rendered Templates
 
-any backend that can read or include a text file can return the inline svg — php, python, ruby, go, elixir, java, asp.net and node templating all work the same way. make one partial or helper per icon name, include the file, and tint the result with css `color`. typical includes:
+Any backend that can read or include a text file can return the inline SVG — PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node templating all work the same way. Make one partial or helper per icon name, include the file, and tint the result with CSS `color`. Typical includes:
 
-| backend | inline include |
+| Backend | Inline include |
 | --- | --- |
-| php / blade / twig | `<?= file_get_contents(__DIR__ . '/icons/search.svg') ?>` |
-| python / jinja2 / django | `{% include "icons/search.svg" %}` |
-| ruby / erb / rails | `<%= File.read(Rails.root.join('icons/search.svg')).html_safe %>` |
-| go `html/template` | `{{ template "search.svg" . }}` with the file parsed as a named template |
-| elixir / phoenix heex | `raw(File.read!("icons/search.svg"))` |
-| java / thymeleaf / jsp | `<jsp:include page="/icons/search.svg" />` |
-| asp.net razor / blazor | a `Search.cshtml` partial (or blazor component) containing the inline svg |
-| node / ejs / nunjucks / pug | `<%- include('../icons/search.svg') %>` |
+| PHP / Blade / Twig | `<?= file_get_contents(__DIR__ . '/icons/search.svg') ?>` |
+| Python / Jinja2 / Django | `{% include "icons/search.svg" %}` |
+| Ruby / ERB / Rails | `<%= File.read(Rails.root.join('icons/search.svg')).html_safe %>` |
+| Go `html/template` | `{{ template "search.svg" . }}` with the file parsed as a named template |
+| Elixir / Phoenix HEEx | `raw(File.read!("icons/search.svg"))` |
+| Java / Thymeleaf / JSP | `<jsp:include page="/icons/search.svg" />` |
+| ASP.NET Razor / Blazor | a `Search.cshtml` partial (or Blazor component) containing the inline SVG |
+| Node / EJS / Nunjucks / Pug | `<%- include('../icons/search.svg') %>` |
 
-only mark the result as safe html (`html_safe`, `raw`, `<%-`) for these trusted local files, never for user-supplied svg.
+Only mark the result as safe HTML (`html_safe`, `raw`, `<%-`) for these trusted local files, never for user-supplied SVG.
 
-## gallery
+## Gallery
 
-the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, copies svg or jsx, and shows the scenes on paper, night and sky surfaces at `/artworks/`. it supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
+The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, copies SVG or JSX, and shows the scenes on paper, night and sky surfaces at `/artworks/`. It supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
 
-## development
+## Development
 
-node 20+ runs the build and validation scripts. ruby 3.3 with bundler runs the jekyll site.
+Node 20+ runs the build and validation scripts. Ruby 3.3 with Bundler runs the Jekyll site.
 
 ```sh
-npm run verify             # rebuild data/ and validate every svg
-bundle exec jekyll serve   # gallery at http://localhost:4000
+npm run verify             # Rebuild data/ and validate every SVG
+bundle exec jekyll serve   # Gallery at http://localhost:4000
 ```
 
-`data/icons.json`, `data/artworks.json`, `data/icons.js` and `data/artworks.js` are generated from `icons/`, `artworks/` and `sources/`. `data/icons.js` exposes `window.BOMBA_ICONS`; `data/artworks.js` exposes `window.BOMBA_ARTWORKS`. `npm run verify` also generates the jekyll pages under `_artworks/` for each artwork route.
+`data/icons.json`, `data/artworks.json`, `data/icons.js` and `data/artworks.js` are generated from `icons/`, `artworks/` and `sources/`. `data/icons.js` exposes `window.BOMBA_ICONS`; `data/artworks.js` exposes `window.BOMBA_ARTWORKS`. `npm run verify` also generates the Jekyll pages under `_artworks/` for each artwork route.
 
-pushes to `main` deploy the gallery to github pages through `.github/workflows/jekyll.yml`. the workflow runs `npm run verify`, builds the site with jekyll, and publishes `_site`.
+Pushes to `main` deploy the gallery to GitHub Pages through `.github/workflows/jekyll.yml`. The workflow runs `npm run verify`, builds the site with Jekyll, and publishes `_site`.
 
-## adding an icon
+## Adding an Icon
 
-add `icons/<name>.svg` in kebab-case with the root attributes shown above. allowed elements are `path`, `circle`, `rect`, `ellipse`, `line`, `polyline` and `polygon`. keep `stroke="currentColor"`, `stroke-width="1.75"`, round caps and joins, and no inline hex, ids, classes, gradients or text. filled dots use `fill="currentColor" stroke="none"`.
+Add `icons/<name>.svg` in kebab-case with the root attributes shown above. Allowed elements are `path`, `circle`, `rect`, `ellipse`, `line`, `polyline` and `polygon`. Keep `stroke="currentColor"`, `stroke-width="1.75"`, round caps and joins, and no inline hex, IDs, classes, gradients or text. Filled dots use `fill="currentColor" stroke="none"`.
 
-add the icon to `sources/icons.json` with a `category` and `tags`, then run `npm run verify`.
+Add the icon to `sources/icons.json` with a `category` and `tags`, then run `npm run verify`.
 
-## adding an artwork
+## Adding an Artwork
 
-add `artworks/<name>.svg` with `viewBox="0 0 400 400"`, `preserveAspectRatio="xMidYMid slice"` and `aria-hidden="true"` on the root. keep the canvas transparent: no full-viewbox background rect, no `-bg` gradients, no filters, radial gradients, clip paths, rasters, external references or text. use two-stop gradients for metal and screens only, prefix every gradient id per scene, and include at least 20 shapes plus one stroked path.
+Add `artworks/<name>.svg` with `viewBox="0 0 400 400"`, `preserveAspectRatio="xMidYMid slice"` and `aria-hidden="true"` on the root. Keep the canvas transparent: no full-viewBox background rect, no `-bg` gradients, no filters, radial gradients, clip paths, rasters, external references or text. Use two-stop gradients for metal and screens only, prefix every gradient ID per scene, and include at least 20 shapes plus one stroked path.
 
-describe the scene in `sources/artworks.json` and add its name to `order`, then run `npm run verify`.
+Describe the scene in `sources/artworks.json` and add its name to `order`, then run `npm run verify`.
 
-## license
+## License
 
-mit. see `LICENSE`.
+MIT. See `LICENSE`.
 
-## artworks
+## Artworks
 
 <div align="center">
 
