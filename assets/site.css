@@ -1446,27 +1446,28 @@ code {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 0.4rem;
+  gap: 0.5rem;
   margin-bottom: var(--spacing-lg);
 }
 
+/* big high-contrast pills, readable in both themes (selected = filled blue, like the usage dock tabs) */
 .framework-tab {
-  padding: 8px 14px;
+  min-height: 44px;
+  padding: 0.55rem 1.05rem;
   font-family: var(--font-btn);
-  font-size: 0.58rem;
+  font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--y-purple);
-  background: transparent;
-  border: 2px solid var(--y-purple);
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 2px solid var(--border-hover);
   border-radius: var(--radius-full);
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
 
 .framework-tab:hover {
-  color: var(--y-blue);
   border-color: var(--y-blue);
 }
 
@@ -1482,11 +1483,12 @@ code {
   outline-offset: 2px;
 }
 
+/* stacked like the usage desk: artwork figure first, its doc directly below the buttons */
 .framework-panel {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
   gap: var(--spacing-lg);
-  align-items: start;
   animation: framework-in 0.35s ease both;
 }
 
@@ -1507,12 +1509,13 @@ code {
 
 .framework-art {
   margin: 0;
+  width: min(560px, 100%);
 }
 
 .framework-art img {
   display: block;
   width: 100%;
-  height: 340px;
+  height: 300px;
   object-fit: contain;
   padding: var(--spacing-sm);
   background: var(--bg-card);
@@ -1537,6 +1540,10 @@ code {
   background: transparent;
   border: 0;
   border-radius: 0;
+}
+
+.framework-panel-body {
+  width: min(760px, 100%);
 }
 
 .framework-panel-body h4 {
@@ -2967,7 +2974,7 @@ dialog.dialog[open] {
   }
 
   .framework-art img {
-    height: 260px;
+    height: 240px;
   }
 }
 
@@ -3188,6 +3195,11 @@ dialog.dialog[open] {
 
   .icon-pagination-controls {
     justify-content: center;
+  }
+
+  .framework-tab {
+    padding-inline: 0.85rem;
+    font-size: 0.62rem;
   }
 
   .wrapper {
