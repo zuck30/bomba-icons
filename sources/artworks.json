@@ -20,8 +20,7 @@
     "man-face",
     "manga-face",
     "credit-cards",
-    "woman-face",
-    "payment-card"
+    "woman-face"
   ],
   "artworks": {
     "analytics-desk": {
@@ -234,16 +233,6 @@
         "hijab",
         "glasses",
         "smile"
-      ]
-    },
-    "payment-card": {
-      "title": "payment card",
-      "description": "a patterned payment card with medallions and flowers, a gold chip, contactless waves, and a Swahili proverb banner.",
-      "tags": [
-        "payment",
-        "card",
-        "pattern",
-        "mastercard"
       ]
     }
   }
