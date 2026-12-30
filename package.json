@@ -8,6 +8,10 @@
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/check-svg.mjs && node scripts/check-icons.mjs",
-    "verify": "npm run build && npm run check"
-  }
+    "verify": "npm run build && npm run check",
+    "generate:frameworks": "node scripts/generate-frameworks.mjs"
+  },
+  "main": "framework/react/index.js",
+  "react-native": "framework/react-native/index.js",
+  "sideEffects": false
 }

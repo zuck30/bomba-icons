@@ -168,6 +168,60 @@ or inline it and tint it with `color` on a parent:
 
 icons ship with `width="24"` and `height="24"`. artworks use `viewBox="0 0 400 400"` with `preserveAspectRatio="xMidYMid slice"`.
 
+### react / next.js
+
+install straight from github (there is no published npm package yet), then import components by name. `package.json` points `main` at the generated react bundle in `framework/react/`, so plain react and next.js both resolve it. the components are plain functions, so they work in next.js server components with no `"use client"` needed:
+
+```bash
+npm install github:zuck30/bomba-icons
+```
+
+```jsx
+import { Search, ArrowRight } from 'bomba-icons';
+
+<Search width={32} height={32} />
+<ArrowRight className="icon" />
+```
+
+props spread onto the underlying svg, so `width`, `height`, `className` and `style` all work. tint with css `color`, since icons use `currentColor`. if you would rather not install from git, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
+
+### react native
+
+install `react-native-svg`, then install the icons the same way. the `react-native` field in `package.json` points metro at the generated bundle in `framework/react-native/`:
+
+```bash
+npm install github:zuck30/bomba-icons react-native-svg
+```
+
+```jsx
+import { Search } from 'bomba-icons';
+
+<Search width={32} height={32} stroke="#333" />
+```
+
+### flutter
+
+icons are plain svg files, so `flutter_svg` works directly. copy `icons/` into your project as `assets/icons/`, declare them in `pubspec.yaml`, and tint with a color filter:
+
+```yaml
+dependencies:
+  flutter_svg:
+flutter:
+  assets:
+    - assets/icons/
+```
+
+```dart
+SvgPicture.asset(
+  'assets/icons/search.svg',
+  width: 32,
+  height: 32,
+  colorFilter: ColorFilter.mode(Colors.black, BlendMode.srcIn),
+)
+```
+
+or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color.
+
 ## gallery
 
 the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, copies svg or jsx, and shows the scenes on paper, night and sky surfaces at `/artworks/`. it supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
