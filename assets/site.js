@@ -844,7 +844,7 @@
     });
   });
 
-  /* framework buttons: switch the doc below, the artwork image stays the same */
+  /* framework showcase tabs (mirrors the usage desk tabs above) */
   var frameworkTabs = $$('[data-framework-tab]');
   var frameworkPanels = $$('[data-framework-panel]');
   var frameworkCurrent = 'react';
