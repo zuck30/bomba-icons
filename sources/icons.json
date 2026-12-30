@@ -11011,6 +11011,1281 @@
       "tags": [
         "croquet"
       ]
+    },
+    "okapi": {
+      "category": "nature",
+      "tags": [
+        "okapi"
+      ]
+    },
+    "tapir": {
+      "category": "nature",
+      "tags": [
+        "tapir"
+      ]
+    },
+    "aardvark": {
+      "category": "nature",
+      "tags": [
+        "aardvark"
+      ]
+    },
+    "manatee": {
+      "category": "nature",
+      "tags": [
+        "manatee"
+      ]
+    },
+    "pangolin": {
+      "category": "nature",
+      "tags": [
+        "pangolin"
+      ]
+    },
+    "saiga": {
+      "category": "nature",
+      "tags": [
+        "saiga"
+      ]
+    },
+    "emu": {
+      "category": "nature",
+      "tags": [
+        "emu"
+      ]
+    },
+    "hoopoe": {
+      "category": "nature",
+      "tags": [
+        "hoopoe"
+      ]
+    },
+    "piranha": {
+      "category": "nature",
+      "tags": [
+        "piranha"
+      ]
+    },
+    "goldfish": {
+      "category": "nature",
+      "tags": [
+        "goldfish"
+      ]
+    },
+    "komodo-dragon": {
+      "category": "nature",
+      "tags": [
+        "dragon",
+        "komodo"
+      ]
+    },
+    "cockroach": {
+      "category": "nature",
+      "tags": [
+        "cockroach"
+      ]
+    },
+    "wasp": {
+      "category": "nature",
+      "tags": [
+        "wasp"
+      ]
+    },
+    "sequoia": {
+      "category": "nature",
+      "tags": [
+        "sequoia"
+      ]
+    },
+    "cypress": {
+      "category": "nature",
+      "tags": [
+        "cypress"
+      ]
+    },
+    "moss": {
+      "category": "nature",
+      "tags": [
+        "moss"
+      ]
+    },
+    "kebab": {
+      "category": "food",
+      "tags": [
+        "kebab"
+      ]
+    },
+    "fondue": {
+      "category": "food",
+      "tags": [
+        "fondue"
+      ]
+    },
+    "paella": {
+      "category": "food",
+      "tags": [
+        "paella"
+      ]
+    },
+    "empanada": {
+      "category": "food",
+      "tags": [
+        "empanada"
+      ]
+    },
+    "falafel": {
+      "category": "food",
+      "tags": [
+        "falafel"
+      ]
+    },
+    "tea": {
+      "category": "food",
+      "tags": [
+        "tea"
+      ]
+    },
+    "matcha": {
+      "category": "food",
+      "tags": [
+        "matcha"
+      ]
+    },
+    "bubble-tea": {
+      "category": "food",
+      "tags": [
+        "bubble",
+        "tea"
+      ]
+    },
+    "gummy-bear": {
+      "category": "food",
+      "tags": [
+        "bear",
+        "gummy"
+      ]
+    },
+    "marshmallow": {
+      "category": "food",
+      "tags": [
+        "marshmallow"
+      ]
+    },
+    "churros": {
+      "category": "food",
+      "tags": [
+        "churros"
+      ]
+    },
+    "cannoli": {
+      "category": "food",
+      "tags": [
+        "cannoli"
+      ]
+    },
+    "virga": {
+      "category": "weather",
+      "tags": [
+        "virga"
+      ]
+    },
+    "mammatus": {
+      "category": "weather",
+      "tags": [
+        "mammatus"
+      ]
+    },
+    "lenticular": {
+      "category": "weather",
+      "tags": [
+        "lenticular"
+      ]
+    },
+    "cirrus": {
+      "category": "weather",
+      "tags": [
+        "cirrus"
+      ]
+    },
+    "stratus": {
+      "category": "weather",
+      "tags": [
+        "stratus"
+      ]
+    },
+    "sunbeam": {
+      "category": "weather",
+      "tags": [
+        "sunbeam"
+      ]
+    },
+    "clothesline": {
+      "category": "household",
+      "tags": [
+        "clothesline"
+      ]
+    },
+    "drying-rack": {
+      "category": "household",
+      "tags": [
+        "drying",
+        "rack"
+      ]
+    },
+    "garment-rack": {
+      "category": "household",
+      "tags": [
+        "garment",
+        "rack"
+      ]
+    },
+    "umbrella-stand": {
+      "category": "household",
+      "tags": [
+        "stand",
+        "umbrella"
+      ]
+    },
+    "key-holder": {
+      "category": "household",
+      "tags": [
+        "holder",
+        "key"
+      ]
+    },
+    "mailbox": {
+      "category": "household",
+      "tags": [
+        "mailbox"
+      ]
+    },
+    "doormat": {
+      "category": "household",
+      "tags": [
+        "doormat"
+      ]
+    },
+    "shoe-shine": {
+      "category": "household",
+      "tags": [
+        "shine",
+        "shoe"
+      ]
+    },
+    "pyrography": {
+      "category": "hobbies",
+      "tags": [
+        "pyrography"
+      ]
+    },
+    "tie-dye": {
+      "category": "hobbies",
+      "tags": [
+        "dye",
+        "tie"
+      ]
+    },
+    "screen-printing": {
+      "category": "hobbies",
+      "tags": [
+        "printing",
+        "screen"
+      ]
+    },
+    "bookbinding": {
+      "category": "hobbies",
+      "tags": [
+        "bookbinding"
+      ]
+    },
+    "papermaking": {
+      "category": "hobbies",
+      "tags": [
+        "papermaking"
+      ]
+    },
+    "scrapbooking": {
+      "category": "hobbies",
+      "tags": [
+        "scrapbooking"
+      ]
+    },
+    "ship-in-bottle": {
+      "category": "hobbies",
+      "tags": [
+        "bottle",
+        "in",
+        "ship"
+      ]
+    },
+    "drone-racing": {
+      "category": "hobbies",
+      "tags": [
+        "drone",
+        "racing"
+      ]
+    },
+    "trolley": {
+      "category": "transport",
+      "tags": [
+        "trolley"
+      ]
+    },
+    "carriage": {
+      "category": "transport",
+      "tags": [
+        "carriage"
+      ]
+    },
+    "segway": {
+      "category": "transport",
+      "tags": [
+        "segway"
+      ]
+    },
+    "cargo-bike": {
+      "category": "transport",
+      "tags": [
+        "bike",
+        "cargo"
+      ]
+    },
+    "tandem": {
+      "category": "transport",
+      "tags": [
+        "tandem"
+      ]
+    },
+    "unicycle": {
+      "category": "transport",
+      "tags": [
+        "unicycle"
+      ]
+    },
+    "penny-farthing": {
+      "category": "transport",
+      "tags": [
+        "farthing",
+        "penny"
+      ]
+    },
+    "delivery-robot": {
+      "category": "transport",
+      "tags": [
+        "delivery",
+        "robot"
+      ]
+    },
+    "stroller": {
+      "category": "transport",
+      "tags": [
+        "stroller"
+      ]
+    },
+    "golf-cart": {
+      "category": "transport",
+      "tags": [
+        "cart",
+        "golf"
+      ]
+    },
+    "snowcat": {
+      "category": "transport",
+      "tags": [
+        "snowcat"
+      ]
+    },
+    "sidecar": {
+      "category": "transport",
+      "tags": [
+        "sidecar"
+      ]
+    },
+    "fortress": {
+      "category": "buildings",
+      "tags": [
+        "fortress"
+      ]
+    },
+    "manor": {
+      "category": "buildings",
+      "tags": [
+        "manor"
+      ]
+    },
+    "villa": {
+      "category": "buildings",
+      "tags": [
+        "villa"
+      ]
+    },
+    "chalet": {
+      "category": "buildings",
+      "tags": [
+        "chalet"
+      ]
+    },
+    "cabin": {
+      "category": "buildings",
+      "tags": [
+        "cabin"
+      ]
+    },
+    "townhouse": {
+      "category": "buildings",
+      "tags": [
+        "townhouse"
+      ]
+    },
+    "zoo": {
+      "category": "buildings",
+      "tags": [
+        "zoo"
+      ]
+    },
+    "museum": {
+      "category": "buildings",
+      "tags": [
+        "museum"
+      ]
+    },
+    "market-hall": {
+      "category": "buildings",
+      "tags": [
+        "hall",
+        "market"
+      ]
+    },
+    "bus-depot": {
+      "category": "buildings",
+      "tags": [
+        "bus",
+        "depot"
+      ]
+    },
+    "school-desk": {
+      "category": "education",
+      "tags": [
+        "desk",
+        "school"
+      ]
+    },
+    "cafeteria": {
+      "category": "education",
+      "tags": [
+        "cafeteria"
+      ]
+    },
+    "auditorium": {
+      "category": "education",
+      "tags": [
+        "auditorium"
+      ]
+    },
+    "lockers": {
+      "category": "education",
+      "tags": [
+        "lockers"
+      ]
+    },
+    "library-card": {
+      "category": "education",
+      "tags": [
+        "card",
+        "library"
+      ]
+    },
+    "science-fair": {
+      "category": "education",
+      "tags": [
+        "fair",
+        "science"
+      ]
+    },
+    "field-trip": {
+      "category": "education",
+      "tags": [
+        "field",
+        "trip"
+      ]
+    },
+    "timetable": {
+      "category": "education",
+      "tags": [
+        "timetable"
+      ]
+    },
+    "storybook": {
+      "category": "education",
+      "tags": [
+        "storybook"
+      ]
+    },
+    "alphabet-chart": {
+      "category": "education",
+      "tags": [
+        "alphabet",
+        "chart"
+      ]
+    },
+    "skeeball": {
+      "category": "gaming",
+      "tags": [
+        "skeeball"
+      ]
+    },
+    "shooting-gallery": {
+      "category": "gaming",
+      "tags": [
+        "gallery",
+        "shooting"
+      ]
+    },
+    "ring-toss": {
+      "category": "gaming",
+      "tags": [
+        "ring",
+        "toss"
+      ]
+    },
+    "scratch-card": {
+      "category": "gaming",
+      "tags": [
+        "card",
+        "scratch"
+      ]
+    },
+    "dominoes": {
+      "category": "gaming",
+      "tags": [
+        "dominoes"
+      ]
+    },
+    "mercury": {
+      "category": "zodiac",
+      "tags": [
+        "mercury"
+      ]
+    },
+    "jupiter": {
+      "category": "zodiac",
+      "tags": [
+        "jupiter"
+      ]
+    },
+    "saturn": {
+      "category": "zodiac",
+      "tags": [
+        "saturn"
+      ]
+    },
+    "neptune": {
+      "category": "zodiac",
+      "tags": [
+        "neptune"
+      ]
+    },
+    "coati": {
+      "category": "nature",
+      "tags": [
+        "coati"
+      ]
+    },
+    "badger": {
+      "category": "nature",
+      "tags": [
+        "badger"
+      ]
+    },
+    "hamster": {
+      "category": "nature",
+      "tags": [
+        "hamster"
+      ]
+    },
+    "wombat": {
+      "category": "nature",
+      "tags": [
+        "wombat"
+      ]
+    },
+    "possum": {
+      "category": "nature",
+      "tags": [
+        "possum"
+      ]
+    },
+    "sturgeon": {
+      "category": "nature",
+      "tags": [
+        "sturgeon"
+      ]
+    },
+    "banyan": {
+      "category": "nature",
+      "tags": [
+        "banyan"
+      ]
+    },
+    "serval": {
+      "category": "nature",
+      "tags": [
+        "serval"
+      ]
+    },
+    "lynx": {
+      "category": "nature",
+      "tags": [
+        "lynx"
+      ]
+    },
+    "baklava": {
+      "category": "food",
+      "tags": [
+        "baklava"
+      ]
+    },
+    "mochi": {
+      "category": "food",
+      "tags": [
+        "mochi"
+      ]
+    },
+    "samosa": {
+      "category": "food",
+      "tags": [
+        "samosa"
+      ]
+    },
+    "meringue": {
+      "category": "food",
+      "tags": [
+        "meringue"
+      ]
+    },
+    "beignet": {
+      "category": "food",
+      "tags": [
+        "beignet"
+      ]
+    },
+    "gnocchi": {
+      "category": "food",
+      "tags": [
+        "gnocchi"
+      ]
+    },
+    "espresso": {
+      "category": "food",
+      "tags": [
+        "espresso"
+      ]
+    },
+    "hot-chocolate": {
+      "category": "food",
+      "tags": [
+        "chocolate",
+        "hot"
+      ]
+    },
+    "panna-cotta": {
+      "category": "food",
+      "tags": [
+        "cotta",
+        "panna"
+      ]
+    },
+    "souffle": {
+      "category": "food",
+      "tags": [
+        "souffle"
+      ]
+    },
+    "cold-snap": {
+      "category": "weather",
+      "tags": [
+        "cold",
+        "snap"
+      ]
+    },
+    "wind-chill": {
+      "category": "weather",
+      "tags": [
+        "chill",
+        "wind"
+      ]
+    },
+    "fog-bank": {
+      "category": "weather",
+      "tags": [
+        "bank",
+        "fog"
+      ]
+    },
+    "thunder-snow": {
+      "category": "weather",
+      "tags": [
+        "snow",
+        "thunder"
+      ]
+    },
+    "rime": {
+      "category": "weather",
+      "tags": [
+        "rime"
+      ]
+    },
+    "black-ice": {
+      "category": "weather",
+      "tags": [
+        "black",
+        "ice"
+      ]
+    },
+    "ice-pellets": {
+      "category": "weather",
+      "tags": [
+        "ice",
+        "pellets"
+      ]
+    },
+    "diamond-dust": {
+      "category": "weather",
+      "tags": [
+        "diamond",
+        "dust"
+      ]
+    },
+    "radiator": {
+      "category": "household",
+      "tags": [
+        "radiator"
+      ]
+    },
+    "fireplace": {
+      "category": "household",
+      "tags": [
+        "fireplace"
+      ]
+    },
+    "wood-stove": {
+      "category": "household",
+      "tags": [
+        "stove",
+        "wood"
+      ]
+    },
+    "humidifier": {
+      "category": "household",
+      "tags": [
+        "humidifier"
+      ]
+    },
+    "dehumidifier": {
+      "category": "household",
+      "tags": [
+        "dehumidifier"
+      ]
+    },
+    "fan-heater": {
+      "category": "household",
+      "tags": [
+        "fan",
+        "heater"
+      ]
+    },
+    "blanket": {
+      "category": "household",
+      "tags": [
+        "blanket"
+      ]
+    },
+    "cushion": {
+      "category": "household",
+      "tags": [
+        "cushion"
+      ]
+    },
+    "doorstop": {
+      "category": "household",
+      "tags": [
+        "doorstop"
+      ]
+    },
+    "coat-hanger": {
+      "category": "household",
+      "tags": [
+        "coat",
+        "hanger"
+      ]
+    },
+    "photographer": {
+      "category": "people",
+      "tags": [
+        "photographer"
+      ]
+    },
+    "painter": {
+      "category": "people",
+      "tags": [
+        "painter"
+      ]
+    },
+    "plumber": {
+      "category": "people",
+      "tags": [
+        "plumber"
+      ]
+    },
+    "electrician": {
+      "category": "people",
+      "tags": [
+        "electrician"
+      ]
+    },
+    "farmer": {
+      "category": "people",
+      "tags": [
+        "farmer"
+      ]
+    },
+    "chef": {
+      "category": "people",
+      "tags": [
+        "chef"
+      ]
+    },
+    "doctor": {
+      "category": "people",
+      "tags": [
+        "doctor"
+      ]
+    },
+    "nurse": {
+      "category": "people",
+      "tags": [
+        "nurse"
+      ]
+    },
+    "pilot": {
+      "category": "people",
+      "tags": [
+        "pilot"
+      ]
+    },
+    "firefighter": {
+      "category": "people",
+      "tags": [
+        "firefighter"
+      ]
+    },
+    "e-reader": {
+      "category": "devices",
+      "tags": [
+        "e",
+        "reader"
+      ]
+    },
+    "fitness-tracker": {
+      "category": "devices",
+      "tags": [
+        "fitness",
+        "tracker"
+      ]
+    },
+    "ar-glasses": {
+      "category": "devices",
+      "tags": [
+        "ar",
+        "glasses"
+      ]
+    },
+    "robot-dog": {
+      "category": "devices",
+      "tags": [
+        "dog",
+        "robot"
+      ]
+    },
+    "thermal-camera": {
+      "category": "devices",
+      "tags": [
+        "camera",
+        "thermal"
+      ]
+    },
+    "smart-ring": {
+      "category": "devices",
+      "tags": [
+        "ring",
+        "smart"
+      ]
+    },
+    "shield-eye": {
+      "category": "security",
+      "tags": [
+        "eye",
+        "shield"
+      ]
+    },
+    "door-lock": {
+      "category": "security",
+      "tags": [
+        "door",
+        "lock"
+      ]
+    },
+    "combination-lock": {
+      "category": "security",
+      "tags": [
+        "combination",
+        "lock"
+      ]
+    },
+    "alarm-panel": {
+      "category": "security",
+      "tags": [
+        "alarm",
+        "panel"
+      ]
+    },
+    "intercom": {
+      "category": "security",
+      "tags": [
+        "intercom"
+      ]
+    },
+    "guard-dog": {
+      "category": "security",
+      "tags": [
+        "dog",
+        "guard"
+      ]
+    },
+    "compress-horizontal": {
+      "category": "arrows",
+      "tags": [
+        "compress",
+        "horizontal"
+      ]
+    },
+    "compress-vertical": {
+      "category": "arrows",
+      "tags": [
+        "compress",
+        "vertical"
+      ]
+    },
+    "expand-diagonal": {
+      "category": "arrows",
+      "tags": [
+        "diagonal",
+        "expand"
+      ]
+    },
+    "compress-diagonal": {
+      "category": "arrows",
+      "tags": [
+        "compress",
+        "diagonal"
+      ]
+    },
+    "sticky-header": {
+      "category": "interface",
+      "tags": [
+        "header",
+        "sticky"
+      ]
+    },
+    "top-nav": {
+      "category": "interface",
+      "tags": [
+        "nav",
+        "top"
+      ]
+    },
+    "data-table": {
+      "category": "interface",
+      "tags": [
+        "data",
+        "table"
+      ]
+    },
+    "tree-view": {
+      "category": "interface",
+      "tags": [
+        "tree",
+        "view"
+      ]
+    },
+    "range-slider": {
+      "category": "interface",
+      "tags": [
+        "range",
+        "slider"
+      ]
+    },
+    "swatch": {
+      "category": "interface",
+      "tags": [
+        "swatch"
+      ]
+    },
+    "scroll-top": {
+      "category": "interface",
+      "tags": [
+        "scroll",
+        "top"
+      ]
+    },
+    "cookie-consent": {
+      "category": "interface",
+      "tags": [
+        "consent",
+        "cookie"
+      ]
+    },
+    "captcha": {
+      "category": "interface",
+      "tags": [
+        "captcha"
+      ]
+    },
+    "address-bar": {
+      "category": "interface",
+      "tags": [
+        "address",
+        "bar"
+      ]
+    },
+    "hexagram": {
+      "category": "shapes",
+      "tags": [
+        "hexagram"
+      ]
+    },
+    "octagram": {
+      "category": "shapes",
+      "tags": [
+        "octagram"
+      ]
+    },
+    "triquetra": {
+      "category": "shapes",
+      "tags": [
+        "triquetra"
+      ]
+    },
+    "reuleaux-triangle": {
+      "category": "shapes",
+      "tags": [
+        "reuleaux",
+        "triangle"
+      ]
+    },
+    "circle-square": {
+      "category": "shapes",
+      "tags": [
+        "circle",
+        "square"
+      ]
+    },
+    "golden-ratio": {
+      "category": "shapes",
+      "tags": [
+        "golden",
+        "ratio"
+      ]
+    },
+    "ethereum": {
+      "category": "symbols",
+      "tags": [
+        "ethereum"
+      ]
+    },
+    "shekel": {
+      "category": "symbols",
+      "tags": [
+        "shekel"
+      ]
+    },
+    "lira": {
+      "category": "symbols",
+      "tags": [
+        "lira"
+      ]
+    },
+    "because": {
+      "category": "symbols",
+      "tags": [
+        "because"
+      ]
+    },
+    "parallel": {
+      "category": "symbols",
+      "tags": [
+        "parallel"
+      ]
+    },
+    "element-of": {
+      "category": "symbols",
+      "tags": [
+        "element",
+        "of"
+      ]
+    },
+    "permille": {
+      "category": "numbers",
+      "tags": [
+        "permille"
+      ]
+    },
+    "factorial": {
+      "category": "numbers",
+      "tags": [
+        "factorial"
+      ]
+    },
+    "aleph": {
+      "category": "numbers",
+      "tags": [
+        "aleph"
+      ]
+    },
+    "hyphenation": {
+      "category": "text",
+      "tags": [
+        "hyphenation"
+      ]
+    },
+    "text-direction": {
+      "category": "text",
+      "tags": [
+        "direction",
+        "text"
+      ]
+    },
+    "word-count": {
+      "category": "text",
+      "tags": [
+        "count",
+        "word"
+      ]
+    },
+    "reading-time": {
+      "category": "text",
+      "tags": [
+        "reading",
+        "time"
+      ]
+    },
+    "font-family": {
+      "category": "text",
+      "tags": [
+        "family",
+        "font"
+      ]
+    },
+    "text-size": {
+      "category": "text",
+      "tags": [
+        "size",
+        "text"
+      ]
+    },
+    "pavlova": {
+      "category": "food",
+      "tags": [
+        "pavlova"
+      ]
+    },
+    "jelly": {
+      "category": "food",
+      "tags": [
+        "jelly"
+      ]
+    },
+    "wafer": {
+      "category": "food",
+      "tags": [
+        "wafer"
+      ]
+    },
+    "biscotti": {
+      "category": "food",
+      "tags": [
+        "biscotti"
+      ]
+    },
+    "scone": {
+      "category": "food",
+      "tags": [
+        "scone"
+      ]
+    },
+    "shortbread": {
+      "category": "food",
+      "tags": [
+        "shortbread"
+      ]
+    },
+    "robe": {
+      "category": "household",
+      "tags": [
+        "robe"
+      ]
+    },
+    "slippers": {
+      "category": "household",
+      "tags": [
+        "slippers"
+      ]
+    },
+    "crate": {
+      "category": "household",
+      "tags": [
+        "crate"
+      ]
+    },
+    "ottoman": {
+      "category": "household",
+      "tags": [
+        "ottoman"
+      ]
+    },
+    "person-ice-skating": {
+      "category": "people",
+      "tags": [
+        "ice",
+        "person",
+        "skating"
+      ]
+    },
+    "person-skiing": {
+      "category": "people",
+      "tags": [
+        "person",
+        "skiing"
+      ]
+    },
+    "shuffleboard": {
+      "category": "gaming",
+      "tags": [
+        "shuffleboard"
+      ]
+    },
+    "laser-tag": {
+      "category": "gaming",
+      "tags": [
+        "laser",
+        "tag"
+      ]
+    },
+    "wolf": {
+      "category": "nature",
+      "tags": [
+        "wolf"
+      ]
     }
   }
 }
