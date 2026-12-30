@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" width="96" alt="bomba icons logo">
+</p>
+
 # bomba icons
 
 [![deploy](https://img.shields.io/badge/deploy-github%20pages-black)](https://github.com/zuck30/bomba-icons/actions/workflows/jekyll.yml)
