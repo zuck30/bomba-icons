@@ -13,13 +13,30 @@ hand-drawn stroke icons and layered inline svg scenes for front-end interfaces.
 
 plain svg files with transparent canvases, shipped with a static jekyll gallery for browsing, copying, and deep links.
 
-<p>
+<p align="center">
   <img src="artworks/analytics-desk.svg" width="150" alt="analytics desk">
   <img src="artworks/design-system.svg" width="150" alt="design system">
   <img src="artworks/terminal-desk.svg" width="150" alt="terminal desk">
   <img src="artworks/wireframe-to-ui.svg" width="150" alt="wireframe to ui">
   <img src="artworks/responsive-web.svg" width="150" alt="responsive web">
   <img src="artworks/commerce-flow.svg" width="150" alt="commerce flow">
+  <img src="artworks/iphone-18.svg" width="150" alt="iphone 18">
+  <img src="artworks/pixel-10.svg" width="150" alt="google pixel 10">
+  <img src="artworks/samsung-galaxy.svg" width="150" alt="samsung galaxy">
+  <img src="artworks/mac-mini.svg" width="150" alt="mac mini">
+  <img src="artworks/macbook-pro.svg" width="150" alt="macbook pro">
+  <img src="artworks/macbook-air.svg" width="150" alt="macbook air">
+  <img src="artworks/windows-pc.svg" width="150" alt="windows pc">
+  <img src="artworks/linux-pc.svg" width="150" alt="linux pc">
+  <img src="artworks/headset.svg" width="150" alt="headset">
+  <img src="artworks/ipod.svg" width="150" alt="ipod">
+  <img src="artworks/airpods.svg" width="150" alt="airpods">
+  <img src="artworks/man-face.svg" width="150" alt="man face">
+  <img src="artworks/manga-face.svg" width="150" alt="manga face">
+  <img src="artworks/credit-cards.svg" width="150" alt="credit cards">
+  <img src="artworks/woman-face.svg" width="150" alt="woman face">
+  <img src="artworks/football.svg" width="150" alt="football">
+  <img src="artworks/basketball.svg" width="150" alt="basketball">
 </p>
 
 ## examples
