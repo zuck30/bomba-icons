@@ -47,7 +47,7 @@ standing decisions that are easy to accidentally undo. keep them unless the main
 - light theme changes colors only in fonts and footer. switching themes must never change fonts or the footer design.
 - no orange or gold in site chrome (header, buttons, borders, dialog). artwork contents chosen by the maintainer are exempt.
 - icons render as a lucide-style tile grid of fixed square cards. tiles do not shrink with the selected glyph size; the size control (16–48, default 32) changes only the glyph inside the tile.
-- category filter chips use the navbar mono font (`var(--font-mono)`).
+- the icons toolbar has no category chips: filtering is search-only (category ids and labels still match through search text). sorting is a single select with popularity (original featured set first, then release order), release date (newest first), and name (a–z), using the `order` field generated from `sources/icons.json` insertion order.
 - search must work with two words and no `&` (for example `commerce data`); an `&` typed in search is treated as the word "and".
 - artworks live at `/artworks/` with per-artwork routes at `/artworks/<name>/`, searchable, and not on the homepage.
 - the icon dialog defaults to a white surface, red ink `#E80032` (labelled only "red"), and size 128. the night surface is true black `#000000`. code is always visible in a fixed panel; there is no expanding "view code" step.

@@ -130,34 +130,38 @@
 
   /* ── icons browser ─────────────────────────────────────────── */
   var iconGrid = $('#icon-grid');
-  var iconChips = $('#icon-chips');
   var iconSearch = $('#icon-search');
   var iconClear = $('#icon-clear');
   var iconEmpty = $('#icon-empty');
   var sizeControl = $('#size-control');
-  var iconState = { query: '', category: 'all', size: 32, results: [] };
+  var iconSort = $('#icon-sort');
+  var iconState = { query: '', sort: 'popularity', size: 32, results: [] };
 
-  var chipsHtml = '<button type="button" class="chip" data-category="all" aria-pressed="true">all</button>';
-  ICON_DATA.categories.forEach(function (cat) {
-    chipsHtml += '<button type="button" class="chip" data-category="' + esc(cat.id) + '" aria-pressed="false">' + esc(cat.label) + '</button>';
-  });
-  if (iconChips) iconChips.innerHTML = chipsHtml;
+  function sortIcons(list) {
+    var sorted = list.slice();
+    if (iconState.sort === 'name') {
+      sorted.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    } else if (iconState.sort === 'release') {
+      sorted.sort(function (a, b) { return (b.order || 0) - (a.order || 0); });
+    } else {
+      // popularity: the original featured set (first 63 by release order) first, then release order
+      sorted.sort(function (a, b) {
+        var pa = (a.order || 0) < 63 ? 0 : 1;
+        var pb = (b.order || 0) < 63 ? 0 : 1;
+        return pa - pb || (a.order || 0) - (b.order || 0);
+      });
+    }
+    return sorted;
+  }
 
   function filterIcons() {
     var tokens = iconState.query.toLowerCase().replace(/&/g, ' and ').split(/\s+/).filter(Boolean);
-    return ICON_DATA.icons.filter(function (icon) {
-      if (iconState.category !== 'all' && icon.category !== iconState.category) return false;
+    var filtered = ICON_DATA.icons.filter(function (icon) {
       if (!tokens.length) return true;
       var hay = (icon.name + ' ' + icon.category + ' ' + catLabel(icon.category) + ' ' + (icon.tags || []).join(' ')).toLowerCase();
       return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
     });
-  }
-
-  function syncIconChips() {
-    if (!iconChips) return;
-    $$('.chip', iconChips).forEach(function (b) {
-      b.setAttribute('aria-pressed', b.dataset.category === iconState.category ? 'true' : 'false');
-    });
+    return sortIcons(filtered);
   }
 
   function renderIcons() {
@@ -182,7 +186,6 @@
       $('#icon-empty-query').textContent = iconState.query ? '\u201C' + iconState.query + '\u201D' : 'these filters';
     }
     iconClear.hidden = !iconState.query;
-    syncIconChips();
     if (iconDialog.open && iconDetail.name) renderIconDialog();
   }
 
@@ -207,14 +210,13 @@
   if ($('#icon-empty-reset')) $('#icon-empty-reset').addEventListener('click', function () {
     iconSearch.value = '';
     iconState.query = '';
-    iconState.category = 'all';
+    iconState.sort = 'popularity';
+    if (iconSort) iconSort.value = 'popularity';
     renderIcons();
     iconSearch.focus();
   });
-  if (iconChips) iconChips.addEventListener('click', function (e) {
-    var btn = e.target.closest('button[data-category]');
-    if (!btn) return;
-    iconState.category = btn.dataset.category;
+  if (iconSort) iconSort.addEventListener('change', function () {
+    iconState.sort = iconSort.value;
     renderIcons();
   });
   if (sizeControl) sizeControl.addEventListener('click', function (e) {

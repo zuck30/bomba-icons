@@ -930,43 +930,32 @@ h6 {
   background: var(--y-blue);
 }
 
-.filter-row {
+.sort-wrap {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.75rem;
-  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  flex-shrink: 0;
 }
 
-.filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem 1.35rem;
-}
-
-.chip {
-  padding: 0.35rem 0 0.3rem;
+.sort-select {
+  height: 36px;
+  padding: 0 0.5rem;
   font-family: var(--font-mono);
   font-size: 0.66rem;
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  line-height: 1.4;
-  color: var(--text-muted);
-  background: transparent;
-  border: 0;
-  border-bottom: 2px solid transparent;
-  border-radius: 0;
-  transition: color 0.3s ease, border-color 0.3s ease;
-}
-
-.chip:hover {
-  color: var(--y-blue);
-}
-
-.chip[aria-pressed='true'] {
   color: var(--y-purple);
-  border-bottom-color: var(--y-purple);
+  background: transparent;
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.sort-select:hover {
+  color: var(--y-blue);
+  border-color: var(--y-blue);
 }
 
 /* ── icon grid (lucide-style tiles) ─────────────────────────── */
@@ -1721,7 +1710,7 @@ code {
 .search-btn:focus-visible,
 .theme-toggle:focus-visible,
 .github-link:focus-visible,
-.chip:focus-visible,
+.sort-select:focus-visible,
 .size-group button:focus-visible,
 .pill-group button:focus-visible,
 .icon-tile-copy:focus-visible,
@@ -2928,10 +2917,9 @@ dialog.dialog[open] {
     justify-content: space-between;
   }
 
-  .filter-row {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 0.5rem;
+  .sort-wrap {
+    width: 100%;
+    justify-content: space-between;
   }
 
   .spec {

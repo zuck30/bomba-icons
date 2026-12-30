@@ -43,9 +43,14 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
             <button type="button" data-size="48" aria-pressed="false">48</button>
           </div>
         </div>
-      </div>
-      <div class="filter-row">
-        <div class="filters" id="icon-chips" role="group" aria-label="filter by category"></div>
+        <div class="sort-wrap">
+          <label class="control-label" for="icon-sort">sort</label>
+          <select class="sort-select" id="icon-sort" aria-label="sort icons">
+            <option value="popularity" selected>popularity</option>
+            <option value="release">release date</option>
+            <option value="name">name</option>
+          </select>
+        </div>
       </div>
     </div>
 

@@ -26,12 +26,14 @@ for (const [name, meta] of Object.entries(iconMeta.icons)) {
 }
 
 const order = new Map(iconMeta.categories.map((c, i) => [c.id, i]));
+const releaseOrder = new Map(Object.keys(iconMeta.icons).map((name, i) => [name, i]));
 const icons = Object.entries(iconMeta.icons)
   .sort(([a, ma], [b, mb]) => order.get(ma.category) - order.get(mb.category) || a.localeCompare(b))
   .map(([name, meta]) => ({
     name,
     category: meta.category,
     tags: meta.tags || [],
+    order: releaseOrder.get(name),
     svg: read('icons', `${name}.svg`).trim(),
   }));
 
