@@ -8,7 +8,7 @@
 
     <div class="desk-scene" id="icon-scene">
       <img src="{{ '/assets/images/usage-desk.png' | relative_url }}" alt="" aria-hidden="true" width="1800" height="1150">
-      <div class="icon-screen-surface" id="icon-preview" data-surface="night">
+      <div class="icon-screen-surface" id="icon-preview" data-surface="white">
         <span class="icon-screen-glyph" id="icon-preview-glyph"></span>
       </div>
     </div>
@@ -36,10 +36,7 @@
     </div>
 
     <div class="dlg-body">
-      <details class="dlg-source" id="icon-source">
-        <summary>view code</summary>
-        <pre class="dlg-code" tabindex="0"><code id="dlg-icon-code"></code></pre>
-      </details>
+      <pre class="dlg-code dlg-code-panel" tabindex="0" aria-label="icon code"><code id="dlg-icon-code"></code></pre>
       <div class="dlg-actions">
         <button class="btn btn-primary" type="button" id="dlg-icon-copy"></button>
         <a class="btn btn-outline" id="dlg-icon-download" download>download .svg</a>

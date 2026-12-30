@@ -322,7 +322,7 @@
   var iconPrevBtn = $('#dlg-icon-prev');
   var iconNextBtn = $('#dlg-icon-next');
   var iconTabs = $$('[data-icon-tab]');
-  var iconDetail = { name: null, tab: 'svg', size: 96, surface: 'night', inkId: 'paper', ink: '#F4F1EA' };
+  var iconDetail = { name: null, tab: 'svg', size: 128, surface: 'white', inkId: 'ocean', ink: '#0071A5' };
 
   var ICON_SURFACES = [
     { id: 'night', label: 'night' },
@@ -331,7 +331,7 @@
     { id: 'white', label: 'white' }
   ];
   var ICON_INKS = [
-    { id: 'paper', label: 'paper', color: '#F4F1EA' },
+    { id: 'paper', label: 'paper', color: '#FFFFFF' },
     { id: 'ink', label: 'ink', color: '#10252F' },
     { id: 'navy', label: 'navy', color: '#07465F' },
     { id: 'ocean', label: 'ocean', color: '#0071A5' }
@@ -378,7 +378,7 @@
     var id = btn.dataset.iconSurface;
     iconDetail.surface = id;
     iconPreview.dataset.surface = id;
-    if (id === 'night' && iconDetail.inkId === 'ink') setIconInk('paper');
+    if (id === 'night' && iconDetail.inkId === 'ink') setIconInk('ocean');
     if (id !== 'night' && iconDetail.inkId === 'paper') setIconInk('ink');
     syncIconPills();
   });
@@ -477,8 +477,6 @@
     var target = nav[idx + step];
     if (!target) return;
     iconDetail.name = target.name;
-    var source = $('#icon-source');
-    if (source) source.open = false;
     renderIconDialog();
     try { history.replaceState(null, '', '#icon/' + target.name); } catch (e) {}
     if (iconPanel) iconPanel.scrollTop = 0;
