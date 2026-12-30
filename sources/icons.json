@@ -7144,6 +7144,1300 @@
       "tags": [
         "trademark"
       ]
+    },
+    "swipe-right": {
+      "category": "actions",
+      "tags": [
+        "right",
+        "swipe"
+      ]
+    },
+    "swipe-left": {
+      "category": "actions",
+      "tags": [
+        "left",
+        "swipe"
+      ]
+    },
+    "tap": {
+      "category": "actions",
+      "tags": [
+        "tap"
+      ]
+    },
+    "double-tap": {
+      "category": "actions",
+      "tags": [
+        "double",
+        "tap"
+      ]
+    },
+    "drag": {
+      "category": "actions",
+      "tags": [
+        "drag"
+      ]
+    },
+    "pinch": {
+      "category": "actions",
+      "tags": [
+        "pinch"
+      ]
+    },
+    "sync": {
+      "category": "actions",
+      "tags": [
+        "sync"
+      ]
+    },
+    "merge": {
+      "category": "actions",
+      "tags": [
+        "merge"
+      ]
+    },
+    "split": {
+      "category": "actions",
+      "tags": [
+        "split"
+      ]
+    },
+    "fullscreen": {
+      "category": "actions",
+      "tags": [
+        "fullscreen"
+      ]
+    },
+    "detach": {
+      "category": "actions",
+      "tags": [
+        "detach"
+      ]
+    },
+    "scroll-up": {
+      "category": "actions",
+      "tags": [
+        "scroll",
+        "up"
+      ]
+    },
+    "scroll-down": {
+      "category": "actions",
+      "tags": [
+        "down",
+        "scroll"
+      ]
+    },
+    "zoom-fit": {
+      "category": "actions",
+      "tags": [
+        "fit",
+        "zoom"
+      ]
+    },
+    "cart-check": {
+      "category": "commerce",
+      "tags": [
+        "cart",
+        "check"
+      ]
+    },
+    "money-bag": {
+      "category": "commerce",
+      "tags": [
+        "bag",
+        "money"
+      ]
+    },
+    "coins-stack": {
+      "category": "commerce",
+      "tags": [
+        "coins",
+        "stack"
+      ]
+    },
+    "bank": {
+      "category": "commerce",
+      "tags": [
+        "bank"
+      ]
+    },
+    "atm": {
+      "category": "commerce",
+      "tags": [
+        "atm"
+      ]
+    },
+    "pos-machine": {
+      "category": "commerce",
+      "tags": [
+        "machine",
+        "pos"
+      ]
+    },
+    "tap-to-pay": {
+      "category": "commerce",
+      "tags": [
+        "pay",
+        "tap",
+        "to"
+      ]
+    },
+    "gift-card": {
+      "category": "commerce",
+      "tags": [
+        "card",
+        "gift"
+      ]
+    },
+    "loyalty-card": {
+      "category": "commerce",
+      "tags": [
+        "card",
+        "loyalty"
+      ]
+    },
+    "discount": {
+      "category": "commerce",
+      "tags": [
+        "discount"
+      ]
+    },
+    "price-drop": {
+      "category": "commerce",
+      "tags": [
+        "drop",
+        "price"
+      ]
+    },
+    "subscription": {
+      "category": "commerce",
+      "tags": [
+        "subscription"
+      ]
+    },
+    "mail-question": {
+      "category": "comms",
+      "tags": [
+        "mail",
+        "question"
+      ]
+    },
+    "mail-alert": {
+      "category": "comms",
+      "tags": [
+        "alert",
+        "mail"
+      ]
+    },
+    "message-heart": {
+      "category": "comms",
+      "tags": [
+        "heart",
+        "message"
+      ]
+    },
+    "message-warning": {
+      "category": "comms",
+      "tags": [
+        "message",
+        "warning"
+      ]
+    },
+    "phone-block": {
+      "category": "comms",
+      "tags": [
+        "block",
+        "phone"
+      ]
+    },
+    "video-call": {
+      "category": "comms",
+      "tags": [
+        "call",
+        "video"
+      ]
+    },
+    "group-call": {
+      "category": "comms",
+      "tags": [
+        "call",
+        "group"
+      ]
+    },
+    "share-2": {
+      "category": "comms",
+      "tags": [
+        "2",
+        "share"
+      ]
+    },
+    "link-2": {
+      "category": "comms",
+      "tags": [
+        "2",
+        "link"
+      ]
+    },
+    "bell-off": {
+      "category": "comms",
+      "tags": [
+        "bell",
+        "off"
+      ]
+    },
+    "bell-plus": {
+      "category": "comms",
+      "tags": [
+        "bell",
+        "plus"
+      ]
+    },
+    "mention": {
+      "category": "comms",
+      "tags": [
+        "mention"
+      ]
+    },
+    "file-search": {
+      "category": "files",
+      "tags": [
+        "file",
+        "search"
+      ]
+    },
+    "folder-heart": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "heart"
+      ]
+    },
+    "folder-star": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "star"
+      ]
+    },
+    "file-lock": {
+      "category": "files",
+      "tags": [
+        "file",
+        "lock"
+      ]
+    },
+    "archive-zip": {
+      "category": "files",
+      "tags": [
+        "archive",
+        "zip"
+      ]
+    },
+    "file-share": {
+      "category": "files",
+      "tags": [
+        "file",
+        "share"
+      ]
+    },
+    "audio-file": {
+      "category": "files",
+      "tags": [
+        "audio",
+        "file"
+      ]
+    },
+    "spreadsheet": {
+      "category": "files",
+      "tags": [
+        "spreadsheet"
+      ]
+    },
+    "presentation-file": {
+      "category": "files",
+      "tags": [
+        "file",
+        "presentation"
+      ]
+    },
+    "file-heart": {
+      "category": "files",
+      "tags": [
+        "file",
+        "heart"
+      ]
+    },
+    "folder-download": {
+      "category": "files",
+      "tags": [
+        "download",
+        "folder"
+      ]
+    },
+    "file-eye": {
+      "category": "files",
+      "tags": [
+        "eye",
+        "file"
+      ]
+    },
+    "seal": {
+      "category": "nature",
+      "tags": [
+        "seal"
+      ]
+    },
+    "walrus": {
+      "category": "nature",
+      "tags": [
+        "walrus"
+      ]
+    },
+    "ostrich": {
+      "category": "nature",
+      "tags": [
+        "ostrich"
+      ]
+    },
+    "bat": {
+      "category": "nature",
+      "tags": [
+        "bat"
+      ]
+    },
+    "moth": {
+      "category": "nature",
+      "tags": [
+        "moth"
+      ]
+    },
+    "firefly": {
+      "category": "nature",
+      "tags": [
+        "firefly"
+      ]
+    },
+    "clam": {
+      "category": "nature",
+      "tags": [
+        "clam"
+      ]
+    },
+    "oyster": {
+      "category": "nature",
+      "tags": [
+        "oyster"
+      ]
+    },
+    "urchin": {
+      "category": "nature",
+      "tags": [
+        "urchin"
+      ]
+    },
+    "anemone": {
+      "category": "nature",
+      "tags": [
+        "anemone"
+      ]
+    },
+    "coral": {
+      "category": "nature",
+      "tags": [
+        "coral"
+      ]
+    },
+    "seaweed": {
+      "category": "nature",
+      "tags": [
+        "seaweed"
+      ]
+    },
+    "orchid": {
+      "category": "nature",
+      "tags": [
+        "orchid"
+      ]
+    },
+    "daffodil": {
+      "category": "nature",
+      "tags": [
+        "daffodil"
+      ]
+    },
+    "violet": {
+      "category": "nature",
+      "tags": [
+        "violet"
+      ]
+    },
+    "herb": {
+      "category": "nature",
+      "tags": [
+        "herb"
+      ]
+    },
+    "fig": {
+      "category": "food",
+      "tags": [
+        "fig"
+      ]
+    },
+    "dates": {
+      "category": "food",
+      "tags": [
+        "dates"
+      ]
+    },
+    "almond": {
+      "category": "food",
+      "tags": [
+        "almond"
+      ]
+    },
+    "hazelnut": {
+      "category": "food",
+      "tags": [
+        "hazelnut"
+      ]
+    },
+    "coconut": {
+      "category": "food",
+      "tags": [
+        "coconut"
+      ]
+    },
+    "pineapple": {
+      "category": "food",
+      "tags": [
+        "pineapple"
+      ]
+    },
+    "mango": {
+      "category": "food",
+      "tags": [
+        "mango"
+      ]
+    },
+    "dragon-fruit": {
+      "category": "food",
+      "tags": [
+        "dragon",
+        "fruit"
+      ]
+    },
+    "cantaloupe": {
+      "category": "food",
+      "tags": [
+        "cantaloupe"
+      ]
+    },
+    "plum": {
+      "category": "food",
+      "tags": [
+        "plum"
+      ]
+    },
+    "macaron": {
+      "category": "food",
+      "tags": [
+        "macaron"
+      ]
+    },
+    "lemonade": {
+      "category": "food",
+      "tags": [
+        "lemonade"
+      ]
+    },
+    "hail-storm": {
+      "category": "weather",
+      "tags": [
+        "hail",
+        "storm"
+      ]
+    },
+    "ice-crystals": {
+      "category": "weather",
+      "tags": [
+        "crystals",
+        "ice"
+      ]
+    },
+    "wind-gust": {
+      "category": "weather",
+      "tags": [
+        "gust",
+        "wind"
+      ]
+    },
+    "monsoon": {
+      "category": "weather",
+      "tags": [
+        "monsoon"
+      ]
+    },
+    "blizzard": {
+      "category": "weather",
+      "tags": [
+        "blizzard"
+      ]
+    },
+    "freezing-rain": {
+      "category": "weather",
+      "tags": [
+        "freezing",
+        "rain"
+      ]
+    },
+    "dawn": {
+      "category": "weather",
+      "tags": [
+        "dawn"
+      ]
+    },
+    "dusk": {
+      "category": "weather",
+      "tags": [
+        "dusk"
+      ]
+    },
+    "wind-direction": {
+      "category": "weather",
+      "tags": [
+        "direction",
+        "wind"
+      ]
+    },
+    "rainbow-cloud": {
+      "category": "weather",
+      "tags": [
+        "cloud",
+        "rainbow"
+      ]
+    },
+    "towel": {
+      "category": "household",
+      "tags": [
+        "towel"
+      ]
+    },
+    "bath-mat": {
+      "category": "household",
+      "tags": [
+        "bath",
+        "mat"
+      ]
+    },
+    "shower-curtain": {
+      "category": "household",
+      "tags": [
+        "curtain",
+        "shower"
+      ]
+    },
+    "cutting-board": {
+      "category": "household",
+      "tags": [
+        "board",
+        "cutting"
+      ]
+    },
+    "knife-block": {
+      "category": "household",
+      "tags": [
+        "block",
+        "knife"
+      ]
+    },
+    "spice-rack": {
+      "category": "household",
+      "tags": [
+        "rack",
+        "spice"
+      ]
+    },
+    "trash-can": {
+      "category": "household",
+      "tags": [
+        "can",
+        "trash"
+      ]
+    },
+    "recycle-bin": {
+      "category": "household",
+      "tags": [
+        "bin",
+        "recycle"
+      ]
+    },
+    "broom": {
+      "category": "household",
+      "tags": [
+        "broom"
+      ]
+    },
+    "mop": {
+      "category": "household",
+      "tags": [
+        "mop"
+      ]
+    },
+    "laundry-basket": {
+      "category": "household",
+      "tags": [
+        "basket",
+        "laundry"
+      ]
+    },
+    "shoe-rack": {
+      "category": "household",
+      "tags": [
+        "rack",
+        "shoe"
+      ]
+    },
+    "scanner": {
+      "category": "devices",
+      "tags": [
+        "scanner"
+      ]
+    },
+    "smart-lock": {
+      "category": "devices",
+      "tags": [
+        "lock",
+        "smart"
+      ]
+    },
+    "video-doorbell": {
+      "category": "devices",
+      "tags": [
+        "doorbell",
+        "video"
+      ]
+    },
+    "smoke-detector": {
+      "category": "devices",
+      "tags": [
+        "detector",
+        "smoke"
+      ]
+    },
+    "motion-sensor": {
+      "category": "devices",
+      "tags": [
+        "motion",
+        "sensor"
+      ]
+    },
+    "remote-control": {
+      "category": "devices",
+      "tags": [
+        "control",
+        "remote"
+      ]
+    },
+    "racing-wheel": {
+      "category": "devices",
+      "tags": [
+        "racing",
+        "wheel"
+      ]
+    },
+    "charging-dock": {
+      "category": "devices",
+      "tags": [
+        "charging",
+        "dock"
+      ]
+    },
+    "usb-drive": {
+      "category": "devices",
+      "tags": [
+        "drive",
+        "usb"
+      ]
+    },
+    "card-reader": {
+      "category": "devices",
+      "tags": [
+        "card",
+        "reader"
+      ]
+    },
+    "barcode-scanner": {
+      "category": "devices",
+      "tags": [
+        "barcode",
+        "scanner"
+      ]
+    },
+    "minipc": {
+      "category": "devices",
+      "tags": [
+        "minipc"
+      ]
+    },
+    "thumbs-down": {
+      "category": "people",
+      "tags": [
+        "down",
+        "thumbs"
+      ]
+    },
+    "ok-hand": {
+      "category": "people",
+      "tags": [
+        "hand",
+        "ok"
+      ]
+    },
+    "call-me": {
+      "category": "people",
+      "tags": [
+        "call",
+        "me"
+      ]
+    },
+    "fist": {
+      "category": "people",
+      "tags": [
+        "fist"
+      ]
+    },
+    "open-hand": {
+      "category": "people",
+      "tags": [
+        "hand",
+        "open"
+      ]
+    },
+    "shrug": {
+      "category": "people",
+      "tags": [
+        "shrug"
+      ]
+    },
+    "facepalm": {
+      "category": "people",
+      "tags": [
+        "facepalm"
+      ]
+    },
+    "bow": {
+      "category": "people",
+      "tags": [
+        "bow"
+      ]
+    },
+    "person-stretching": {
+      "category": "people",
+      "tags": [
+        "person",
+        "stretching"
+      ]
+    },
+    "person-juggling": {
+      "category": "people",
+      "tags": [
+        "juggling",
+        "person"
+      ]
+    },
+    "person-carrying": {
+      "category": "people",
+      "tags": [
+        "carrying",
+        "person"
+      ]
+    },
+    "person-pulling": {
+      "category": "people",
+      "tags": [
+        "person",
+        "pulling"
+      ]
+    },
+    "screen-share": {
+      "category": "media",
+      "tags": [
+        "screen",
+        "share"
+      ]
+    },
+    "screen-record": {
+      "category": "media",
+      "tags": [
+        "record",
+        "screen"
+      ]
+    },
+    "live-stream": {
+      "category": "media",
+      "tags": [
+        "live",
+        "stream"
+      ]
+    },
+    "flip-camera": {
+      "category": "media",
+      "tags": [
+        "camera",
+        "flip"
+      ]
+    },
+    "timelapse": {
+      "category": "media",
+      "tags": [
+        "timelapse"
+      ]
+    },
+    "burst-mode": {
+      "category": "media",
+      "tags": [
+        "burst",
+        "mode"
+      ]
+    },
+    "panorama": {
+      "category": "media",
+      "tags": [
+        "panorama"
+      ]
+    },
+    "mic-stand": {
+      "category": "media",
+      "tags": [
+        "mic",
+        "stand"
+      ]
+    },
+    "mixer": {
+      "category": "media",
+      "tags": [
+        "mixer"
+      ]
+    },
+    "cassette": {
+      "category": "media",
+      "tags": [
+        "cassette"
+      ]
+    },
+    "tab-bar": {
+      "category": "interface",
+      "tags": [
+        "bar",
+        "tab"
+      ]
+    },
+    "breadcrumb": {
+      "category": "interface",
+      "tags": [
+        "breadcrumb"
+      ]
+    },
+    "pagination": {
+      "category": "interface",
+      "tags": [
+        "pagination"
+      ]
+    },
+    "stepper": {
+      "category": "interface",
+      "tags": [
+        "stepper"
+      ]
+    },
+    "timeline": {
+      "category": "interface",
+      "tags": [
+        "timeline"
+      ]
+    },
+    "accordion": {
+      "category": "interface",
+      "tags": [
+        "accordion"
+      ]
+    },
+    "carousel": {
+      "category": "interface",
+      "tags": [
+        "carousel"
+      ]
+    },
+    "banner": {
+      "category": "interface",
+      "tags": [
+        "banner"
+      ]
+    },
+    "toast": {
+      "category": "interface",
+      "tags": [
+        "toast"
+      ]
+    },
+    "modal": {
+      "category": "interface",
+      "tags": [
+        "modal"
+      ]
+    },
+    "drawer": {
+      "category": "interface",
+      "tags": [
+        "drawer"
+      ]
+    },
+    "bottom-sheet": {
+      "category": "interface",
+      "tags": [
+        "bottom",
+        "sheet"
+      ]
+    },
+    "popover": {
+      "category": "interface",
+      "tags": [
+        "popover"
+      ]
+    },
+    "tooltip": {
+      "category": "interface",
+      "tags": [
+        "tooltip"
+      ]
+    },
+    "avatar-group": {
+      "category": "interface",
+      "tags": [
+        "avatar",
+        "group"
+      ]
+    },
+    "skeleton": {
+      "category": "interface",
+      "tags": [
+        "skeleton"
+      ]
+    },
+    "kbd": {
+      "category": "interface",
+      "tags": [
+        "kbd"
+      ]
+    },
+    "input-field": {
+      "category": "interface",
+      "tags": [
+        "field",
+        "input"
+      ]
+    },
+    "otp-input": {
+      "category": "interface",
+      "tags": [
+        "input",
+        "otp"
+      ]
+    },
+    "gradient": {
+      "category": "interface",
+      "tags": [
+        "gradient"
+      ]
+    },
+    "shadow": {
+      "category": "interface",
+      "tags": [
+        "shadow"
+      ]
+    },
+    "cutout": {
+      "category": "interface",
+      "tags": [
+        "cutout"
+      ]
+    },
+    "badge-dot": {
+      "category": "interface",
+      "tags": [
+        "badge",
+        "dot"
+      ]
+    },
+    "progress-bar": {
+      "category": "interface",
+      "tags": [
+        "bar",
+        "progress"
+      ]
+    },
+    "plus-minus": {
+      "category": "numbers",
+      "tags": [
+        "minus",
+        "plus"
+      ]
+    },
+    "fraction": {
+      "category": "numbers",
+      "tags": [
+        "fraction"
+      ]
+    },
+    "cent": {
+      "category": "symbols",
+      "tags": [
+        "cent"
+      ]
+    },
+    "euro": {
+      "category": "symbols",
+      "tags": [
+        "euro"
+      ]
+    },
+    "pound": {
+      "category": "symbols",
+      "tags": [
+        "pound"
+      ]
+    },
+    "yen": {
+      "category": "symbols",
+      "tags": [
+        "yen"
+      ]
+    },
+    "heptagon": {
+      "category": "shapes",
+      "tags": [
+        "heptagon"
+      ]
+    },
+    "nonagon": {
+      "category": "shapes",
+      "tags": [
+        "nonagon"
+      ]
+    },
+    "decagon": {
+      "category": "shapes",
+      "tags": [
+        "decagon"
+      ]
+    },
+    "chevron": {
+      "category": "shapes",
+      "tags": [
+        "chevron"
+      ]
+    },
+    "superscript": {
+      "category": "text",
+      "tags": [
+        "superscript"
+      ]
+    },
+    "subscript": {
+      "category": "text",
+      "tags": [
+        "subscript"
+      ]
+    },
+    "justify": {
+      "category": "text",
+      "tags": [
+        "justify"
+      ]
+    },
+    "case-toggle": {
+      "category": "text",
+      "tags": [
+        "case",
+        "toggle"
+      ]
+    },
+    "smoothie": {
+      "category": "food",
+      "tags": [
+        "smoothie"
+      ]
+    },
+    "milkshake": {
+      "category": "food",
+      "tags": [
+        "milkshake"
+      ]
+    },
+    "eclair": {
+      "category": "food",
+      "tags": [
+        "eclair"
+      ]
+    },
+    "crepe": {
+      "category": "food",
+      "tags": [
+        "crepe"
+      ]
+    },
+    "pudding": {
+      "category": "food",
+      "tags": [
+        "pudding"
+      ]
+    },
+    "sundae": {
+      "category": "food",
+      "tags": [
+        "sundae"
+      ]
+    },
+    "parfait": {
+      "category": "food",
+      "tags": [
+        "parfait"
+      ]
+    },
+    "juice-box": {
+      "category": "food",
+      "tags": [
+        "box",
+        "juice"
+      ]
+    },
+    "gorilla": {
+      "category": "nature",
+      "tags": [
+        "gorilla"
+      ]
+    },
+    "lemur": {
+      "category": "nature",
+      "tags": [
+        "lemur"
+      ]
+    },
+    "pelican": {
+      "category": "nature",
+      "tags": [
+        "pelican"
+      ]
+    },
+    "puffin": {
+      "category": "nature",
+      "tags": [
+        "puffin"
+      ]
+    },
+    "toucan": {
+      "category": "nature",
+      "tags": [
+        "toucan"
+      ]
+    },
+    "beetle": {
+      "category": "nature",
+      "tags": [
+        "beetle"
+      ]
+    },
+    "centipede": {
+      "category": "nature",
+      "tags": [
+        "centipede"
+      ]
+    },
+    "pufferfish": {
+      "category": "nature",
+      "tags": [
+        "pufferfish"
+      ]
+    },
+    "water-lily": {
+      "category": "nature",
+      "tags": [
+        "lily",
+        "water"
+      ]
+    },
+    "cattail": {
+      "category": "nature",
+      "tags": [
+        "cattail"
+      ]
+    },
+    "camper": {
+      "category": "transport",
+      "tags": [
+        "camper"
+      ]
+    },
+    "pickup": {
+      "category": "transport",
+      "tags": [
+        "pickup"
+      ]
+    },
+    "convertible": {
+      "category": "transport",
+      "tags": [
+        "convertible"
+      ]
+    },
+    "monster-truck": {
+      "category": "transport",
+      "tags": [
+        "monster",
+        "truck"
+      ]
+    },
+    "snowplow": {
+      "category": "transport",
+      "tags": [
+        "snowplow"
+      ]
+    },
+    "tow-truck": {
+      "category": "transport",
+      "tags": [
+        "tow",
+        "truck"
+      ]
+    },
+    "chess-pawn": {
+      "category": "gaming",
+      "tags": [
+        "chess",
+        "pawn"
+      ]
+    },
+    "chess-board": {
+      "category": "gaming",
+      "tags": [
+        "board",
+        "chess"
+      ]
+    },
+    "slot-machine": {
+      "category": "gaming",
+      "tags": [
+        "machine",
+        "slot"
+      ]
+    },
+    "claw-machine": {
+      "category": "gaming",
+      "tags": [
+        "claw",
+        "machine"
+      ]
     }
   }
 }
