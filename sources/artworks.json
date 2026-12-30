@@ -13,7 +13,11 @@
     "macbook-pro",
     "macbook-air",
     "windows-pc",
-    "linux-pc"
+    "linux-pc",
+    "headset",
+    "ipod",
+    "airpods",
+    "man-face"
   ],
   "artworks": {
     "analytics-desk": {
@@ -154,6 +158,46 @@
         "tux",
         "terminal",
         "laptop"
+      ]
+    },
+    "headset": {
+      "title": "headset",
+      "description": "a gaming headset with a cushioned headband, ear cups, and a boom mic, with sound waves on both sides.",
+      "tags": [
+        "headset",
+        "headphones",
+        "audio",
+        "mic"
+      ]
+    },
+    "ipod": {
+      "title": "ipod",
+      "description": "a classic ipod with a click wheel, a now playing screen, and wired earbuds on the desk.",
+      "tags": [
+        "ipod",
+        "music",
+        "player",
+        "earbuds"
+      ]
+    },
+    "airpods": {
+      "title": "airpods",
+      "description": "an open airpods case with two buds inside, a loose bud on the desk, and a floating music note.",
+      "tags": [
+        "airpods",
+        "earbuds",
+        "audio",
+        "music"
+      ]
+    },
+    "man-face": {
+      "title": "man face",
+      "description": "a close-up portrait of a man reclining against a tan leather backrest, short curled hair, calm sleepy gaze, and a trimmed goatee.",
+      "tags": [
+        "portrait",
+        "face",
+        "man",
+        "leather"
       ]
     }
   }
