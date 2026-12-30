@@ -8,18 +8,6 @@
     </linearGradient>
   </defs>
 
-  <!-- ambient -->
-  <circle cx="62" cy="76" r="48" fill="#F1C74F" opacity=".28"/>
-  <circle cx="340" cy="62" r="30" fill="#88CBE4" opacity=".3"/>
-  <g fill="#07465F" opacity=".12">
-    <circle cx="18" cy="20" r="1.6"/><circle cx="40" cy="20" r="1.6"/><circle cx="62" cy="20" r="1.6"/>
-    <circle cx="18" cy="42" r="1.6"/><circle cx="40" cy="42" r="1.6"/>
-  </g>
-  <g fill="none" stroke="#0071A5" stroke-opacity=".45" stroke-width="2.2" stroke-linecap="round">
-    <path d="M322 16h40M322 24h26"/>
-  </g>
-  <circle cx="378" cy="22" r="5" fill="#F47D41"/>
-
   <!-- desk -->
   <ellipse cx="200" cy="338" rx="182" ry="16" fill="#07465F" opacity=".10"/>
   <rect x="12" y="322" width="376" height="8" rx="4" fill="#A9C4D3"/>

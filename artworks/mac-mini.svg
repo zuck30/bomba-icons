@@ -5,17 +5,6 @@
     </linearGradient>
   </defs>
 
-  <!-- ambient -->
-  <circle cx="344" cy="64" r="48" fill="#F1C74F" opacity=".24"/>
-  <circle cx="52" cy="56" r="20" fill="#88CBE4" opacity=".3"/>
-  <g fill="#07465F" opacity=".12">
-    <circle cx="320" cy="120" r="1.6"/><circle cx="342" cy="120" r="1.6"/><circle cx="320" cy="142" r="1.6"/>
-    <circle cx="44" cy="110" r="1.6"/><circle cx="66" cy="110" r="1.6"/>
-  </g>
-  <g fill="#88CBE4" opacity=".6">
-    <circle cx="80" cy="44" r="3"/><circle cx="94" cy="44" r="3"/>
-  </g>
-
   <!-- desk -->
   <ellipse cx="200" cy="338" rx="182" ry="16" fill="#07465F" opacity=".10"/>
   <rect x="12" y="322" width="376" height="8" rx="4" fill="#A9C4D3"/>
@@ -55,8 +44,4 @@
     <path d="M37 206h26M37 215h19M37 224h13" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <!-- coffee -->
-  <path d="M334 278h30l-4 32h-22z" fill="#F47D41"/>
-  <path d="M364 285c9 0 10 13 0 13" fill="none" stroke="#F47D41" stroke-width="4" stroke-linecap="round"/>
-  <rect x="332" y="274" width="34" height="7" rx="3.5" fill="#FFFFFF" opacity=".9"/>
-</svg>
+  </svg>
