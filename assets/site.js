@@ -333,7 +333,7 @@
   var ICON_INKS = [
     { id: 'paper', label: 'paper', color: '#FFFFFF' },
     { id: 'ink', label: 'ink', color: '#10252F' },
-    { id: 'navy', label: 'navy', color: '#07465F' },
+    { id: 'selcom', label: 'selcom', color: '#E80032' },
     { id: 'ocean', label: 'ocean', color: '#0071A5' }
   ];
   var ICON_SIZES = [32, 64, 96, 128];
