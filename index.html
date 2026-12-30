@@ -139,12 +139,12 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
           <filter id="glass-refract" x="-10%" y="-10%" width="120%" height="120%">
             <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="soft" />
             <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='64'><defs><radialGradient id='g' cx='50%' cy='50%' r='50%'><stop offset='60%' stop-color='%23808080'/><stop offset='100%' stop-color='%23000'/></radialGradient></defs><rect width='160' height='64' fill='url(%23g)'/></svg>" result="map" />
-            <feDisplacementMap in="soft" in2="map" scale="30" xChannelSelector="R" yChannelSelector="G" />
+            <feDisplacementMap in="soft" in2="map" scale="48" xChannelSelector="R" yChannelSelector="G" />
           </filter>
           <filter id="glass-refract-aberration" x="-10%" y="-10%" width="120%" height="120%">
             <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="soft" />
             <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='64'><defs><radialGradient id='g' cx='50%' cy='50%' r='50%'><stop offset='60%' stop-color='%23808080'/><stop offset='100%' stop-color='%23000'/></radialGradient></defs><rect width='160' height='64' fill='url(%23g)'/></svg>" result="map" />
-            <feDisplacementMap in="soft" in2="map" scale="30" xChannelSelector="R" yChannelSelector="G" result="disp" />
+            <feDisplacementMap in="soft" in2="map" scale="48" xChannelSelector="R" yChannelSelector="G" result="disp" />
             <feColorMatrix in="disp" type="matrix" values="1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" result="redraw" />
             <feOffset in="redraw" dx="2.5" dy="0" result="red" />
             <feColorMatrix in="disp" type="matrix" values="0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0" result="green" />

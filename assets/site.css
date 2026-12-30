@@ -502,9 +502,9 @@ h6 {
     120deg,
     rgba(255, 255, 255, 0.12) 0%,
     rgba(255, 255, 255, 0.9) 25%,
-    rgba(181, 166, 66, 0.95) 45%,
+    rgba(109, 187, 232, 0.95) 45%,
     rgba(255, 255, 255, 0.2) 65%,
-    rgba(181, 166, 66, 0.95) 85%,
+    rgba(139, 121, 177, 0.95) 85%,
     rgba(255, 255, 255, 0.45) 100%
   );
   -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
@@ -1526,7 +1526,7 @@ code {
 }
 
 .desk-dock {
-  --glass-surface: rgba(18, 18, 22, 0.48);
+  --glass-surface: rgba(14, 18, 24, 0.26);
   position: relative;
   z-index: 2;
   isolation: isolate;
@@ -1543,8 +1543,8 @@ code {
   background: var(--glass-surface);
   border: 0;
   border-radius: 999px;
-  -webkit-backdrop-filter: saturate(1.6) blur(10px);
-  backdrop-filter: saturate(1.6) blur(10px);
+  -webkit-backdrop-filter: saturate(1.8) blur(6px);
+  backdrop-filter: saturate(1.8) blur(6px);
   box-shadow:
     0 12px 32px rgba(6, 12, 20, 0.2),
     inset 0 0 0 0.5px rgba(255, 255, 255, 0.6),
@@ -1553,7 +1553,7 @@ code {
 }
 
 [data-theme='light'] .desk-dock {
-  --glass-surface: rgba(255, 255, 255, 0.52);
+  --glass-surface: rgba(255, 255, 255, 0.3);
 }
 
 .desk-dock::before {
@@ -1563,12 +1563,16 @@ code {
   z-index: 0;
   border-radius: inherit;
   pointer-events: none;
-  background: linear-gradient(
-    135deg,
-    rgba(255, 255, 255, 0.6),
-    rgba(255, 255, 255, 0.08) 45%,
-    rgba(255, 255, 255, 0) 70%
-  );
+  background:
+    linear-gradient(115deg, transparent 35%, rgba(255, 255, 255, 0.28) 48%, rgba(255, 255, 255, 0.05) 58%, transparent 72%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.06) 45%, rgba(255, 255, 255, 0) 70%);
+  background-size: 260% 100%, 100% 100%;
+  animation: water-sheen 7s ease-in-out infinite alternate;
+}
+
+@keyframes water-sheen {
+  from { background-position: 120% 0, 0 0; }
+  to { background-position: -30% 0, 0 0; }
 }
 
 .desk-dock::after {
@@ -1663,13 +1667,17 @@ code {
   z-index: 1;
 }
 
+.desk-dock .code-tab {
+  color: #d7d7de;
+}
+
 @supports (backdrop-filter: url(#glass-refract)) {
   .desk-dock::before {
-    backdrop-filter: saturate(1.6) blur(2px) url(#glass-refract);
+    backdrop-filter: saturate(1.8) blur(1.5px) url(#glass-refract);
   }
 
   .desk-dock:active::before {
-    backdrop-filter: saturate(1.6) blur(2px) url(#glass-refract-aberration);
+    backdrop-filter: saturate(1.8) blur(1.5px) url(#glass-refract-aberration);
   }
 }
 
