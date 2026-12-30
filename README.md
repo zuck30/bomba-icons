@@ -1,19 +1,26 @@
 # bomba icons
 
-icons and svgs for professional aesthetics front-end engineers with good taste in ui.
+icons and svg scenes for front-end engineers with good taste in ui.
 
 63 hand-drawn stroke icons on a 24px grid and 6 layered inline svg scenes, plus a jekyll gallery that deploys to github pages. plain files only: no dependencies, no tracking, no runtime.
 
-![bomba icons showcase](docs/preview.png)
+## artwork previews
+
+| | | |
+| --- | --- | --- |
+| ![analytics desk](artworks/analytics-desk.svg) | ![design system](artworks/design-system.svg) | ![terminal desk](artworks/terminal-desk.svg) |
+| ![wireframe to ui](artworks/wireframe-to-ui.svg) | ![responsive web](artworks/responsive-web.svg) | ![commerce flow](artworks/commerce-flow.svg) |
+
+all icons and artworks are transparent svg files. the six scenes above are embedded straight from `artworks/`.
 
 ## what is inside
 
-- **63 icons** in `icons/` — one stroke family on a 24 × 24 grid, `1.75` stroke width, round caps and joins, `currentColor`, no hard-coded hex. filled dots are the only fills.
-- **6 artworks** in `artworks/` — 400 × 400 layered desk scenes with transparent canvases, two-stop metal and screen ramps, and prefixed ids per scene.
-- **generated manifests** in `data/` — `data/icons.json`, `data/artworks.json`, and browser-ready `data/icons.js` / `data/artworks.js` (`window.BOMBA_ICONS`, `window.BOMBA_ARTWORKS`).
-- **sources** in `sources/` — category, tags and copy for every icon and artwork.
-- **showcase site** — `index.html`, `assets/site.css`, `assets/site.js`, and jekyll layouts in `_layouts/` and `_includes/`.
-- **scripts** in `scripts/` — zero-dependency node scripts for building manifests and validating every svg.
+- 63 icons in `icons/`: one stroke family on a 24 × 24 grid, `1.75` stroke width, round caps and joins, `currentColor`, no hard-coded hex. filled dots are the only fills.
+- 6 artworks in `artworks/`: 400 × 400 layered desk scenes with transparent canvases, two-stop metal and screen ramps, and prefixed ids per scene.
+- generated manifests in `data/`: `data/icons.json`, `data/artworks.json`, and browser-ready `data/icons.js` / `data/artworks.js` (`window.BOMBA_ICONS`, `window.BOMBA_ARTWORKS`).
+- sources in `sources/`: category, tags and copy for every icon and artwork.
+- gallery site: `index.html`, `assets/site.css`, `assets/site.js`, bundled fonts in `assets/fonts/`, and jekyll layouts in `_layouts/` and `_includes/`.
+- scripts in `scripts/`: zero-dependency node scripts for building manifests and validating every svg.
 
 ## icon categories
 
@@ -67,16 +74,17 @@ rebuild manifests and validate the whole set after any edit:
 npm run verify
 ```
 
-## the showcase site
+## the gallery site
 
-`index.html` is a jekyll page rendered from the generated `data/*.js` manifests. no framework, no external fonts, no network requests.
+`index.html` is a jekyll page rendered from the generated `data/*.js` manifests. no framework, no external requests at runtime.
 
 - search icons by name or tag, press `/` to focus the search, filter by category, preview at 16, 20, 24, 32 or 48px
 - open any icon for svg and jsx snippets with camelCase attributes, copy or download, preview on paper, white, sky, night, ink or orange surfaces with six ink colors and a 24–160px size slider
 - artworks gallery with paper, night and sky surfaces; open a scene for copy, download, source and prev/next navigation
 - shareable deep links: `#icon/search`, `#artwork/analytics-desk`
+- command palette with `⌘K` or `Ctrl+K` to search sections, icons and artworks
 - light and dark theme, stored in `localStorage`
-- keyboard friendly: native `<dialog>` focus handling, escape closes, arrow keys move between tabs
+- keyboard friendly: native `<dialog>` focus handling, escape closes dialogs and the palette
 
 ### hosting on github pages
 
@@ -87,7 +95,7 @@ deployment runs through github actions in `.github/workflows/jekyll.yml`, the sa
 3. ruby 3.3 with the `github-pages` gem builds `_site` using the pages `baseurl`
 4. `actions/deploy-pages` publishes the artifact
 
-in the repository settings, set **pages → build and deployment → source** to **github actions**. no local build output is committed; `_site/` and `.jekyll-cache/` are ignored.
+in the repository settings, set pages → build and deployment → source to github actions. no local build output is committed; `_site/` and `.jekyll-cache/` are ignored.
 
 ## adding an icon
 
@@ -158,13 +166,12 @@ bomba-icons/
 ├── sources/                icons.json + artworks.json (category, tags, copy)
 ├── data/                   generated icons/artworks .json and .js manifests
 ├── scripts/                build.mjs, check-icons.mjs, check-svg.mjs
-├── assets/                 site.css + site.js for the gallery
-├── _layouts/ _includes/    jekyll layout, header, footer, dialogs
+├── assets/                 site.css, site.js and fonts for the gallery
+├── _layouts/ _includes/    jekyll layout, header, footer, dialogs, command palette
 ├── _config.yml             jekyll config and excludes
 ├── Gemfile Gemfile.lock    ruby gems for github pages
 ├── .github/workflows/      jekyll.yml pages deployment
 ├── index.html              gallery page
-├── docs/preview.png        screenshot used in this readme
 ├── LICENSE                 mit
 └── package.json            npm scripts
 ```

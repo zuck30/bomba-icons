@@ -1,36 +1,40 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
-  <meta name="theme-color" content="#F4F1EA">
+  <meta name="theme-color" content="#0f0f11">
   <meta property="og:title" content="{{ page.title | default: site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13.5' cy='19.5' r='8.6' fill='%2307465F'/%3E%3Crect x='19.1' y='8.7' width='6.4' height='4.8' rx='2' transform='rotate(-45 22.3 11.1)' fill='%2307465F'/%3E%3Cpath d='M24.6 8.8c1.2-1.7 2.9-2.5 4.6-2.2' fill='none' stroke='%2307465F' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M28.6 1.3l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z' fill='%23F47D41'/%3E%3Ccircle cx='10.4' cy='16.6' r='2.3' fill='%2388CBE4'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13.5' cy='19.5' r='8.6' fill='%23B5A642'/%3E%3Crect x='19.1' y='8.7' width='6.4' height='4.8' rx='2' transform='rotate(-45 22.3 11.1)' fill='%23B5A642'/%3E%3Cpath d='M24.6 8.8c1.2-1.7 2.9-2.5 4.6-2.2' fill='none' stroke='%23B5A642' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M28.6 1.3l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z' fill='%23F97316'/%3E%3C/svg%3E">
   <script>
     (function () {
       try {
         var stored = localStorage.getItem('bomba-theme');
-        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (dark) document.documentElement.dataset.theme = 'dark';
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0f0f11' : '#ffffff');
       } catch (e) {}
     })();
   </script>
   <script>window.BOMBA_BASE = {{ '/' | relative_url | jsonify }};</script>
+  <link rel="preload" href="{{ '/assets/fonts/francode.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
   <a class="skip-link" href="#icons">skip to icons</a>
   {% include header.html %}
-  <main id="top">
+  <main id="top" class="main">
     {{ content }}
   </main>
   {% include footer.html %}
   {% include dialogs.html %}
-  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  {% include command.html %}
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="{{ '/data/icons.js' | relative_url }}"></script>
   <script src="{{ '/data/artworks.js' | relative_url }}"></script>
   <script src="{{ '/assets/site.js' | relative_url }}"></script>

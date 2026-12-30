@@ -1,24 +1,40 @@
-<header class="site-head">
-  <div class="wrap head-inner">
-    <a class="brand" href="{{ '/' | relative_url }}#top" aria-label="bomba icons home">
-      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
-        <circle cx="13.5" cy="19.5" r="8.6" fill="currentColor"/>
-        <rect x="19.1" y="8.7" width="6.4" height="4.8" rx="2" transform="rotate(-45 22.3 11.1)" fill="currentColor"/>
-        <path d="M24.6 8.8c1.2-1.7 2.9-2.5 4.6-2.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-        <circle cx="10.4" cy="16.6" r="2.3" fill="#88CBE4"/>
-        <path d="M28.6 1.3l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z" fill="#F47D41"/>
-      </svg>
-      <span class="brand-name">bomba</span>
-      <span class="brand-sub mono">icons</span>
+<header class="header" role="banner">
+  <div class="wrapper header-inner">
+    <a href="{{ '/' | relative_url }}" class="logo" aria-label="bomba icons home">
+      <span>bomba icons</span>
     </a>
-    <nav class="head-nav mono" aria-label="sections">
-      <a href="#icons">icons</a>
-      <a href="#artworks">artworks</a>
-      <a href="#usage">usage</a>
+
+    <nav class="nav" id="main-nav" role="navigation" aria-label="main navigation">
+      <a href="#icons" class="nav-item">
+        <span class="nav-ico" data-ui-icon="grid" aria-hidden="true"></span>
+        icons
+      </a>
+      <a href="#artworks" class="nav-item">
+        <span class="nav-ico" data-ui-icon="image" aria-hidden="true"></span>
+        artworks
+      </a>
+      <a href="#usage" class="nav-item">
+        <span class="nav-ico" data-ui-icon="code" aria-hidden="true"></span>
+        usage
+      </a>
+      <a href="{{ '/data/icons.json' | relative_url }}" class="nav-item" download>
+        <span class="nav-ico" data-ui-icon="download" aria-hidden="true"></span>
+        manifest
+      </a>
     </nav>
-    <div class="head-tools">
-      <a class="head-data mono" href="{{ '/data/icons.json' | relative_url }}" download>icons.json <span data-ui-icon="download"></span></a>
-      <button class="icon-btn theme-btn" type="button" id="theme-toggle" aria-label="switch to dark theme"></button>
+
+    <div class="header-actions">
+      <button class="search-btn" type="button" id="open-command" aria-label="Search (Cmd+K)" aria-keyshortcuts="Meta+K Control+K">
+        <span class="search-label">⌘K</span>
+        <span class="search-ico" data-ui-icon="search" aria-hidden="true"></span>
+      </button>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="toggle theme"></button>
+      <a href="https://github.com/zuck30/bomba-icons" class="github-link" target="_blank" rel="noopener" aria-label="GitHub">
+        <span data-ui-icon="git-branch" aria-hidden="true"></span>
+      </a>
+      <button class="nav-toggle" type="button" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span class="hamburger"></span>
+      </button>
     </div>
   </div>
 </header>

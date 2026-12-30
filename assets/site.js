@@ -101,18 +101,21 @@
   /* ── theme ─────────────────────────────────────────────────── */
   var themeBtn = $('#theme-toggle');
   var darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+  var themeMeta = document.querySelector('meta[name="theme-color"]');
 
+  function applyTheme(dark) {
+    root.setAttribute('data-theme', dark ? 'dark' : 'light');
+    if (themeMeta) themeMeta.setAttribute('content', dark ? '#0f0f11' : '#ffffff');
+  }
   function renderThemeBtn() {
-    var dark = root.dataset.theme === 'dark';
-    themeBtn.innerHTML = uiIcon(dark ? 'sun' : 'moon');
-    var label = dark ? 'switch to light theme' : 'switch to dark theme';
-    themeBtn.setAttribute('aria-label', label);
-    themeBtn.title = label;
+    var dark = root.getAttribute('data-theme') === 'dark';
+    themeBtn.innerHTML = uiIcon(dark ? 'moon' : 'sun');
+    themeBtn.setAttribute('aria-label', 'toggle theme');
+    themeBtn.title = dark ? 'switch to light theme' : 'switch to dark theme';
   }
   themeBtn.addEventListener('click', function () {
-    var next = root.dataset.theme !== 'dark';
-    if (next) root.dataset.theme = 'dark';
-    else delete root.dataset.theme;
+    var next = root.getAttribute('data-theme') !== 'dark';
+    applyTheme(next);
     try { localStorage.setItem('bomba-theme', next ? 'dark' : 'light'); } catch (e) {}
     renderThemeBtn();
   });
@@ -121,8 +124,7 @@
       var stored = null;
       try { stored = localStorage.getItem('bomba-theme'); } catch (err) {}
       if (stored) return;
-      if (e.matches) root.dataset.theme = 'dark';
-      else delete root.dataset.theme;
+      applyTheme(e.matches);
       renderThemeBtn();
     });
   }
@@ -137,10 +139,9 @@
   var sizeControl = $('#size-control');
   var iconState = { query: '', category: 'all', size: 24, results: [] };
 
-  var chipsHtml = '<button type="button" class="chip" data-category="all" aria-pressed="true">all <span class="count">' + ICON_DATA.icons.length + '</span></button>';
+  var chipsHtml = '<button type="button" class="chip" data-category="all" aria-pressed="true">all</button>';
   ICON_DATA.categories.forEach(function (cat) {
-    var count = ICON_DATA.icons.filter(function (i) { return i.category === cat.id; }).length;
-    chipsHtml += '<button type="button" class="chip" data-category="' + esc(cat.id) + '" aria-pressed="false">' + esc(cat.label) + ' <span class="count">' + count + '</span></button>';
+    chipsHtml += '<button type="button" class="chip" data-category="' + esc(cat.id) + '" aria-pressed="false">' + esc(cat.label) + '</button>';
   });
   iconChips.innerHTML = chipsHtml;
 
@@ -165,7 +166,7 @@
     iconState.results = results;
     iconGrid.style.setProperty('--icon-size', iconState.size + 'px');
     iconGrid.innerHTML = results.map(function (icon) {
-      return '<article class="icon-card edge" data-name="' + esc(icon.name) + '">' +
+      return '<article class="icon-card" data-name="' + esc(icon.name) + '">' +
         '<button class="icon-card-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' +
           '<span class="icon-card-glyph" aria-hidden="true">' + icon.svg + '</span>' +
           '<span class="icon-card-name">' + esc(icon.name) + '</span>' +
@@ -250,6 +251,7 @@
     var t = e.target;
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     if (document.querySelector('dialog[open]')) return;
+    if ($('#commandPalette').classList.contains('open')) return;
     e.preventDefault();
     iconSearch.focus();
     iconSearch.select();
@@ -326,19 +328,19 @@
   var iconNextBtn = $('#dlg-icon-next');
   var iconCountEl = $('#dlg-icon-count');
   var iconTabs = $$('[data-icon-tab]');
-  var iconDetail = { name: null, tab: 'svg', size: 88, surface: 'paper', ink: '#10252F' };
+  var iconDetail = { name: null, tab: 'svg', size: 88, surface: 'night', inkId: 'paper', ink: '#F4F1EA' };
 
   var ICON_SURFACES = [
+    { id: 'night', label: 'night', color: '#0E222C' },
     { id: 'paper', label: 'paper', color: '#F1ECE2' },
     { id: 'white', label: 'white', color: '#FFFFFF' },
     { id: 'sky', label: 'sky', color: '#D9ECF4' },
-    { id: 'night', label: 'night', color: '#0E222C' },
     { id: 'ink', label: 'ink', color: '#0D1F28' },
     { id: 'orange', label: 'orange', color: '#F47D41' }
   ];
   var ICON_INKS = [
-    { id: 'ink', label: 'ink', color: '#10252F' },
     { id: 'paper', label: 'paper', color: '#F4F1EA' },
+    { id: 'ink', label: 'ink', color: '#10252F' },
     { id: 'navy', label: 'navy', color: '#07465F' },
     { id: 'ocean', label: 'ocean', color: '#0071A5' },
     { id: 'orange', label: 'orange', color: '#F47D41' },
@@ -348,25 +350,40 @@
   $('#icon-surface-swatches').innerHTML = ICON_SURFACES.map(function (s) {
     return '<button type="button" class="swatch" data-icon-surface="' + s.id + '" style="--sw:' + s.color + '" aria-label="' + s.label + ' surface" title="' + s.label + '" aria-pressed="' + (s.id === iconDetail.surface) + '"></button>';
   }).join('');
+  function renderIconSwatchState() {
+    $$('[data-icon-surface]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.iconSurface === iconDetail.surface ? 'true' : 'false');
+    });
+    $$('[data-icon-ink]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.iconInk === iconDetail.inkId ? 'true' : 'false');
+    });
+  }
   $('#icon-color-swatches').innerHTML = ICON_INKS.map(function (c) {
-    return '<button type="button" class="swatch" data-icon-ink="' + c.id + '" style="--sw:' + c.color + '" aria-label="' + c.label + ' ink" title="' + c.label + '" aria-pressed="' + (c.id === 'ink') + '"></button>';
+    return '<button type="button" class="swatch" data-icon-ink="' + c.id + '" style="--sw:' + c.color + '" aria-label="' + c.label + ' ink" title="' + c.label + '" aria-pressed="' + (c.id === iconDetail.inkId) + '"></button>';
   }).join('');
 
+  function setIconInk(id) {
+    var swatch = ICON_INKS.find(function (c) { return c.id === id; });
+    if (!swatch) return;
+    iconDetail.inkId = swatch.id;
+    iconDetail.ink = swatch.color;
+    iconGlyph.style.color = iconDetail.ink;
+    renderIconSwatchState();
+  }
   $('#icon-surface-swatches').addEventListener('click', function (e) {
     var btn = e.target.closest('[data-icon-surface]');
     if (!btn) return;
-    iconDetail.surface = btn.dataset.iconSurface;
-    $$('[data-icon-surface]', this).forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-    iconPreview.dataset.surface = iconDetail.surface;
+    var id = btn.dataset.iconSurface;
+    iconDetail.surface = id;
+    iconPreview.dataset.surface = id;
+    if ((id === 'night' || id === 'ink') && iconDetail.inkId === 'ink') setIconInk('paper');
+    if ((id === 'paper' || id === 'white' || id === 'sky' || id === 'orange') && iconDetail.inkId === 'paper') setIconInk('ink');
+    renderIconSwatchState();
   });
   $('#icon-color-swatches').addEventListener('click', function (e) {
     var btn = e.target.closest('[data-icon-ink]');
     if (!btn) return;
-    var swatch = ICON_INKS.find(function (c) { return c.id === btn.dataset.iconInk; });
-    if (!swatch) return;
-    iconDetail.ink = swatch.color;
-    $$('[data-icon-ink]', this).forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-    iconGlyph.style.color = iconDetail.ink;
+    setIconInk(btn.dataset.iconInk);
   });
 
   iconSizeRange.addEventListener('input', function () {
@@ -477,7 +494,7 @@
   /* ── artworks ──────────────────────────────────────────────── */
   var artGrid = $('#art-grid');
   var surfaceSwitch = $('#surface-switch');
-  var gallerySurface = 'paper';
+  var gallerySurface = 'night';
   try {
     var storedSurface = localStorage.getItem('bomba-art-surface');
     if (['paper', 'night', 'sky'].indexOf(storedSurface) !== -1) gallerySurface = storedSurface;
@@ -489,12 +506,12 @@
       b.setAttribute('aria-pressed', b.dataset.surface === gallerySurface ? 'true' : 'false');
     });
     artGrid.innerHTML = ART_DATA.artworks.map(function (art) {
-      return '<article class="art-card edge">' +
+      return '<article class="art-card">' +
         '<button class="art-card-open" type="button" data-open-art="' + esc(art.name) + '" aria-label="inspect artwork: ' + esc(art.title) + '">' +
           '<span class="art-stage"><span class="art-mount" aria-hidden="true">' + art.svg + '</span></span>' +
           '<span class="art-card-meta">' +
             '<span>' +
-              '<span class="art-card-index mono">' + esc(art.index) + '</span>' +
+              '<span class="art-card-index">' + esc(art.index) + '</span>' +
               '<span class="art-card-title">' + esc(art.title) + '</span>' +
               '<span class="art-card-desc">' + esc(art.description) + '</span>' +
             '</span>' +
@@ -502,7 +519,7 @@
           '</span>' +
         '</button>' +
         '<footer class="art-card-foot">' +
-          '<span class="art-card-tags mono" title="' + esc((art.tags || []).join(' \u00B7 ')) + '">' + esc((art.tags || []).join(' \u00B7 ')) + '</span>' +
+          '<span class="art-card-tags" title="' + esc((art.tags || []).join(' \u00B7 ')) + '">' + esc((art.tags || []).join(' \u00B7 ')) + '</span>' +
           '<button class="art-card-copy" type="button" data-copy-art="' + esc(art.name) + '" aria-label="copy ' + esc(art.title) + ' svg">' + uiIcon('copy') + '<span>copy</span></button>' +
         '</footer>' +
       '</article>';
@@ -551,11 +568,11 @@
   var artPrevBtn = $('#dlg-art-prev');
   var artNextBtn = $('#dlg-art-next');
   var artCountEl = $('#dlg-art-count');
-  var artDetail = { name: null, surface: 'paper' };
+  var artDetail = { name: null, surface: 'night' };
 
   var ART_SURFACES = [
-    { id: 'paper', label: 'paper', color: '#F1ECE2' },
     { id: 'night', label: 'night', color: '#0E222C' },
+    { id: 'paper', label: 'paper', color: '#F1ECE2' },
     { id: 'sky', label: 'sky', color: '#D9ECF4' }
   ];
   $('#art-surface-swatches').innerHTML = ART_SURFACES.map(function (s) {
@@ -724,6 +741,156 @@
       tabs[n].focus();
       tabs[n].click();
     });
+  });
+
+  /* ── mobile navigation ─────────────────────────────────────── */
+  var navToggle = $('#nav-toggle');
+  var mainNav = $('#main-nav');
+  function setNavOpen(open) {
+    mainNav.classList.toggle('open', open);
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.classList.toggle('nav-open', open);
+    if (open) document.body.style.overflow = 'hidden';
+    else if (!iconDialog.open && !artDialog.open) document.body.style.overflow = '';
+  }
+  function closeNav() { if (mainNav.classList.contains('open')) setNavOpen(false); }
+  navToggle.addEventListener('click', function () {
+    setNavOpen(!mainNav.classList.contains('open'));
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.closest('a')) closeNav();
+  });
+  document.addEventListener('click', function (e) {
+    if (!mainNav.classList.contains('open')) return;
+    if (!mainNav.contains(e.target) && !navToggle.contains(e.target)) closeNav();
+  });
+  window.addEventListener('resize', function () {
+    if (window.innerWidth > 768) closeNav();
+  });
+
+  /* ── command palette ───────────────────────────────────────── */
+  var palette = $('#commandPalette');
+  var paletteInput = $('#commandInput');
+  var paletteList = $('#commandList');
+  var paletteOpenBtn = $('#open-command');
+  var paletteItems = [];
+  var paletteMatches = [];
+  var paletteActive = 0;
+  var paletteReturnFocus = null;
+
+  var paletteCommands = [
+    { label: 'icons', kind: 'section', terms: 'icons svg grid search', href: '#icons' },
+    { label: 'artworks', kind: 'section', terms: 'artworks scenes illustrations', href: '#artworks' },
+    { label: 'usage', kind: 'section', terms: 'usage code copy install', href: '#usage' }
+  ].concat(
+    ICON_DATA.icons.map(function (icon) {
+      return { label: icon.name, kind: 'icon', terms: icon.name + ' ' + icon.category + ' ' + catLabel(icon.category) + ' ' + (icon.tags || []).join(' '), hash: '#icon/' + icon.name };
+    }),
+    ART_DATA.artworks.map(function (art) {
+      return { label: art.title, kind: 'artwork', terms: art.title + ' ' + art.name + ' ' + (art.tags || []).join(' '), hash: '#artwork/' + art.name };
+    })
+  );
+
+  function renderPalette() {
+    var tokens = paletteInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    paletteMatches = paletteCommands.filter(function (cmd) {
+      var hay = (cmd.label + ' ' + cmd.kind + ' ' + cmd.terms).toLowerCase();
+      return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+    });
+    if (paletteActive >= paletteMatches.length) paletteActive = Math.max(0, paletteMatches.length - 1);
+    if (!paletteMatches.length) {
+      paletteList.innerHTML = '<li class="command-empty" role="presentation">no matches</li>';
+      paletteInput.removeAttribute('aria-activedescendant');
+      return;
+    }
+    paletteList.innerHTML = paletteMatches.map(function (cmd, i) {
+      return '<li class="command-item' + (i === paletteActive ? ' active' : '') + '" id="command-hit-' + i + '" role="option" aria-selected="' + (i === paletteActive) + '" data-index="' + i + '">' +
+        '<span class="command-label-text">' + esc(cmd.label) + '</span>' +
+        '<span class="command-kind">' + esc(cmd.kind) + '</span>' +
+      '</li>';
+    }).join('');
+    paletteInput.setAttribute('aria-activedescendant', 'command-hit-' + paletteActive);
+  }
+
+  function runPaletteCommand(cmd) {
+    if (!cmd) return;
+    closePalette(false);
+    if (cmd.href) {
+      closeNav();
+      var target = document.querySelector(cmd.href);
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      try { history.replaceState(null, '', cmd.href); } catch (e) {}
+    } else if (cmd.hash) {
+      navigateTo(cmd.hash);
+    }
+  }
+
+  function openPalette() {
+    closeNav();
+    paletteReturnFocus = document.activeElement;
+    paletteInput.value = '';
+    paletteActive = 0;
+    palette.classList.add('open');
+    palette.setAttribute('aria-hidden', 'false');
+    renderPalette();
+    requestAnimationFrame(function () { paletteInput.focus(); });
+  }
+
+  function closePalette(restore) {
+    if (!palette.classList.contains('open')) return;
+    palette.classList.remove('open');
+    palette.setAttribute('aria-hidden', 'true');
+    if (restore !== false && paletteReturnFocus && paletteReturnFocus.focus) paletteReturnFocus.focus();
+  }
+
+  paletteOpenBtn.addEventListener('click', openPalette);
+  paletteInput.addEventListener('input', function () {
+    paletteActive = 0;
+    renderPalette();
+  });
+  paletteInput.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (paletteMatches.length) paletteActive = (paletteActive + 1) % paletteMatches.length;
+      renderPalette();
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      if (paletteMatches.length) paletteActive = (paletteActive - 1 + paletteMatches.length) % paletteMatches.length;
+      renderPalette();
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      runPaletteCommand(paletteMatches[paletteActive]);
+    } else if (e.key === 'Escape') {
+      e.preventDefault();
+      closePalette();
+    }
+  });
+  paletteList.addEventListener('click', function (e) {
+    var li = e.target.closest('.command-item');
+    if (!li) return;
+    runPaletteCommand(paletteMatches[Number(li.dataset.index)]);
+  });
+  paletteList.addEventListener('mousemove', function (e) {
+    var li = e.target.closest('.command-item');
+    if (!li) return;
+    var idx = Number(li.dataset.index);
+    if (idx !== paletteActive) {
+      paletteActive = idx;
+      renderPalette();
+    }
+  });
+  palette.addEventListener('click', function (e) {
+    if (e.target === palette) closePalette();
+  });
+  document.addEventListener('keydown', function (e) {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+      e.preventDefault();
+      if (palette.classList.contains('open')) closePalette();
+      else openPalette();
+    } else if (e.key === 'Escape' && palette.classList.contains('open')) {
+      e.preventDefault();
+      closePalette();
+    }
   });
 
   /* ── boot ──────────────────────────────────────────────────── */
