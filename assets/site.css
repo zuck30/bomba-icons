@@ -1460,7 +1460,7 @@ code {
   color: var(--y-purple);
   background: transparent;
   border: 2px solid var(--y-purple);
-  border-radius: var(--radius-full);
+  border-radius: 0;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
