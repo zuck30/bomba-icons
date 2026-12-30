@@ -1566,8 +1566,6 @@ code {
 
 .framework-panel-body .snippet-copy {
   margin-top: 0.4rem;
-  border: 0;
-  background: transparent;
 }
 
 .framework-panel-body p code {
