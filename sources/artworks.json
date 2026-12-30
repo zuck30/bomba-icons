@@ -20,7 +20,9 @@
     "man-face",
     "manga-face",
     "credit-cards",
-    "woman-face"
+    "woman-face",
+    "football",
+    "basketball"
   ],
   "artworks": {
     "analytics-desk": {
@@ -233,6 +235,26 @@
         "hijab",
         "glasses",
         "smile"
+      ]
+    },
+    "football": {
+      "title": "football",
+      "description": "a soccer ball with a center pentagon, outer patches, and seam lines resting on the desk.",
+      "tags": [
+        "football",
+        "soccer",
+        "ball",
+        "sport"
+      ]
+    },
+    "basketball": {
+      "title": "basketball",
+      "description": "an orange basketball with curved seams under a hoop with backboard and net.",
+      "tags": [
+        "basketball",
+        "hoop",
+        "ball",
+        "sport"
       ]
     }
   }
