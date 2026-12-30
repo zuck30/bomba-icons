@@ -734,6 +734,12 @@
     });
   });
 
+  var deskMini = $('#desk-mini');
+  if (deskMini) deskMini.addEventListener('click', function () {
+    usageCurrent = 'artwork';
+    renderUsage();
+  });
+
   // roving tabindex + arrow keys for every tablist
   $$('[role="tablist"]').forEach(function (list) {
     list.addEventListener('keydown', function (e) {
