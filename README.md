@@ -5,7 +5,7 @@
 [![jekyll](https://img.shields.io/badge/jekyll-3.10-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
 [![ruby](https://img.shields.io/badge/ruby-3.3-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![node](https://img.shields.io/badge/node-20-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![icons](https://img.shields.io/badge/icons-63-161616)](data/icons.json)
+[![icons](https://img.shields.io/badge/icons-263-161616)](data/icons.json)
 [![artworks](https://img.shields.io/badge/artworks-23-161616)](data/artworks.json)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 
