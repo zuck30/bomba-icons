@@ -1761,6 +1761,10 @@ a.art-card-open:focus-visible {
   color: var(--text-muted);
 }
 
+.footer-credit {
+  margin-top: 0.35rem;
+}
+
 /* ── dialogs ──────────────────────────────────────────────────── */
 dialog.dialog {
   width: 100vw;
