@@ -1501,10 +1501,17 @@ code {
   }
 }
 
-/* the exact same desk image as the usage section, static for every button */
+/* desk image on the left (static), doc words on the right — only the right side changes */
+.framework-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: var(--spacing-lg);
+  align-items: start;
+}
+
 .framework-desk {
-  margin: 0 auto var(--spacing-lg);
-  width: min(760px, 100%);
+  margin: 0;
+  width: 100%;
 }
 
 .framework-desk img {
@@ -2939,6 +2946,10 @@ dialog.dialog[open] {
 
   .usage-grid {
     grid-template-columns: 1fr;
+  }
+
+  .framework-stage {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .framework-desk {
