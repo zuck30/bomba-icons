@@ -318,6 +318,7 @@ h6 {
 .nav-item {
   display: flex;
   align-items: center;
+  height: 38px;
   gap: var(--spacing-xs);
   padding: var(--spacing-xs) var(--spacing-md);
   font-family: var(--font-mono);
@@ -346,8 +347,8 @@ h6 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   flex-shrink: 0;
 }
 
