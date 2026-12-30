@@ -13,9 +13,7 @@
 [![artworks](https://img.shields.io/badge/artworks-23-161616)](data/artworks.json)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 
-hand-drawn stroke icons and layered inline svg scenes for front-end interfaces.
-
-plain svg files with transparent canvases, shipped with a static jekyll gallery for browsing, copying, and deep links.
+hand-drawn stroke icons and layered inline svg scenes for front-end interfaces, as plain svg files with transparent canvases shipped with a static jekyll gallery for browsing, copying, and deep links.
 
 ## examples
 
