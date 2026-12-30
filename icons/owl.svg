@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <ellipse cx="12" cy="13" rx="6" ry="7.5"/>
+  <circle cx="9.8" cy="11" r="2.2"/>
+  <circle cx="14.2" cy="11" r="2.2"/>
+  <circle cx="9.8" cy="11" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="14.2" cy="11" r="0.9" fill="currentColor" stroke="none"/>
+  <polygon points="11,14.5 13,14.5 12,16" fill="currentColor" stroke="none"/>
+  <path d="M8 20.5h2M14 20.5h2"/>
+</svg>
