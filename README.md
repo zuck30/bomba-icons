@@ -5,7 +5,7 @@
 [![jekyll](https://img.shields.io/badge/jekyll-3.10-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
 [![ruby](https://img.shields.io/badge/ruby-3.3-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![node](https://img.shields.io/badge/node-20-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![icons](https://img.shields.io/badge/icons-263-161616)](data/icons.json)
+[![icons](https://img.shields.io/badge/icons-63-161616)](data/icons.json)
 [![artworks](https://img.shields.io/badge/artworks-23-161616)](data/artworks.json)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 
@@ -28,13 +28,10 @@ plain svg files with transparent canvases, shipped with a static jekyll gallery 
   <img src="artworks/macbook-air.svg" width="150" alt="macbook air">
   <img src="artworks/windows-pc.svg" width="150" alt="windows pc">
   <img src="artworks/linux-pc.svg" width="150" alt="linux pc">
-  <img src="artworks/headset.svg" width="150" alt="headset">
   <img src="artworks/ipod.svg" width="150" alt="ipod">
   <img src="artworks/airpods.svg" width="150" alt="airpods">
-  <img src="artworks/man-face.svg" width="150" alt="man face">
   <img src="artworks/manga-face.svg" width="150" alt="manga face">
   <img src="artworks/credit-cards.svg" width="150" alt="credit cards">
-  <img src="artworks/woman-face.svg" width="150" alt="woman face">
   <img src="artworks/football.svg" width="150" alt="football">
   <img src="artworks/basketball.svg" width="150" alt="basketball">
 </p>
