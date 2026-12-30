@@ -551,15 +551,10 @@ h6 {
   mask-image: radial-gradient(closest-side, #000 40%, transparent 100%);
 }
 
-.hero-art-mount {
-  width: min(680px, 125%);
-  aspect-ratio: 1 / 1;
-}
-
-.hero-art-mount svg {
-  display: block;
-  width: 100%;
-  height: 100%;
+.hero-photo-img {
+  height: 118%;
+  width: auto;
+  max-width: none;
 }
 
 .hero::after {
@@ -2245,10 +2240,6 @@ dialog.dialog[open] {
 }
 
 [data-theme='light'] .hero::after {
-  display: none;
-}
-
-[data-theme='light'] .hero-photo {
   display: none;
 }
 

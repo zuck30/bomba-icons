@@ -922,11 +922,6 @@
   if (artClear) artClear.innerHTML = uiIcon('x');
   renderThemeBtn();
 
-  // hero artwork (ids scoped so they never collide with the gallery copies)
-  var featured = artByName.get('analytics-desk') || ART_DATA.artworks[0];
-  var heroMount = $('#hero-art');
-  if (featured && heroMount) heroMount.innerHTML = scopeSvgIds(featured.svg, 'hero');
-
   renderIcons();
   renderArtGrid();
   renderUsage();
