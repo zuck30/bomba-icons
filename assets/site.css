@@ -541,14 +541,23 @@ h6 {
 .hero-photo {
   position: absolute;
   z-index: -1;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  opacity: 0.42;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
   pointer-events: none;
-  -webkit-mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
-  mask-image: radial-gradient(closest-side, #000 82%, transparent 100%);
+}
+
+.hero-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 14, 0.52);
+}
+
+[data-theme='light'] .hero-photo::after {
+  background: rgba(250, 255, 253, 0.58);
 }
 
 .hero-photo-img {
@@ -2950,10 +2959,6 @@ dialog.dialog[open] {
   .hero {
     padding: var(--spacing-md) var(--spacing-sm);
     margin-bottom: var(--spacing-2xl);
-  }
-
-  .hero-photo {
-    opacity: 0.3;
   }
 
   .section-lede {
