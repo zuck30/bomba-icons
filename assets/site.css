@@ -1537,7 +1537,7 @@ code {
   flex-wrap: wrap;
   width: fit-content;
   max-width: 100%;
-  min-height: 68px;
+  min-height: 88px;
   margin: -1.75rem auto 0;
   padding: 0.7rem 0.8rem;
   background: var(--glass-surface);
@@ -1596,7 +1596,7 @@ code {
 .desk-dock .code-copy {
   position: relative;
   overflow: hidden;
-  min-height: 44px;
+  min-height: 52px;
   padding: 0.6rem 1.05rem 0.55rem;
   border-radius: 999px;
   transition:
@@ -1630,6 +1630,37 @@ code {
 .desk-dock .code-tab:active,
 .desk-dock .code-copy:active {
   transform: scale(1.07, 0.93);
+}
+
+/* segmented track: the end tabs take the bar's corner curve */
+.desk-dock .code-tabs {
+  flex-wrap: nowrap;
+  gap: 0;
+  padding: 0;
+  background: rgba(120, 120, 136, 0.16);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+[data-theme='light'] .desk-dock .code-tabs {
+  background: rgba(36, 33, 89, 0.08);
+}
+
+.desk-dock .code-tabs .code-tab {
+  flex: 1 1 auto;
+  border-radius: 0;
+}
+
+.desk-dock .code-tabs .code-tab:first-child {
+  border-radius: 999px 0 0 999px;
+}
+
+.desk-dock .code-tabs .code-tab:last-child {
+  border-radius: 0 999px 999px 0;
+}
+
+.desk-dock .code-tabs .code-tab:active {
+  z-index: 1;
 }
 
 @supports (backdrop-filter: url(#glass-refract)) {
