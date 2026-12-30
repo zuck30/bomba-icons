@@ -6,7 +6,7 @@
 [![ruby](https://img.shields.io/badge/ruby-3.3-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![node](https://img.shields.io/badge/node-20-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![icons](https://img.shields.io/badge/icons-63-161616)](data/icons.json)
-[![artworks](https://img.shields.io/badge/artworks-21-161616)](data/artworks.json)
+[![artworks](https://img.shields.io/badge/artworks-22-161616)](data/artworks.json)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 
 hand-drawn stroke icons and layered inline svg scenes for front-end interfaces.
