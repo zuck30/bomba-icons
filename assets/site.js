@@ -751,6 +751,18 @@
     control.style.setProperty('--my', ((e.clientY - rect.top) / rect.height * 100) + '%');
   });
 
+  $$('[data-copy-snippet]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var wrap = btn.closest('.snippet');
+      var code = wrap ? wrap.querySelector('code') : null;
+      if (!code) return;
+      copyText(code.textContent.trim()).then(function (ok) {
+        if (ok) { toast('copied snippet'); flashCopied(btn, 'copied'); }
+        else toast('copy failed — select the code and copy manually');
+      });
+    });
+  });
+
   var deskMini = $('#desk-mini');
   if (deskMini) deskMini.addEventListener('click', function () {
     usageCurrent = 'artwork';

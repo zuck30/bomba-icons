@@ -165,5 +165,60 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
       </figure>
       </div>
     </div>
+    <div class="framework-wrap">
+      <h3 class="framework-title">in your framework</h3>
+      <div class="framework-grid">
+        <div class="framework-card">
+          <h4>react / next.js</h4>
+          <p>install from npm, then import components by name. they work in next.js server components — no client directive needed. tint with css <code>color</code>.</p>
+          <div class="snippet">
+            <pre><code>npm install bomba-icons</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+          <div class="snippet">
+            <pre><code>import { Search } from 'bomba-icons';
+
+&lt;Search width={32} height={32} /&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>react native</h4>
+          <p>install <code>react-native-svg</code> alongside, then import the same component names. metro resolves the react native entry in <code>package.json</code> automatically.</p>
+          <div class="snippet">
+            <pre><code>npm install bomba-icons react-native-svg</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+          <div class="snippet">
+            <pre><code>import { Search } from 'bomba-icons';
+
+&lt;Search width={32} height={32} stroke="#333" /&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>flutter</h4>
+          <p>icons are plain svg files. copy <code>icons/</code> into your project as <code>assets/icons/</code>, tint with a color filter, or copy in the <code>BombaIcon</code> helper from <code>framework/flutter/</code>.</p>
+          <div class="snippet">
+            <pre><code>dependencies:
+  flutter_svg:
+
+flutter:
+  assets:
+    - assets/icons/</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+          <div class="snippet">
+            <pre><code>SvgPicture.asset(
+  'assets/icons/search.svg',
+  width: 32,
+  height: 32,
+  colorFilter: ColorFilter.mode(Colors.black, BlendMode.srcIn),
+)</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
