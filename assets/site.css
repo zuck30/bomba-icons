@@ -1400,36 +1400,52 @@ code {
 
 .framework-wrap {
   max-width: 1080px;
-  margin: var(--spacing-lg) auto 0;
+  margin: var(--spacing-xl) auto 0;
 }
 
+/* match the usage section heading: large mono title, underlined */
 .framework-title {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  font-weight: 700;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--text-muted);
-  margin-bottom: var(--spacing-md);
+  color: var(--text-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin-bottom: var(--spacing-sm);
 }
 
+.framework-lede {
+  max-width: 660px;
+  margin-bottom: var(--spacing-xl);
+  font-family: var(--font-content);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/* two columns like .usage-grid, entries flow like .steps (no stretched boxes) */
 .framework-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: var(--spacing-md);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+  align-items: start;
 }
 
 .framework-card {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: var(--spacing-md);
+  background: transparent;
+  border: 0;
+  padding: 0;
 }
 
 .framework-card h4 {
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.15rem;
   font-family: var(--font-sans);
-  font-size: 1rem;
+  font-size: 1.1rem;
   font-weight: 700;
   line-height: 1.35;
   color: var(--text-primary);
@@ -1440,18 +1456,18 @@ code {
   font-size: 0.88rem;
   line-height: 1.65;
   color: var(--text-secondary);
-  margin-bottom: var(--spacing-sm);
 }
 
 .framework-card .snippet {
   margin-top: var(--spacing-sm);
 }
 
+/* snippet panel matches the .spec panel in the usage section */
 .framework-card pre {
   background: var(--bg-card);
   border: 1px solid var(--border);
-  border-radius: 4px;
-  padding: 0.65rem 0.8rem;
+  border-radius: var(--radius-lg);
+  padding: 0.8rem 0.9rem;
   overflow-x: auto;
   font-family: var(--font-mono);
   font-size: 0.78rem;
@@ -2842,6 +2858,10 @@ dialog.dialog[open] {
   }
 
   .usage-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .framework-grid {
     grid-template-columns: 1fr;
   }
 }
