@@ -22,3 +22,7 @@ exclude:
   - vendor
   - scripts
   - sources
+
+collections:
+  artworks:
+    output: true

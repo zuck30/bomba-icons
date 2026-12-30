@@ -1,0 +1,42 @@
+---
+layout: default
+permalink: /artworks/
+page: artworks
+title: artworks | bomba icons
+description: 6 layered 400 x 400 transparent inline svg desk scenes for front-end interfaces with good taste in ui.
+---
+
+<section class="section artwork-section" id="artworks" aria-labelledby="artworks-title">
+  <div class="wrapper">
+    <header class="section-header">
+      <h1 class="section-title" id="artworks-title">artworks</h1>
+    </header>
+    <p class="section-lede">six layered 400 × 400 desk scenes. transparent canvas, inline svg, built to sit on any surface.</p>
+
+    <div class="icon-toolbar art-toolbar">
+      <div class="toolbar-row">
+        <label class="search" for="art-search">
+          <span class="search-icon" data-ui-icon="search" aria-hidden="true"></span>
+          <input id="art-search" type="search" placeholder="search artworks: dashboard, design, terminal" autocomplete="off" spellcheck="false">
+          <kbd aria-hidden="true">/</kbd>
+          <button class="search-clear" type="button" id="art-clear" aria-label="clear artwork search" hidden></button>
+        </label>
+        <div class="size-wrap">
+          <span class="control-label" id="surface-label">surface</span>
+          <div class="pill-group" id="surface-switch" role="group" aria-labelledby="surface-label">
+            <button type="button" data-surface="paper" aria-pressed="false">paper</button>
+            <button type="button" data-surface="night" aria-pressed="true">night</button>
+            <button type="button" data-surface="sky" aria-pressed="false">sky</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="art-grid" id="art-grid" data-surface="night"></div>
+    <div class="empty-state" id="art-empty" hidden>
+      <p>no artworks match <strong id="art-empty-query"></strong>.</p>
+      <button class="btn btn-outline" type="button" id="art-empty-reset">clear search</button>
+    </div>
+    <noscript><p class="noscript">this gallery renders with javascript. the raw files live in <code>artworks/</code> and <code>data/</code>.</p></noscript>
+  </div>
+</section>

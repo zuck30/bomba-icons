@@ -13,7 +13,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
   <p class="hero-subtitle">63 stroke icons on a 24px grid and 6 layered 400 × 400 desk scenes. plain files, transparent canvas, currentColor, no runtime.</p>
   <div class="hero-buttons">
     <a href="#icons" class="btn btn-primary">browse icons<span class="btn-arrow" aria-hidden="true"></span></a>
-    <a href="#artworks" class="btn btn-outline">view artworks<span class="btn-arrow" aria-hidden="true"></span></a>
+    <a href="{{ '/artworks/' | relative_url }}" class="btn btn-outline">view artworks<span class="btn-arrow" aria-hidden="true"></span></a>
   </div>
 </section>
 
@@ -22,8 +22,6 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
     <header class="section-header">
       <h2 class="section-title" id="icons-title">icons</h2>
     </header>
-    <p class="section-lede">24px grid, 1.75 stroke, round caps, currentColor.</p>
-
     <div class="icon-toolbar">
       <div class="toolbar-row">
         <label class="search" for="icon-search">
@@ -48,32 +46,24 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
       </div>
     </div>
 
-    <div class="icon-grid" id="icon-grid" style="--icon-size:24px"></div>
+    <div class="icon-table-wrap" id="icon-grid" style="--icon-size:24px">
+      <table class="icon-table">
+        <thead>
+          <tr>
+            <th scope="col">icon</th>
+            <th scope="col">name</th>
+            <th scope="col">category</th>
+            <th scope="col"><span class="sr-only">actions</span></th>
+          </tr>
+        </thead>
+        <tbody id="icon-table-body"></tbody>
+      </table>
+    </div>
     <div class="empty-state" id="icon-empty" hidden>
       <p>no icons match <strong id="icon-empty-query"></strong>.</p>
       <button class="btn btn-outline" type="button" id="icon-empty-reset">clear filters</button>
     </div>
     <noscript><p class="noscript">this gallery renders with javascript. the raw files live in <code>icons/</code>, <code>artworks/</code> and <code>data/</code>.</p></noscript>
-  </div>
-</section>
-
-<section class="section" id="artworks" aria-labelledby="artworks-title">
-  <div class="wrapper">
-    <header class="section-header">
-      <h2 class="section-title" id="artworks-title">artworks</h2>
-    </header>
-    <p class="section-lede">400 × 400 transparent inline scenes.</p>
-
-    <div class="art-controls">
-      <span class="control-label" id="surface-label">surface</span>
-      <div class="pill-group" id="surface-switch" role="group" aria-labelledby="surface-label">
-        <button type="button" data-surface="paper" aria-pressed="false">paper</button>
-        <button type="button" data-surface="night" aria-pressed="true">night</button>
-        <button type="button" data-surface="sky" aria-pressed="false">sky</button>
-      </div>
-    </div>
-
-    <div class="art-grid" id="art-grid" data-surface="night"></div>
   </div>
 </section>
 

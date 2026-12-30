@@ -9,7 +9,7 @@
   <meta property="og:title" content="{{ page.title | default: site.title }}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13.5' cy='19.5' r='8.6' fill='%23B5A642'/%3E%3Crect x='19.1' y='8.7' width='6.4' height='4.8' rx='2' transform='rotate(-45 22.3 11.1)' fill='%23B5A642'/%3E%3Cpath d='M24.6 8.8c1.2-1.7 2.9-2.5 4.6-2.2' fill='none' stroke='%23B5A642' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M28.6 1.3l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z' fill='%23F97316'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13.5' cy='19.5' r='8.6' fill='%236DBBE8'/%3E%3Crect x='19.1' y='8.7' width='6.4' height='4.8' rx='2' transform='rotate(-45 22.3 11.1)' fill='%236DBBE8'/%3E%3Cpath d='M24.6 8.8c1.2-1.7 2.9-2.5 4.6-2.2' fill='none' stroke='%236DBBE8' stroke-width='2.2' stroke-linecap='round'/%3E%3Cpath d='M28.6 1.3l.7 2.3 2.3.7-2.3.7-.7 2.3-.7-2.3-2.3-.7 2.3-.7z' fill='%23AEEAD7'/%3E%3C/svg%3E">
   <script>
     (function () {
       try {
@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
-  <a class="skip-link" href="#icons">skip to icons</a>
+  <a class="skip-link" href="{{ '/#icons' | relative_url }}">skip to icons</a>
   {% include header.html %}
   <main id="top" class="main">
     {{ content }}

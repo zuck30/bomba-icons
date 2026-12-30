@@ -47,7 +47,7 @@ icons ship with `width="24"` and `height="24"`. artworks use `viewBox="0 0 400 4
 
 ## gallery
 
-the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) previews every icon, copies svg or jsx, and shows the scenes on paper, night and sky surfaces. it supports deep links such as `#icon/search` and `#artwork/analytics-desk`, light and dark themes, and a `⌘K` command palette.
+the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) lists every icon in a searchable table, copies svg or jsx, and shows the scenes on paper, night and sky surfaces at `/artworks/`. it supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
 
 ## development
 
@@ -58,7 +58,7 @@ npm run verify             # rebuild data/ and validate every svg
 bundle exec jekyll serve   # gallery at http://localhost:4000
 ```
 
-`data/icons.json`, `data/artworks.json`, `data/icons.js` and `data/artworks.js` are generated from `icons/`, `artworks/` and `sources/`. `data/icons.js` exposes `window.BOMBA_ICONS`; `data/artworks.js` exposes `window.BOMBA_ARTWORKS`.
+`data/icons.json`, `data/artworks.json`, `data/icons.js` and `data/artworks.js` are generated from `icons/`, `artworks/` and `sources/`. `data/icons.js` exposes `window.BOMBA_ICONS`; `data/artworks.js` exposes `window.BOMBA_ARTWORKS`. `npm run verify` also generates the jekyll pages under `_artworks/` for each artwork route.
 
 pushes to `main` deploy the gallery to github pages through `.github/workflows/jekyll.yml`. the workflow runs `npm run verify`, builds the site with jekyll, and publishes `_site`.
 

@@ -141,7 +141,7 @@
   ICON_DATA.categories.forEach(function (cat) {
     chipsHtml += '<button type="button" class="chip" data-category="' + esc(cat.id) + '" aria-pressed="false">' + esc(cat.label) + '</button>';
   });
-  iconChips.innerHTML = chipsHtml;
+  if (iconChips) iconChips.innerHTML = chipsHtml;
 
   function filterIcons() {
     var tokens = iconState.query.toLowerCase().split(/\s+/).filter(Boolean);
@@ -154,24 +154,28 @@
   }
 
   function syncIconChips() {
+    if (!iconChips) return;
     $$('.chip', iconChips).forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.category === iconState.category ? 'true' : 'false');
     });
   }
 
   function renderIcons() {
+    if (!iconGrid) return;
     var results = filterIcons();
     iconState.results = results;
     iconGrid.style.setProperty('--icon-size', iconState.size + 'px');
-    iconGrid.innerHTML = results.map(function (icon) {
-      return '<article class="icon-card" data-name="' + esc(icon.name) + '">' +
-        '<button class="icon-card-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' +
-          '<span class="icon-card-glyph" aria-hidden="true">' + icon.svg + '</span>' +
-          '<span class="icon-card-name">' + esc(icon.name) + '</span>' +
-        '</button>' +
-        '<button class="icon-card-copy" type="button" data-copy-icon="' + esc(icon.name) + '" aria-label="copy ' + esc(icon.name) + ' svg" title="copy svg">' + uiIcon('copy') + '</button>' +
-      '</article>';
-    }).join('');
+    var body = $('#icon-table-body');
+    if (body) {
+      body.innerHTML = results.map(function (icon) {
+        return '<tr class="icon-row" data-name="' + esc(icon.name) + '">' +
+          '<td><button class="icon-row-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon"><span class="icon-row-glyph" aria-hidden="true">' + icon.svg + '</span></button></td>' +
+          '<td><button class="icon-row-name" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' + esc(icon.name) + '</button></td>' +
+          '<td class="icon-cell-cat">' + esc(catLabel(icon.category)) + '</td>' +
+          '<td class="icon-cell-copy"><button class="icon-row-copy" type="button" data-copy-icon="' + esc(icon.name) + '" aria-label="copy ' + esc(icon.name) + ' svg" title="copy svg">' + uiIcon('copy') + '</button></td>' +
+        '</tr>';
+      }).join('');
+    }
 
     var none = results.length === 0;
     iconEmpty.hidden = !none;
@@ -184,11 +188,11 @@
     if (iconDialog.open && iconDetail.name) renderIconDialog();
   }
 
-  iconSearch.addEventListener('input', function () {
+  if (iconSearch) iconSearch.addEventListener('input', function () {
     iconState.query = iconSearch.value.trim();
     renderIcons();
   });
-  iconSearch.addEventListener('keydown', function (e) {
+  if (iconSearch) iconSearch.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && iconSearch.value) {
       e.stopPropagation();
       iconSearch.value = '';
@@ -196,26 +200,26 @@
       renderIcons();
     }
   });
-  iconClear.addEventListener('click', function () {
+  if (iconClear) iconClear.addEventListener('click', function () {
     iconSearch.value = '';
     iconState.query = '';
     renderIcons();
     iconSearch.focus();
   });
-  $('#icon-empty-reset').addEventListener('click', function () {
+  if ($('#icon-empty-reset')) $('#icon-empty-reset').addEventListener('click', function () {
     iconSearch.value = '';
     iconState.query = '';
     iconState.category = 'all';
     renderIcons();
     iconSearch.focus();
   });
-  iconChips.addEventListener('click', function (e) {
+  if (iconChips) iconChips.addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-category]');
     if (!btn) return;
     iconState.category = btn.dataset.category;
     renderIcons();
   });
-  sizeControl.addEventListener('click', function (e) {
+  if (sizeControl) sizeControl.addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-size]');
     if (!btn) return;
     iconState.size = Number(btn.dataset.size);
@@ -225,7 +229,7 @@
     iconGrid.style.setProperty('--icon-size', iconState.size + 'px');
   });
 
-  iconGrid.addEventListener('click', function (e) {
+  if (iconGrid) iconGrid.addEventListener('click', function (e) {
     var openBtn = e.target.closest('[data-open-icon]');
     if (openBtn) { navigateTo('#icon/' + openBtn.dataset.openIcon); return; }
     var copyBtn = e.target.closest('[data-copy-icon]');
@@ -248,9 +252,11 @@
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     if (document.querySelector('dialog[open]')) return;
     if ($('#commandPalette').classList.contains('open')) return;
+    var searchTarget = iconSearch || $('#art-search');
+    if (!searchTarget) return;
     e.preventDefault();
-    iconSearch.focus();
-    iconSearch.select();
+    searchTarget.focus();
+    searchTarget.select();
   });
 
   /* ── svg → jsx ─────────────────────────────────────────────── */
@@ -327,16 +333,13 @@
     { id: 'paper', label: 'paper', color: '#F1ECE2' },
     { id: 'white', label: 'white', color: '#FFFFFF' },
     { id: 'sky', label: 'sky', color: '#D9ECF4' },
-    { id: 'ink', label: 'ink', color: '#0D1F28' },
-    { id: 'orange', label: 'orange', color: '#F47D41' }
+    { id: 'ink', label: 'ink', color: '#0D1F28' }
   ];
   var ICON_INKS = [
     { id: 'paper', label: 'paper', color: '#F4F1EA' },
     { id: 'ink', label: 'ink', color: '#10252F' },
     { id: 'navy', label: 'navy', color: '#07465F' },
-    { id: 'ocean', label: 'ocean', color: '#0071A5' },
-    { id: 'orange', label: 'orange', color: '#F47D41' },
-    { id: 'yellow', label: 'yellow', color: '#F1C74F' }
+    { id: 'ocean', label: 'ocean', color: '#0071A5' }
   ];
 
   $('#icon-surface-swatches').innerHTML = ICON_SURFACES.map(function (s) {
@@ -369,7 +372,7 @@
     iconDetail.surface = id;
     iconPreview.dataset.surface = id;
     if ((id === 'night' || id === 'ink') && iconDetail.inkId === 'ink') setIconInk('paper');
-    if ((id === 'paper' || id === 'white' || id === 'sky' || id === 'orange') && iconDetail.inkId === 'paper') setIconInk('ink');
+    if ((id === 'paper' || id === 'white' || id === 'sky') && iconDetail.inkId === 'paper') setIconInk('ink');
     renderIconSwatchState();
   });
   $('#icon-color-swatches').addEventListener('click', function (e) {
@@ -434,7 +437,6 @@
     if (!iconByName.has(name)) return;
     iconDetail.name = name;
     if (!iconDialog.open) {
-      if (artDialog.open) artDialog.close();
       iconDialog.showModal();
       syncModal();
     }
@@ -479,42 +481,93 @@
   iconPrevBtn.addEventListener('click', function () { stepIcon(-1); });
   iconNextBtn.addEventListener('click', function () { stepIcon(1); });
 
-  /* ── artworks ──────────────────────────────────────────────── */
+  /* ── artworks index ──────────────────────────────────────── */
   var artGrid = $('#art-grid');
   var surfaceSwitch = $('#surface-switch');
+  var artSearch = $('#art-search');
+  var artClear = $('#art-clear');
+  var artEmpty = $('#art-empty');
+  var artState = { query: '' };
   var gallerySurface = 'night';
   try {
     var storedSurface = localStorage.getItem('bomba-art-surface');
     if (['paper', 'night', 'sky'].indexOf(storedSurface) !== -1) gallerySurface = storedSurface;
   } catch (e) {}
 
-  function renderArtGrid() {
-    artGrid.dataset.surface = gallerySurface;
-    $$('button', surfaceSwitch).forEach(function (b) {
-      b.setAttribute('aria-pressed', b.dataset.surface === gallerySurface ? 'true' : 'false');
+  function filterArtworks() {
+    var tokens = artState.query.toLowerCase().split(/\s+/).filter(Boolean);
+    return ART_DATA.artworks.filter(function (art) {
+      if (!tokens.length) return true;
+      var hay = (art.title + ' ' + art.name + ' ' + art.description + ' ' + (art.tags || []).join(' ')).toLowerCase();
+      return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
     });
-    artGrid.innerHTML = ART_DATA.artworks.map(function (art) {
+  }
+
+  function renderArtGrid() {
+    if (!artGrid) return;
+    artGrid.dataset.surface = gallerySurface;
+    if (surfaceSwitch) {
+      $$('button', surfaceSwitch).forEach(function (b) {
+        b.setAttribute('aria-pressed', b.dataset.surface === gallerySurface ? 'true' : 'false');
+      });
+    }
+    var results = filterArtworks();
+    artGrid.innerHTML = results.map(function (art) {
       return '<article class="art-card">' +
-        '<button class="art-card-open" type="button" data-open-art="' + esc(art.name) + '" aria-label="inspect artwork: ' + esc(art.title) + '">' +
-          '<span class="art-stage"><span class="art-mount" aria-hidden="true">' + art.svg + '</span></span>' +
+        '<a class="art-card-open" href="' + esc(asset('artworks/' + art.name + '/')) + '" aria-label="open artwork: ' + esc(art.title) + '">' +
+          '<span class="art-stage"><span class="art-mount" aria-hidden="true">' + scopeSvgIds(art.svg, 'idx-' + art.name) + '</span></span>' +
           '<span class="art-card-meta">' +
             '<span>' +
               '<span class="art-card-title">' + esc(art.title) + '</span>' +
               '<span class="art-card-desc">' + esc(art.description) + '</span>' +
             '</span>' +
           '</span>' +
-        '</button>' +
+        '</a>' +
       '</article>';
     }).join('');
+
+    if (artEmpty) {
+      var none = results.length === 0;
+      artEmpty.hidden = !none;
+      artGrid.hidden = none;
+      if (none) {
+        $('#art-empty-query').textContent = artState.query ? '\u201C' + artState.query + '\u201D' : 'this search';
+      }
+    }
+    if (artClear) artClear.hidden = !artState.query;
   }
 
-  surfaceSwitch.addEventListener('click', function (e) {
+  if (surfaceSwitch) surfaceSwitch.addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-surface]');
     if (!btn) return;
     gallerySurface = btn.dataset.surface;
-    artGrid.dataset.surface = gallerySurface;
-    $$('button', surfaceSwitch).forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+    renderArtGrid();
     try { localStorage.setItem('bomba-art-surface', gallerySurface); } catch (err) {}
+  });
+
+  if (artSearch) artSearch.addEventListener('input', function () {
+    artState.query = artSearch.value.trim();
+    renderArtGrid();
+  });
+  if (artSearch) artSearch.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && artSearch.value) {
+      e.stopPropagation();
+      artSearch.value = '';
+      artState.query = '';
+      renderArtGrid();
+    }
+  });
+  if (artClear) artClear.addEventListener('click', function () {
+    artSearch.value = '';
+    artState.query = '';
+    renderArtGrid();
+    artSearch.focus();
+  });
+  if ($('#art-empty-reset')) $('#art-empty-reset').addEventListener('click', function () {
+    artSearch.value = '';
+    artState.query = '';
+    renderArtGrid();
+    artSearch.focus();
   });
 
   function copyArtworkSvg(name, btn) {
@@ -527,13 +580,8 @@
     });
   }
 
-  artGrid.addEventListener('click', function (e) {
-    var openBtn = e.target.closest('[data-open-art]');
-    if (openBtn) navigateTo('#artwork/' + openBtn.dataset.openArt);
-  });
-
-  /* ── artwork dialog ────────────────────────────────────────── */
-  var artDialog = $('#art-dialog');
+  /* ── artwork detail page ─────────────────────────────────── */
+  var artDetailBox = $('.art-detail');
   var artPreview = $('#art-preview');
   var artMount = $('#art-preview-mount');
   var artTitleEl = $('#dlg-art-title');
@@ -550,77 +598,70 @@
     { id: 'paper', label: 'paper', color: '#F1ECE2' },
     { id: 'sky', label: 'sky', color: '#D9ECF4' }
   ];
-  $('#art-surface-swatches').innerHTML = ART_SURFACES.map(function (s) {
-    return '<button type="button" class="swatch" data-art-surface="' + s.id + '" style="--sw:' + s.color + '" aria-label="' + s.label + ' surface" title="' + s.label + '" aria-pressed="' + (s.id === artDetail.surface) + '"></button>';
-  }).join('');
-  $('#art-surface-swatches').addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-art-surface]');
-    if (!btn) return;
-    artDetail.surface = btn.dataset.artSurface;
-    $$('[data-art-surface]', this).forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-    artPreview.dataset.surface = artDetail.surface;
-  });
+  var artSwatches = $('#art-surface-swatches');
+  if (artSwatches) {
+    artSwatches.innerHTML = ART_SURFACES.map(function (s) {
+      return '<button type="button" class="swatch" data-art-surface="' + s.id + '" style="--sw:' + s.color + '" aria-label="' + s.label + ' surface" title="' + s.label + '" aria-pressed="' + (s.id === artDetail.surface) + '"></button>';
+    }).join('');
+    artSwatches.addEventListener('click', function (e) {
+      var btn = e.target.closest('[data-art-surface]');
+      if (!btn) return;
+      artDetail.surface = btn.dataset.artSurface;
+      $$('[data-art-surface]', artSwatches).forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      if (artPreview) artPreview.dataset.surface = artDetail.surface;
+    });
+  }
 
-  function renderArtDialog() {
-    var art = artByName.get(artDetail.name);
+  function renderArtworkPage() {
+    if (!artDetailBox) return;
+    var art = artByName.get(artDetailBox.dataset.artwork);
     if (!art) return;
+    artDetail.name = art.name;
     var idx = ART_DATA.artworks.indexOf(art);
 
-    artTitleEl.textContent = art.title;
-    artDescEl.textContent = art.description;
-
-    artPreview.dataset.surface = artDetail.surface;
-    if (artMount.dataset.art !== art.name) {
-      artMount.dataset.art = art.name;
-      artMount.innerHTML = scopeSvgIds(art.svg, 'dlg');
-      artCodeEl.textContent = art.svg;
-    }
+    if (artTitleEl) artTitleEl.textContent = art.title;
+    if (artDescEl) artDescEl.textContent = art.description;
+    if (artPreview) artPreview.dataset.surface = artDetail.surface;
+    if (artMount) artMount.innerHTML = scopeSvgIds(art.svg, 'page');
+    if (artCodeEl) artCodeEl.textContent = art.svg;
     $$('[data-art-surface]').forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.artSurface === artDetail.surface ? 'true' : 'false');
     });
-    setBtn(artCopyBtn, uiIcon('copy') + '<span>copy svg</span>');
-    artDownload.href = asset('artworks/' + art.name + '.svg');
-    artDownload.setAttribute('download', art.name + '.svg');
+    if (artCopyBtn) setBtn(artCopyBtn, uiIcon('copy') + '<span>copy svg</span>');
+    if (artDownload) {
+      artDownload.href = asset('artworks/' + art.name + '.svg');
+      artDownload.setAttribute('download', art.name + '.svg');
+    }
 
     var prev = ART_DATA.artworks[idx - 1];
     var next = ART_DATA.artworks[idx + 1];
-    setBtn(artPrevBtn, prev ? uiIcon('arrow-left') + '<span>' + esc(prev.title) + '</span>' : uiIcon('arrow-left') + '<span>prev</span>');
-    setBtn(artNextBtn, next ? '<span>' + esc(next.title) + '</span>' + uiIcon('arrow-right') : '<span>next</span>' + uiIcon('arrow-right'));
-    artPrevBtn.disabled = !prev;
-    artNextBtn.disabled = !next;
-  }
-
-  function openArtDialog(name) {
-    if (!artByName.has(name)) return;
-    artDetail.name = name;
-    if (!artDialog.open) {
-      if (iconDialog.open) iconDialog.close();
-      artDialog.showModal();
-      syncModal();
+    if (artPrevBtn) {
+      if (prev) {
+        artPrevBtn.href = asset('artworks/' + prev.name + '/');
+        artPrevBtn.hidden = false;
+        setBtn(artPrevBtn, uiIcon('arrow-left') + '<span>' + esc(prev.title) + '</span>');
+      } else {
+        artPrevBtn.hidden = true;
+        artPrevBtn.removeAttribute('href');
+      }
     }
-    renderArtDialog();
+    if (artNextBtn) {
+      if (next) {
+        artNextBtn.href = asset('artworks/' + next.name + '/');
+        artNextBtn.hidden = false;
+        setBtn(artNextBtn, '<span>' + esc(next.title) + '</span>' + uiIcon('arrow-right'));
+      } else {
+        artNextBtn.hidden = true;
+        artNextBtn.removeAttribute('href');
+      }
+    }
   }
 
-  function stepArt(step) {
-    var idx = ART_DATA.artworks.findIndex(function (a) { return a.name === artDetail.name; });
-    var target = ART_DATA.artworks[idx + step];
-    if (!target) return;
-    artDetail.name = target.name;
-    // close the source details when moving on
-    var details = $('.dlg-source', artDialog);
-    if (details) details.open = false;
-    renderArtDialog();
-    try { history.replaceState(null, '', '#artwork/' + target.name); } catch (e) {}
-    var grid = $('.dlg-grid', artDialog);
-    if (grid) grid.scrollTop = 0;
-  }
-  artCopyBtn.addEventListener('click', function () { copyArtworkSvg(artDetail.name, artCopyBtn); });
-  artPrevBtn.addEventListener('click', function () { stepArt(-1); });
-  artNextBtn.addEventListener('click', function () { stepArt(1); });
+  if (artCopyBtn) artCopyBtn.addEventListener('click', function () { copyArtworkSvg(artDetail.name, artCopyBtn); });
 
   /* ── dialog plumbing + hash routing ────────────────────────── */
   function syncModal() {
-    root.classList.toggle('modal-open', iconDialog.open || artDialog.open);
+    root.classList.toggle('modal-open', iconDialog.open);
   }
   function clearHash() {
     if (!location.hash) return;
@@ -638,8 +679,8 @@
     });
     dialog.addEventListener('close', function () {
       syncModal();
-      if (iconDialog.open || artDialog.open) return;
-      if (location.hash.indexOf('#icon/') === 0 || location.hash.indexOf('#artwork/') === 0) clearHash();
+      if (iconDialog.open) return;
+      if (location.hash.indexOf('#icon/') === 0) clearHash();
     });
   });
   $$('[data-close-dialog]').forEach(function (btn) {
@@ -660,9 +701,8 @@
   function handleRoute() {
     var route = parseHash();
     if (route && route.type === 'icon' && iconByName.has(route.name)) { openIconDialog(route.name); return; }
-    if (route && route.type === 'artwork' && artByName.has(route.name)) { openArtDialog(route.name); return; }
+    if (route && route.type === 'artwork' && artByName.has(route.name)) { location.href = asset('artworks/' + route.name + '/'); return; }
     if (iconDialog.open) iconDialog.close();
-    if (artDialog.open) artDialog.close();
   }
   window.addEventListener('hashchange', handleRoute);
 
@@ -672,6 +712,7 @@
   var usageCopyBtn = $('#usage-copy');
   var usageCurrent = 'html';
   function renderUsage() {
+    if (!usageCopyBtn) return;
     usageTabs.forEach(function (t) {
       var on = t.dataset.codeTab === usageCurrent;
       t.setAttribute('aria-selected', on ? 'true' : 'false');
@@ -686,7 +727,7 @@
       renderUsage();
     });
   });
-  usageCopyBtn.addEventListener('click', function () {
+  if (usageCopyBtn) usageCopyBtn.addEventListener('click', function () {
     var panel = document.querySelector('[data-code-panel="' + usageCurrent + '"]');
     if (!panel) return;
     copyText(panel.textContent).then(function (ok) {
@@ -721,7 +762,7 @@
     navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     document.body.classList.toggle('nav-open', open);
     if (open) document.body.style.overflow = 'hidden';
-    else if (!iconDialog.open && !artDialog.open) document.body.style.overflow = '';
+    else if (!iconDialog.open) document.body.style.overflow = '';
   }
   function closeNav() { if (mainNav.classList.contains('open')) setNavOpen(false); }
   navToggle.addEventListener('click', function () {
@@ -750,14 +791,14 @@
 
   var paletteCommands = [
     { label: 'icons', kind: 'section', terms: 'icons svg grid search', href: '#icons' },
-    { label: 'artworks', kind: 'section', terms: 'artworks scenes illustrations', href: '#artworks' },
+    { label: 'artworks', kind: 'section', terms: 'artworks scenes illustrations', url: asset('artworks/') },
     { label: 'usage', kind: 'section', terms: 'usage code copy install', href: '#usage' }
   ].concat(
     ICON_DATA.icons.map(function (icon) {
       return { label: icon.name, kind: 'icon', terms: icon.name + ' ' + icon.category + ' ' + catLabel(icon.category) + ' ' + (icon.tags || []).join(' '), hash: '#icon/' + icon.name };
     }),
     ART_DATA.artworks.map(function (art) {
-      return { label: art.title, kind: 'artwork', terms: art.title + ' ' + art.name + ' ' + (art.tags || []).join(' '), hash: '#artwork/' + art.name };
+      return { label: art.title, kind: 'artwork', terms: art.title + ' ' + art.name + ' ' + (art.tags || []).join(' '), url: asset('artworks/' + art.name + '/') };
     })
   );
 
@@ -785,13 +826,20 @@
   function runPaletteCommand(cmd) {
     if (!cmd) return;
     closePalette(false);
-    if (cmd.href) {
+    if (cmd.url) {
+      location.href = cmd.url;
+    } else if (cmd.hash) {
+      if (iconGrid) navigateTo(cmd.hash);
+      else location.href = asset('') + cmd.hash;
+    } else if (cmd.href) {
       closeNav();
       var target = document.querySelector(cmd.href);
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      try { history.replaceState(null, '', cmd.href); } catch (e) {}
-    } else if (cmd.hash) {
-      navigateTo(cmd.hash);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        try { history.replaceState(null, '', cmd.href); } catch (e) {}
+      } else {
+        location.href = asset('') + cmd.href;
+      }
     }
   }
 
@@ -866,7 +914,8 @@
   /* ── boot ──────────────────────────────────────────────────── */
   $$('[data-ui-icon]').forEach(function (el) { el.innerHTML = uiIcon(el.dataset.uiIcon); });
   $$('[data-close-dialog]').forEach(function (btn) { btn.innerHTML = uiIcon('x'); });
-  iconClear.innerHTML = uiIcon('x');
+  if (iconClear) iconClear.innerHTML = uiIcon('x');
+  if (artClear) artClear.innerHTML = uiIcon('x');
   renderThemeBtn();
 
   // hero artwork (ids scoped so they never collide with the gallery copies)
@@ -877,7 +926,7 @@
   renderIcons();
   renderArtGrid();
   renderUsage();
-  renderArtDialog();
+  renderArtworkPage();
   renderIconDialog();
   handleRoute();
 })();

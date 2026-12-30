@@ -47,40 +47,4 @@
   </div>
 </dialog>
 
-<!-- ── artwork dialog ─────────────────────────────────────────── -->
-<dialog id="art-dialog" class="dialog" aria-labelledby="dlg-art-title">
-  <div class="dialog-panel art-dialog-panel">
-    <header class="dlg-head">
-      <button class="icon-btn" type="button" data-close-dialog aria-label="close dialog"></button>
-    </header>
-    <div class="dlg-grid">
-      <div class="dlg-preview-col">
-        <div class="art-preview" id="art-preview" data-surface="night">
-          <div class="art-mount" id="art-preview-mount"></div>
-        </div>
-        <div class="preview-controls">
-          <div class="control-group">
-            <span class="control-label">surface</span>
-            <div class="swatches" id="art-surface-swatches" role="group" aria-label="artwork preview surface"></div>
-          </div>
-        </div>
-      </div>
-      <div class="dlg-info">
-        <h2 id="dlg-art-title">analytics desk</h2>
-        <p class="dlg-desc" id="dlg-art-desc"></p>
-        <div class="dlg-actions">
-          <button class="btn btn-primary" type="button" id="dlg-art-copy"></button>
-          <a class="btn btn-outline" id="dlg-art-download" download>download .svg</a>
-        </div>
-        <details class="dlg-source">
-          <summary>view svg source</summary>
-          <pre class="dlg-code" tabindex="0"><code id="dlg-art-code"></code></pre>
-        </details>
-        <div class="dlg-nav">
-          <button class="btn-quiet" type="button" id="dlg-art-prev"></button>
-          <button class="btn-quiet" type="button" id="dlg-art-next"></button>
-        </div>
-      </div>
-    </div>
-  </div>
-</dialog>
+<!-- artwork pages live at /artworks/<name>/ (see _layouts/artwork.html) -->
