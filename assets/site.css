@@ -1452,7 +1452,7 @@ code {
 
 .framework-tab {
   padding: 8px 14px;
-  font-family: var(--font-btn);
+  font-family: var(--font-mono);
   font-size: 0.58rem;
   font-weight: 600;
   letter-spacing: 0.05em;
