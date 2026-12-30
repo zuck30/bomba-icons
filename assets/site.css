@@ -288,6 +288,15 @@ h6 {
   flex-shrink: 0;
   letter-spacing: -0.01em;
   line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.logo-mark {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
 }
 
 .logo span {

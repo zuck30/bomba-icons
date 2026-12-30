@@ -1,6 +1,22 @@
 <header class="header" role="banner">
   <div class="wrapper header-inner">
     <a href="{{ '/' | relative_url }}" class="logo" aria-label="bomba icons home">
+      <svg class="logo-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="bomba-logo-grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#8B79B1"/>
+            <stop offset=".55" stop-color="#6DBBE8"/>
+            <stop offset="1" stop-color="#AEEAD7"/>
+          </linearGradient>
+        </defs>
+        <circle cx="10" cy="10" r="1.8" fill="#8B79B1"/>
+        <circle cx="5" cy="20" r="1.4" fill="#AEEAD7"/>
+        <circle cx="21" cy="29" r="14.5" fill="url(#bomba-logo-grad)"/>
+        <path d="M11 24a12 12 0 0 1 6-8" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+        <rect x="29" y="13" width="7" height="5" rx="2" fill="#242159" transform="rotate(24 32.5 15.5)"/>
+        <path d="M34 15c2-3 4-4 5-6" fill="none" stroke="#242159" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M39 2l1.8 5.2L46 9l-5.2 1.8L39 16l-1.8-5.2L32 9l5.2-1.8z" fill="#6DBBE8"/>
+      </svg>
       <span>bomba icons</span>
     </a>
 
