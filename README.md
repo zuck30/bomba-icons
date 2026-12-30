@@ -22,6 +22,25 @@ plain svg files with transparent canvases, shipped with a static jekyll gallery 
   <img src="artworks/commerce-flow.svg" width="150" alt="commerce flow">
 </p>
 
+## examples
+
+a few of the stroke icons, rendered as plain files:
+
+<table>
+  <tr>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/search.svg"><img src="icons/search.svg" width="30" alt="search"></picture><br><code>search</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/check.svg"><img src="icons/check.svg" width="30" alt="check"></picture><br><code>check</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/lock.svg"><img src="icons/lock.svg" width="30" alt="lock"></picture><br><code>lock</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/folder.svg"><img src="icons/folder.svg" width="30" alt="folder"></picture><br><code>folder</code></td>
+  </tr>
+  <tr>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/globe.svg"><img src="icons/globe.svg" width="30" alt="globe"></picture><br><code>globe</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/cart.svg"><img src="icons/cart.svg" width="30" alt="cart"></picture><br><code>cart</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/cloud.svg"><img src="icons/cloud.svg" width="30" alt="cloud"></picture><br><code>cloud</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/shield-check.svg"><img src="icons/shield-check.svg" width="30" alt="shield-check"></picture><br><code>shield-check</code></td>
+  </tr>
+</table>
+
 all icons and artworks are transparent svg files with no external dependencies.
 
 ## usage
