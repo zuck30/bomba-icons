@@ -11,7 +11,7 @@
 
 hand-drawn stroke icons and layered inline svg scenes for front-end interfaces.
 
-63 icons on a 24px grid and 6 desk scenes on a 400px grid, shipped as plain svg files with a static jekyll gallery.
+plain svg files with transparent canvases, shipped with a static jekyll gallery for browsing, copying, and deep links.
 
 <p>
   <img src="artworks/analytics-desk.svg" width="150" alt="analytics desk">
