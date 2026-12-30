@@ -1,47 +1,52 @@
 <!-- ── icon dialog ────────────────────────────────────────────── -->
 <dialog id="icon-dialog" class="dialog" aria-labelledby="dlg-icon-name">
   <div class="dialog-panel icon-dialog-panel">
-    <header class="dlg-head">
+    <div class="dlg-topbar">
+      <h2 id="dlg-icon-name">search</h2>
       <button class="icon-btn" type="button" data-close-dialog aria-label="close dialog"></button>
-    </header>
-    <div class="dlg-grid">
-      <div class="dlg-preview-col">
-        <div class="icon-preview" id="icon-preview" data-surface="night">
-          <span class="icon-preview-glyph" id="icon-preview-glyph"></span>
-        </div>
-        <div class="preview-controls">
-          <div class="control-group">
-            <span class="control-label">surface</span>
-            <div class="swatches" id="icon-surface-swatches" role="group" aria-label="preview surface"></div>
-          </div>
-          <div class="control-group">
-            <span class="control-label">ink</span>
-            <div class="swatches" id="icon-color-swatches" role="group" aria-label="icon color"></div>
-          </div>
-          <div class="control-group control-size">
-            <label class="control-label" for="icon-size-range">size <span id="icon-size-value">88</span>px</label>
-            <input id="icon-size-range" type="range" min="24" max="160" step="4" value="88">
-          </div>
+    </div>
+
+    <div class="desk-scene" id="icon-scene">
+      <img src="{{ '/assets/images/usage-desk.png' | relative_url }}" alt="" aria-hidden="true" width="1800" height="1150">
+      <div class="icon-screen-surface" id="icon-preview" data-surface="night">
+        <span class="icon-screen-glyph" id="icon-preview-glyph"></span>
+      </div>
+    </div>
+
+    <div class="desk-dock dlg-dock" role="group" aria-label="icon preview controls">
+      <div class="dlg-group">
+        <span class="control-label" id="dlg-surface-label">surface</span>
+        <div class="pill-group" id="icon-surface-pills" role="group" aria-labelledby="dlg-surface-label"></div>
+      </div>
+      <div class="dlg-group">
+        <span class="control-label" id="dlg-ink-label">ink</span>
+        <div class="pill-group" id="icon-ink-pills" role="group" aria-labelledby="dlg-ink-label"></div>
+      </div>
+      <div class="dlg-group">
+        <span class="control-label" id="dlg-size-label">size</span>
+        <div class="pill-group" id="icon-size-pills" role="group" aria-labelledby="dlg-size-label"></div>
+      </div>
+      <div class="dlg-group">
+        <span class="control-label" id="dlg-format-label">format</span>
+        <div class="tabs" role="tablist" aria-labelledby="dlg-format-label">
+          <button class="tab" type="button" role="tab" data-icon-tab="svg" aria-selected="true">svg</button>
+          <button class="tab" type="button" role="tab" data-icon-tab="jsx" aria-selected="false">jsx</button>
         </div>
       </div>
-      <div class="dlg-info">
-        <h2 id="dlg-icon-name">search</h2>
-        <div class="code-head">
-          <div class="tabs" role="tablist" aria-label="copy format">
-            <button class="tab" type="button" role="tab" data-icon-tab="svg" aria-selected="true">svg</button>
-            <button class="tab" type="button" role="tab" data-icon-tab="jsx" aria-selected="false">jsx</button>
-          </div>
-          <button class="mini-copy" type="button" id="dlg-icon-code-copy"></button>
-        </div>
+    </div>
+
+    <div class="dlg-body">
+      <details class="dlg-source" id="icon-source">
+        <summary>view code</summary>
         <pre class="dlg-code" tabindex="0"><code id="dlg-icon-code"></code></pre>
-        <div class="dlg-actions">
-          <button class="btn btn-primary" type="button" id="dlg-icon-copy"></button>
-          <a class="btn btn-outline" id="dlg-icon-download" download>download .svg</a>
-        </div>
-        <div class="dlg-nav">
-          <button class="btn-quiet" type="button" id="dlg-icon-prev"></button>
-          <button class="btn-quiet" type="button" id="dlg-icon-next"></button>
-        </div>
+      </details>
+      <div class="dlg-actions">
+        <button class="btn btn-primary" type="button" id="dlg-icon-copy"></button>
+        <a class="btn btn-outline" id="dlg-icon-download" download>download .svg</a>
+      </div>
+      <div class="dlg-nav">
+        <button class="btn-quiet" type="button" id="dlg-icon-prev"></button>
+        <button class="btn-quiet" type="button" id="dlg-icon-next"></button>
       </div>
     </div>
   </div>

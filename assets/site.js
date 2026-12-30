@@ -312,26 +312,23 @@
 
   /* ── icon dialog ───────────────────────────────────────────── */
   var iconDialog = $('#icon-dialog');
+  var iconPanel = $('.icon-dialog-panel', iconDialog);
   var iconPreview = $('#icon-preview');
   var iconGlyph = $('#icon-preview-glyph');
-  var iconSizeRange = $('#icon-size-range');
-  var iconSizeValue = $('#icon-size-value');
   var iconNameEl = $('#dlg-icon-name');
   var iconCodeEl = $('#dlg-icon-code');
   var iconCopyBtn = $('#dlg-icon-copy');
-  var iconCodeCopyBtn = $('#dlg-icon-code-copy');
   var iconDownload = $('#dlg-icon-download');
   var iconPrevBtn = $('#dlg-icon-prev');
   var iconNextBtn = $('#dlg-icon-next');
   var iconTabs = $$('[data-icon-tab]');
-  var iconDetail = { name: null, tab: 'svg', size: 88, surface: 'night', inkId: 'paper', ink: '#F4F1EA' };
+  var iconDetail = { name: null, tab: 'svg', size: 96, surface: 'night', inkId: 'paper', ink: '#F4F1EA' };
 
   var ICON_SURFACES = [
-    { id: 'night', label: 'night', color: '#0E222C' },
-    { id: 'paper', label: 'paper', color: '#F1ECE2' },
-    { id: 'white', label: 'white', color: '#FFFFFF' },
-    { id: 'sky', label: 'sky', color: '#D9ECF4' },
-    { id: 'ink', label: 'ink', color: '#0D1F28' }
+    { id: 'night', label: 'night' },
+    { id: 'paper', label: 'paper' },
+    { id: 'sky', label: 'sky' },
+    { id: 'white', label: 'white' }
   ];
   var ICON_INKS = [
     { id: 'paper', label: 'paper', color: '#F4F1EA' },
@@ -339,21 +336,33 @@
     { id: 'navy', label: 'navy', color: '#07465F' },
     { id: 'ocean', label: 'ocean', color: '#0071A5' }
   ];
+  var ICON_SIZES = [32, 64, 96, 128];
 
-  $('#icon-surface-swatches').innerHTML = ICON_SURFACES.map(function (s) {
-    return '<button type="button" class="swatch" data-icon-surface="' + s.id + '" style="--sw:' + s.color + '" aria-label="' + s.label + ' surface" title="' + s.label + '" aria-pressed="' + (s.id === iconDetail.surface) + '"></button>';
-  }).join('');
-  function renderIconSwatchState() {
+  function pillButtons(items, attr, activeId, valueOf) {
+    return items.map(function (item) {
+      var value = valueOf(item);
+      return '<button type="button" class="pill-toggle" ' + attr + '="' + esc(value) + '" aria-pressed="' + (String(value) === String(activeId)) + '">' + esc(item.label || value) + '</button>';
+    }).join('');
+  }
+
+  var surfacePills = $('#icon-surface-pills');
+  var inkPills = $('#icon-ink-pills');
+  var sizePills = $('#icon-size-pills');
+  if (surfacePills) surfacePills.innerHTML = pillButtons(ICON_SURFACES, 'data-icon-surface', iconDetail.surface, function (x) { return x.id; });
+  if (inkPills) inkPills.innerHTML = pillButtons(ICON_INKS, 'data-icon-ink', iconDetail.inkId, function (x) { return x.id; });
+  if (sizePills) sizePills.innerHTML = pillButtons(ICON_SIZES, 'data-icon-size', iconDetail.size, function (x) { return x; });
+
+  function syncIconPills() {
     $$('[data-icon-surface]').forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.iconSurface === iconDetail.surface ? 'true' : 'false');
     });
     $$('[data-icon-ink]').forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.iconInk === iconDetail.inkId ? 'true' : 'false');
     });
+    $$('[data-icon-size]').forEach(function (b) {
+      b.setAttribute('aria-pressed', Number(b.dataset.iconSize) === iconDetail.size ? 'true' : 'false');
+    });
   }
-  $('#icon-color-swatches').innerHTML = ICON_INKS.map(function (c) {
-    return '<button type="button" class="swatch" data-icon-ink="' + c.id + '" style="--sw:' + c.color + '" aria-label="' + c.label + ' ink" title="' + c.label + '" aria-pressed="' + (c.id === iconDetail.inkId) + '"></button>';
-  }).join('');
 
   function setIconInk(id) {
     var swatch = ICON_INKS.find(function (c) { return c.id === id; });
@@ -361,28 +370,29 @@
     iconDetail.inkId = swatch.id;
     iconDetail.ink = swatch.color;
     iconGlyph.style.color = iconDetail.ink;
-    renderIconSwatchState();
+    syncIconPills();
   }
-  $('#icon-surface-swatches').addEventListener('click', function (e) {
+  if (surfacePills) surfacePills.addEventListener('click', function (e) {
     var btn = e.target.closest('[data-icon-surface]');
     if (!btn) return;
     var id = btn.dataset.iconSurface;
     iconDetail.surface = id;
     iconPreview.dataset.surface = id;
-    if ((id === 'night' || id === 'ink') && iconDetail.inkId === 'ink') setIconInk('paper');
-    if ((id === 'paper' || id === 'white' || id === 'sky') && iconDetail.inkId === 'paper') setIconInk('ink');
-    renderIconSwatchState();
+    if (id === 'night' && iconDetail.inkId === 'ink') setIconInk('paper');
+    if (id !== 'night' && iconDetail.inkId === 'paper') setIconInk('ink');
+    syncIconPills();
   });
-  $('#icon-color-swatches').addEventListener('click', function (e) {
+  if (inkPills) inkPills.addEventListener('click', function (e) {
     var btn = e.target.closest('[data-icon-ink]');
     if (!btn) return;
     setIconInk(btn.dataset.iconInk);
   });
-
-  iconSizeRange.addEventListener('input', function () {
-    iconDetail.size = Number(iconSizeRange.value);
-    iconSizeValue.textContent = iconDetail.size;
-    iconGlyph.style.setProperty('--glyph-size', iconDetail.size + 'px');
+  if (sizePills) sizePills.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-icon-size]');
+    if (!btn) return;
+    iconDetail.size = Number(btn.dataset.iconSize);
+    iconGlyph.style.setProperty('--dlg-size', iconDetail.size);
+    syncIconPills();
   });
 
   function iconCode(icon) {
@@ -403,10 +413,9 @@
 
     iconPreview.dataset.surface = iconDetail.surface;
     iconGlyph.style.color = iconDetail.ink;
-    iconGlyph.style.setProperty('--glyph-size', iconDetail.size + 'px');
+    iconGlyph.style.setProperty('--dlg-size', iconDetail.size);
     iconGlyph.innerHTML = icon.svg;
-    iconSizeRange.value = iconDetail.size;
-    iconSizeValue.textContent = iconDetail.size;
+    syncIconPills();
 
     iconTabs.forEach(function (tab) {
       var on = tab.dataset.iconTab === iconDetail.tab;
@@ -415,7 +424,6 @@
     });
     iconCodeEl.textContent = iconCode(icon);
     setBtn(iconCopyBtn, uiIcon('copy') + '<span>copy ' + iconDetail.tab + '</span>');
-    setBtn(iconCodeCopyBtn, uiIcon('copy') + '<span>copy</span>');
     iconDownload.href = asset('icons/' + icon.name + '.svg');
     iconDownload.setAttribute('download', icon.name + '.svg');
 
@@ -462,7 +470,6 @@
     });
   }
   iconCopyBtn.addEventListener('click', function () { copyCurrentIconCode(iconCopyBtn); });
-  iconCodeCopyBtn.addEventListener('click', function () { copyCurrentIconCode(iconCodeCopyBtn); });
 
   function stepIcon(step) {
     var nav = iconNav();
@@ -470,11 +477,11 @@
     var target = nav[idx + step];
     if (!target) return;
     iconDetail.name = target.name;
+    var source = $('#icon-source');
+    if (source) source.open = false;
     renderIconDialog();
     try { history.replaceState(null, '', '#icon/' + target.name); } catch (e) {}
-    iconDialog.scrollTop = 0;
-    var grid = $('.dlg-grid', iconDialog);
-    if (grid) grid.scrollTop = 0;
+    if (iconPanel) iconPanel.scrollTop = 0;
   }
   iconPrevBtn.addEventListener('click', function () { stepIcon(-1); });
   iconNextBtn.addEventListener('click', function () { stepIcon(1); });
