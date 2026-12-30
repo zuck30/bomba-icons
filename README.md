@@ -32,7 +32,6 @@ plain svg files with transparent canvases, shipped with a static jekyll gallery 
   <img src="artworks/airpods.svg" width="150" alt="airpods">
   <img src="artworks/manga-face.svg" width="150" alt="manga face">
   <img src="artworks/credit-cards.svg" width="150" alt="credit cards">
-  <img src="artworks/football.svg" width="150" alt="football">
   <img src="artworks/basketball.svg" width="150" alt="basketball">
 </p>
 
