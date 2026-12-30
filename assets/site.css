@@ -963,6 +963,79 @@ h6 {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
   gap: 0.5rem;
+  scroll-margin-top: 80px;
+}
+
+/* ── icon pagination ──────────────────────────────────────────── */
+.icon-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+  margin-top: var(--spacing-lg);
+}
+
+.icon-pagination[hidden] {
+  display: none;
+}
+
+.icon-pagination-status {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.icon-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.icon-page-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 0.45rem;
+  font-family: var(--font-btn);
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--y-purple);
+  background: transparent;
+  border: 2px solid var(--y-purple);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.icon-page-btn:hover:not(:disabled) {
+  color: var(--y-blue);
+  border-color: var(--y-blue);
+}
+
+.icon-page-btn[aria-current='page'] {
+  color: var(--y-ink);
+  border-color: var(--y-blue);
+  background: var(--y-blue);
+  cursor: default;
+}
+
+.icon-page-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.icon-page-ellipsis {
+  padding: 0 0.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
 }
 
 .icon-tile {
@@ -2977,6 +3050,19 @@ dialog.dialog[open] {
 
   .icon-grid {
     grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  }
+
+  .icon-pagination {
+    justify-content: center;
+  }
+
+  .icon-pagination-status {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .icon-pagination-controls {
+    justify-content: center;
   }
 
   .wrapper {

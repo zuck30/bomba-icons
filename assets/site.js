@@ -135,7 +135,11 @@
   var iconEmpty = $('#icon-empty');
   var sizeControl = $('#size-control');
   var iconSort = $('#icon-sort');
-  var iconState = { query: '', sort: 'popularity', size: 32, results: [] };
+  var iconPagination = $('#icon-pagination');
+  var iconPageStatus = $('#icon-pagination-status');
+  var iconPageControls = $('#icon-pagination-controls');
+  var ICON_PAGE_SIZE = 48;
+  var iconState = { query: '', sort: 'popularity', size: 32, page: 1, results: [] };
 
   function sortIcons(list) {
     var sorted = list.slice();
@@ -164,12 +168,63 @@
     return sortIcons(filtered);
   }
 
+  function iconPageList(current, total) {
+    if (total <= 7) {
+      var all = [];
+      for (var i = 1; i <= total; i++) all.push(i);
+      return all;
+    }
+    var nums = [1, total];
+    for (var p = current - 2; p <= current + 2; p++) {
+      if (p > 1 && p < total && nums.indexOf(p) === -1) nums.push(p);
+    }
+    nums.sort(function (a, b) { return a - b; });
+    var out = [];
+    var prev = 0;
+    nums.forEach(function (n) {
+      if (prev && n - prev > 1) out.push('\u2026');
+      out.push(n);
+      prev = n;
+    });
+    return out;
+  }
+
+  function renderPagination(total, totalPages, start) {
+    if (!iconPagination || !iconPageControls || !iconPageStatus) return;
+    if (!total) {
+      iconPagination.hidden = true;
+      iconPageControls.innerHTML = '';
+      iconPageStatus.textContent = '';
+      return;
+    }
+    iconPagination.hidden = false;
+    var end = Math.min(start + ICON_PAGE_SIZE, total);
+    iconPageStatus.textContent = 'page ' + iconState.page + ' of ' + totalPages + ' \u00B7 ' + (start + 1) + '\u2013' + end + ' of ' + total + ' icons';
+    var html = '<button class="icon-page-btn" type="button" data-page-step="-1" aria-label="previous page"' + (iconState.page <= 1 ? ' disabled' : '') + '>prev</button>';
+    iconPageList(iconState.page, totalPages).forEach(function (token) {
+      if (token === '\u2026') {
+        html += '<span class="icon-page-ellipsis" aria-hidden="true">\u2026</span>';
+      } else {
+        html += '<button class="icon-page-btn" type="button" data-page="' + token + '"' +
+          (token === iconState.page ? ' aria-current="page"' : '') +
+          ' aria-label="page ' + token + '">' + token + '</button>';
+      }
+    });
+    html += '<button class="icon-page-btn" type="button" data-page-step="1" aria-label="next page"' + (iconState.page >= totalPages ? ' disabled' : '') + '>next</button>';
+    iconPageControls.innerHTML = html;
+  }
+
   function renderIcons() {
     if (!iconGrid) return;
     var results = filterIcons();
     iconState.results = results;
+    var totalPages = Math.max(1, Math.ceil(results.length / ICON_PAGE_SIZE));
+    if (iconState.page > totalPages) iconState.page = totalPages;
+    if (iconState.page < 1) iconState.page = 1;
+    var start = (iconState.page - 1) * ICON_PAGE_SIZE;
+    var pageResults = results.slice(start, start + ICON_PAGE_SIZE);
     iconGrid.style.setProperty('--icon-size', iconState.size + 'px');
-    iconGrid.innerHTML = results.map(function (icon) {
+    iconGrid.innerHTML = pageResults.map(function (icon) {
       return '<article class="icon-tile" data-name="' + esc(icon.name) + '">' +
         '<button class="icon-tile-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' +
           '<span class="icon-tile-glyph" aria-hidden="true">' + icon.svg + '</span>' +
@@ -182,6 +237,7 @@
     var none = results.length === 0;
     iconEmpty.hidden = !none;
     iconGrid.hidden = none;
+    renderPagination(results.length, totalPages, start);
     if (none) {
       $('#icon-empty-query').textContent = iconState.query ? '\u201C' + iconState.query + '\u201D' : 'these filters';
     }
@@ -191,6 +247,7 @@
 
   if (iconSearch) iconSearch.addEventListener('input', function () {
     iconState.query = iconSearch.value.trim();
+    iconState.page = 1;
     renderIcons();
   });
   if (iconSearch) iconSearch.addEventListener('keydown', function (e) {
@@ -198,12 +255,14 @@
       e.stopPropagation();
       iconSearch.value = '';
       iconState.query = '';
+      iconState.page = 1;
       renderIcons();
     }
   });
   if (iconClear) iconClear.addEventListener('click', function () {
     iconSearch.value = '';
     iconState.query = '';
+    iconState.page = 1;
     renderIcons();
     iconSearch.focus();
   });
@@ -212,12 +271,34 @@
     iconState.query = '';
     iconState.sort = 'popularity';
     if (iconSort) iconSort.value = 'popularity';
+    iconState.page = 1;
     renderIcons();
     iconSearch.focus();
   });
   if (iconSort) iconSort.addEventListener('change', function () {
     iconState.sort = iconSort.value;
+    iconState.page = 1;
     renderIcons();
+  });
+  function setIconPage(page) {
+    if (!page || page < 1 || page === iconState.page) return;
+    iconState.page = page;
+    renderIcons();
+    if (iconGrid) {
+      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      iconGrid.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+  }
+  if (iconPageControls) iconPageControls.addEventListener('click', function (e) {
+    var stepBtn = e.target.closest('button[data-page-step]');
+    if (stepBtn) {
+      if (stepBtn.disabled) return;
+      setIconPage(iconState.page + Number(stepBtn.dataset.pageStep));
+      return;
+    }
+    var btn = e.target.closest('button[data-page]');
+    if (!btn || btn.disabled) return;
+    setIconPage(Number(btn.dataset.page));
   });
   if (sizeControl) sizeControl.addEventListener('click', function (e) {
     var btn = e.target.closest('button[data-size]');
