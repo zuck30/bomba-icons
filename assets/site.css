@@ -1436,9 +1436,9 @@ code {
 /* exhibit frame, like the usage desk: a bordered panel with a tab dock on top */
 .framework-showcase {
   background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
   padding: var(--spacing-lg);
 }
 
@@ -1457,9 +1457,9 @@ code {
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--y-purple);
+  color: var(--text-primary);
   background: transparent;
-  border: 2px solid var(--y-purple);
+  border: 2px solid transparent;
   border-radius: 0;
   cursor: pointer;
   transition: all 0.3s ease-in-out;
@@ -1467,12 +1467,11 @@ code {
 
 .framework-tab:hover {
   color: var(--y-blue);
-  border-color: var(--y-blue);
 }
 
 .framework-tab[aria-selected='true'] {
   color: var(--y-ink);
-  border-color: var(--y-blue);
+  border-color: transparent;
   background: var(--y-blue);
   cursor: default;
 }
@@ -1483,10 +1482,7 @@ code {
 }
 
 .framework-panel {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--spacing-lg);
-  align-items: start;
+  min-width: 0;
   animation: framework-in 0.35s ease both;
 }
 
@@ -1505,38 +1501,23 @@ code {
   }
 }
 
-.framework-art {
-  margin: 0;
+/* 4 mac minis flanking the doc: 2 left, 2 right, like the usage desk scene */
+.framework-stage {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) 120px;
+  gap: var(--spacing-lg);
+  align-items: start;
 }
 
-.framework-art img {
+.framework-minis {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.framework-minis img {
   display: block;
   width: 100%;
-  height: 340px;
-  object-fit: contain;
-  padding: var(--spacing-sm);
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-}
-
-.framework-art figcaption {
-  margin-top: 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.04em;
-  color: var(--text-muted);
-  text-align: center;
-}
-
-.framework-art figcaption code {
-  padding: 0;
-  font-family: inherit;
-  font-size: inherit;
-  color: inherit;
-  background: transparent;
-  border: 0;
-  border-radius: 0;
+  height: auto;
 }
 
 .framework-panel-body h4 {
@@ -1562,8 +1543,8 @@ code {
 /* snippet panel matches the .spec panel in the usage section */
 .framework-panel-body pre {
   background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
+  border: 0;
+  border-radius: 0;
   padding: 0.8rem 0.9rem;
   overflow-x: auto;
   font-family: var(--font-mono);
@@ -2958,16 +2939,18 @@ dialog.dialog[open] {
     grid-template-columns: 1fr;
   }
 
-  .framework-panel {
-    grid-template-columns: 1fr;
+  .framework-stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .framework-minis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 320px;
+    margin: 0 auto;
   }
 
   .framework-showcase {
     padding: var(--spacing-md);
-  }
-
-  .framework-art img {
-    height: 260px;
   }
 }
 
