@@ -5879,6 +5879,1271 @@
       "tags": [
         "yo"
       ]
+    },
+    "zoom-in": {
+      "category": "actions",
+      "tags": [
+        "in",
+        "zoom"
+      ]
+    },
+    "zoom-out": {
+      "category": "actions",
+      "tags": [
+        "out",
+        "zoom"
+      ]
+    },
+    "maximize": {
+      "category": "actions",
+      "tags": [
+        "maximize"
+      ]
+    },
+    "minimize": {
+      "category": "actions",
+      "tags": [
+        "minimize"
+      ]
+    },
+    "login": {
+      "category": "actions",
+      "tags": [
+        "login"
+      ]
+    },
+    "logout": {
+      "category": "actions",
+      "tags": [
+        "logout"
+      ]
+    },
+    "unlink": {
+      "category": "actions",
+      "tags": [
+        "unlink"
+      ]
+    },
+    "paste": {
+      "category": "actions",
+      "tags": [
+        "paste"
+      ]
+    },
+    "flag": {
+      "category": "actions",
+      "tags": [
+        "flag"
+      ]
+    },
+    "flag-triangle": {
+      "category": "actions",
+      "tags": [
+        "flag",
+        "triangle"
+      ]
+    },
+    "bookmark-plus": {
+      "category": "actions",
+      "tags": [
+        "bookmark",
+        "plus"
+      ]
+    },
+    "bookmark-minus": {
+      "category": "actions",
+      "tags": [
+        "bookmark",
+        "minus"
+      ]
+    },
+    "pulse": {
+      "category": "health",
+      "tags": [
+        "pulse"
+      ]
+    },
+    "blood-drop": {
+      "category": "health",
+      "tags": [
+        "blood",
+        "drop"
+      ]
+    },
+    "blood-test": {
+      "category": "health",
+      "tags": [
+        "blood",
+        "test"
+      ]
+    },
+    "mask": {
+      "category": "health",
+      "tags": [
+        "mask"
+      ]
+    },
+    "gloves": {
+      "category": "health",
+      "tags": [
+        "gloves"
+      ]
+    },
+    "sanitizer": {
+      "category": "health",
+      "tags": [
+        "sanitizer"
+      ]
+    },
+    "weight-scale": {
+      "category": "health",
+      "tags": [
+        "scale",
+        "weight"
+      ]
+    },
+    "pill-bottle": {
+      "category": "health",
+      "tags": [
+        "bottle",
+        "pill"
+      ]
+    },
+    "vitamin": {
+      "category": "health",
+      "tags": [
+        "vitamin"
+      ]
+    },
+    "toothbrush": {
+      "category": "health",
+      "tags": [
+        "toothbrush"
+      ]
+    },
+    "hearing-aid": {
+      "category": "health",
+      "tags": [
+        "aid",
+        "hearing"
+      ]
+    },
+    "medical-report": {
+      "category": "health",
+      "tags": [
+        "medical",
+        "report"
+      ]
+    },
+    "temple": {
+      "category": "buildings",
+      "tags": [
+        "temple"
+      ]
+    },
+    "mosque": {
+      "category": "buildings",
+      "tags": [
+        "mosque"
+      ]
+    },
+    "theater": {
+      "category": "buildings",
+      "tags": [
+        "theater"
+      ]
+    },
+    "stadium": {
+      "category": "buildings",
+      "tags": [
+        "stadium"
+      ]
+    },
+    "airport": {
+      "category": "buildings",
+      "tags": [
+        "airport"
+      ]
+    },
+    "train-station": {
+      "category": "buildings",
+      "tags": [
+        "station",
+        "train"
+      ]
+    },
+    "hotel": {
+      "category": "buildings",
+      "tags": [
+        "hotel"
+      ]
+    },
+    "apartment": {
+      "category": "buildings",
+      "tags": [
+        "apartment"
+      ]
+    },
+    "cottage": {
+      "category": "buildings",
+      "tags": [
+        "cottage"
+      ]
+    },
+    "windmill": {
+      "category": "buildings",
+      "tags": [
+        "windmill"
+      ]
+    },
+    "greenhouse": {
+      "category": "buildings",
+      "tags": [
+        "greenhouse"
+      ]
+    },
+    "observatory": {
+      "category": "buildings",
+      "tags": [
+        "observatory"
+      ]
+    },
+    "binoculars": {
+      "category": "hobbies",
+      "tags": [
+        "binoculars"
+      ]
+    },
+    "hiking": {
+      "category": "hobbies",
+      "tags": [
+        "hiking"
+      ]
+    },
+    "climbing": {
+      "category": "hobbies",
+      "tags": [
+        "climbing"
+      ]
+    },
+    "cycling": {
+      "category": "hobbies",
+      "tags": [
+        "cycling"
+      ]
+    },
+    "swimming": {
+      "category": "hobbies",
+      "tags": [
+        "swimming"
+      ]
+    },
+    "diving": {
+      "category": "hobbies",
+      "tags": [
+        "diving"
+      ]
+    },
+    "watering-can": {
+      "category": "hobbies",
+      "tags": [
+        "can",
+        "watering"
+      ]
+    },
+    "easel": {
+      "category": "hobbies",
+      "tags": [
+        "easel"
+      ]
+    },
+    "metal-detector": {
+      "category": "hobbies",
+      "tags": [
+        "detector",
+        "metal"
+      ]
+    },
+    "birdhouse": {
+      "category": "hobbies",
+      "tags": [
+        "birdhouse"
+      ]
+    },
+    "terrarium": {
+      "category": "hobbies",
+      "tags": [
+        "terrarium"
+      ]
+    },
+    "bonsai": {
+      "category": "hobbies",
+      "tags": [
+        "bonsai"
+      ]
+    },
+    "sewing": {
+      "category": "hobbies",
+      "tags": [
+        "sewing"
+      ]
+    },
+    "stargazing": {
+      "category": "hobbies",
+      "tags": [
+        "stargazing"
+      ]
+    },
+    "exam": {
+      "category": "education",
+      "tags": [
+        "exam"
+      ]
+    },
+    "pencil-case": {
+      "category": "education",
+      "tags": [
+        "case",
+        "pencil"
+      ]
+    },
+    "eraser": {
+      "category": "education",
+      "tags": [
+        "eraser"
+      ]
+    },
+    "sharpener": {
+      "category": "education",
+      "tags": [
+        "sharpener"
+      ]
+    },
+    "protractor": {
+      "category": "education",
+      "tags": [
+        "protractor"
+      ]
+    },
+    "student": {
+      "category": "education",
+      "tags": [
+        "student"
+      ]
+    },
+    "teacher": {
+      "category": "education",
+      "tags": [
+        "teacher"
+      ]
+    },
+    "classroom": {
+      "category": "education",
+      "tags": [
+        "classroom"
+      ]
+    },
+    "homework": {
+      "category": "education",
+      "tags": [
+        "homework"
+      ]
+    },
+    "science-kit": {
+      "category": "education",
+      "tags": [
+        "kit",
+        "science"
+      ]
+    },
+    "book-stack": {
+      "category": "education",
+      "tags": [
+        "book",
+        "stack"
+      ]
+    },
+    "pencil-ruler": {
+      "category": "education",
+      "tags": [
+        "pencil",
+        "ruler"
+      ]
+    },
+    "racing-flag": {
+      "category": "gaming",
+      "tags": [
+        "flag",
+        "racing"
+      ]
+    },
+    "dart": {
+      "category": "gaming",
+      "tags": [
+        "dart"
+      ]
+    },
+    "playing-cards": {
+      "category": "gaming",
+      "tags": [
+        "cards",
+        "playing"
+      ]
+    },
+    "domino": {
+      "category": "gaming",
+      "tags": [
+        "domino"
+      ]
+    },
+    "rubik-cube": {
+      "category": "gaming",
+      "tags": [
+        "cube",
+        "rubik"
+      ]
+    },
+    "chess-clock": {
+      "category": "gaming",
+      "tags": [
+        "chess",
+        "clock"
+      ]
+    },
+    "high-score": {
+      "category": "gaming",
+      "tags": [
+        "high",
+        "score"
+      ]
+    },
+    "power-up": {
+      "category": "gaming",
+      "tags": [
+        "power",
+        "up"
+      ]
+    },
+    "coin": {
+      "category": "gaming",
+      "tags": [
+        "coin"
+      ]
+    },
+    "arcade": {
+      "category": "gaming",
+      "tags": [
+        "arcade"
+      ]
+    },
+    "pinball": {
+      "category": "gaming",
+      "tags": [
+        "pinball"
+      ]
+    },
+    "skull": {
+      "category": "gaming",
+      "tags": [
+        "skull"
+      ]
+    },
+    "cricket": {
+      "category": "sports",
+      "tags": [
+        "cricket"
+      ]
+    },
+    "hockey": {
+      "category": "sports",
+      "tags": [
+        "hockey"
+      ]
+    },
+    "golf": {
+      "category": "sports",
+      "tags": [
+        "golf"
+      ]
+    },
+    "archery": {
+      "category": "sports",
+      "tags": [
+        "archery"
+      ]
+    },
+    "fencing": {
+      "category": "sports",
+      "tags": [
+        "fencing"
+      ]
+    },
+    "rowing": {
+      "category": "sports",
+      "tags": [
+        "rowing"
+      ]
+    },
+    "kayak": {
+      "category": "sports",
+      "tags": [
+        "kayak"
+      ]
+    },
+    "yoga": {
+      "category": "sports",
+      "tags": [
+        "yoga"
+      ]
+    },
+    "karate": {
+      "category": "sports",
+      "tags": [
+        "karate"
+      ]
+    },
+    "wrestling": {
+      "category": "sports",
+      "tags": [
+        "wrestling"
+      ]
+    },
+    "weightlifting": {
+      "category": "sports",
+      "tags": [
+        "weightlifting"
+      ]
+    },
+    "marathon": {
+      "category": "sports",
+      "tags": [
+        "marathon"
+      ]
+    },
+    "scooter": {
+      "category": "transport",
+      "tags": [
+        "scooter"
+      ]
+    },
+    "hot-air-balloon": {
+      "category": "transport",
+      "tags": [
+        "air",
+        "balloon",
+        "hot"
+      ]
+    },
+    "subway": {
+      "category": "transport",
+      "tags": [
+        "subway"
+      ]
+    },
+    "ferry": {
+      "category": "transport",
+      "tags": [
+        "ferry"
+      ]
+    },
+    "parachute": {
+      "category": "transport",
+      "tags": [
+        "parachute"
+      ]
+    },
+    "jet-ski": {
+      "category": "transport",
+      "tags": [
+        "jet",
+        "ski"
+      ]
+    },
+    "snowmobile": {
+      "category": "transport",
+      "tags": [
+        "snowmobile"
+      ]
+    },
+    "forklift": {
+      "category": "transport",
+      "tags": [
+        "forklift"
+      ]
+    },
+    "cement-mixer": {
+      "category": "transport",
+      "tags": [
+        "cement",
+        "mixer"
+      ]
+    },
+    "fire-truck": {
+      "category": "transport",
+      "tags": [
+        "fire",
+        "truck"
+      ]
+    },
+    "police-car": {
+      "category": "transport",
+      "tags": [
+        "car",
+        "police"
+      ]
+    },
+    "garbage-truck": {
+      "category": "transport",
+      "tags": [
+        "garbage",
+        "truck"
+      ]
+    },
+    "glider": {
+      "category": "transport",
+      "tags": [
+        "glider"
+      ]
+    },
+    "rickshaw": {
+      "category": "transport",
+      "tags": [
+        "rickshaw"
+      ]
+    },
+    "donkey": {
+      "category": "nature",
+      "tags": [
+        "donkey"
+      ]
+    },
+    "camel": {
+      "category": "nature",
+      "tags": [
+        "camel"
+      ]
+    },
+    "llama": {
+      "category": "nature",
+      "tags": [
+        "llama"
+      ]
+    },
+    "meerkat": {
+      "category": "nature",
+      "tags": [
+        "meerkat"
+      ]
+    },
+    "platypus": {
+      "category": "nature",
+      "tags": [
+        "platypus"
+      ]
+    },
+    "armadillo": {
+      "category": "nature",
+      "tags": [
+        "armadillo"
+      ]
+    },
+    "skunk": {
+      "category": "nature",
+      "tags": [
+        "skunk"
+      ]
+    },
+    "raccoon": {
+      "category": "nature",
+      "tags": [
+        "raccoon"
+      ]
+    },
+    "moose": {
+      "category": "nature",
+      "tags": [
+        "moose"
+      ]
+    },
+    "bison": {
+      "category": "nature",
+      "tags": [
+        "bison"
+      ]
+    },
+    "deer": {
+      "category": "nature",
+      "tags": [
+        "deer"
+      ]
+    },
+    "tiger": {
+      "category": "nature",
+      "tags": [
+        "tiger"
+      ]
+    },
+    "peacock": {
+      "category": "nature",
+      "tags": [
+        "peacock"
+      ]
+    },
+    "kiwi": {
+      "category": "nature",
+      "tags": [
+        "kiwi"
+      ]
+    },
+    "bamboo": {
+      "category": "nature",
+      "tags": [
+        "bamboo"
+      ]
+    },
+    "grasshopper": {
+      "category": "nature",
+      "tags": [
+        "grasshopper"
+      ]
+    },
+    "strawberry": {
+      "category": "food",
+      "tags": [
+        "strawberry"
+      ]
+    },
+    "blueberry": {
+      "category": "food",
+      "tags": [
+        "blueberry"
+      ]
+    },
+    "kiwi-fruit": {
+      "category": "food",
+      "tags": [
+        "fruit",
+        "kiwi"
+      ]
+    },
+    "olive": {
+      "category": "food",
+      "tags": [
+        "olive"
+      ]
+    },
+    "walnut": {
+      "category": "food",
+      "tags": [
+        "walnut"
+      ]
+    },
+    "jam": {
+      "category": "food",
+      "tags": [
+        "jam"
+      ]
+    },
+    "butter": {
+      "category": "food",
+      "tags": [
+        "butter"
+      ]
+    },
+    "salt-shaker": {
+      "category": "food",
+      "tags": [
+        "salt",
+        "shaker"
+      ]
+    },
+    "waffle": {
+      "category": "food",
+      "tags": [
+        "waffle"
+      ]
+    },
+    "pancake": {
+      "category": "food",
+      "tags": [
+        "pancake"
+      ]
+    },
+    "muffin": {
+      "category": "food",
+      "tags": [
+        "muffin"
+      ]
+    },
+    "cupcake": {
+      "category": "food",
+      "tags": [
+        "cupcake"
+      ]
+    },
+    "overcast": {
+      "category": "weather",
+      "tags": [
+        "overcast"
+      ]
+    },
+    "sleet": {
+      "category": "weather",
+      "tags": [
+        "sleet"
+      ]
+    },
+    "mist": {
+      "category": "weather",
+      "tags": [
+        "mist"
+      ]
+    },
+    "windsock": {
+      "category": "weather",
+      "tags": [
+        "windsock"
+      ]
+    },
+    "barometer": {
+      "category": "weather",
+      "tags": [
+        "barometer"
+      ]
+    },
+    "anemometer": {
+      "category": "weather",
+      "tags": [
+        "anemometer"
+      ]
+    },
+    "rain-gauge": {
+      "category": "weather",
+      "tags": [
+        "gauge",
+        "rain"
+      ]
+    },
+    "snow-storm": {
+      "category": "weather",
+      "tags": [
+        "snow",
+        "storm"
+      ]
+    },
+    "sunshower": {
+      "category": "weather",
+      "tags": [
+        "sunshower"
+      ]
+    },
+    "dew": {
+      "category": "weather",
+      "tags": [
+        "dew"
+      ]
+    },
+    "chandelier": {
+      "category": "household",
+      "tags": [
+        "chandelier"
+      ]
+    },
+    "floor-lamp": {
+      "category": "household",
+      "tags": [
+        "floor",
+        "lamp"
+      ]
+    },
+    "desk-lamp": {
+      "category": "household",
+      "tags": [
+        "desk",
+        "lamp"
+      ]
+    },
+    "nightstand": {
+      "category": "household",
+      "tags": [
+        "nightstand"
+      ]
+    },
+    "dresser": {
+      "category": "household",
+      "tags": [
+        "dresser"
+      ]
+    },
+    "rug": {
+      "category": "household",
+      "tags": [
+        "rug"
+      ]
+    },
+    "coat-stand": {
+      "category": "household",
+      "tags": [
+        "coat",
+        "stand"
+      ]
+    },
+    "iron": {
+      "category": "household",
+      "tags": [
+        "iron"
+      ]
+    },
+    "vacuum": {
+      "category": "household",
+      "tags": [
+        "vacuum"
+      ]
+    },
+    "washing-machine": {
+      "category": "household",
+      "tags": [
+        "machine",
+        "washing"
+      ]
+    },
+    "fridge": {
+      "category": "household",
+      "tags": [
+        "fridge"
+      ]
+    },
+    "microwave": {
+      "category": "household",
+      "tags": [
+        "microwave"
+      ]
+    },
+    "pipe-wrench": {
+      "category": "tools",
+      "tags": [
+        "pipe",
+        "wrench"
+      ]
+    },
+    "caulk-gun": {
+      "category": "tools",
+      "tags": [
+        "caulk",
+        "gun"
+      ]
+    },
+    "glue-gun": {
+      "category": "tools",
+      "tags": [
+        "glue",
+        "gun"
+      ]
+    },
+    "soldering-iron": {
+      "category": "tools",
+      "tags": [
+        "iron",
+        "soldering"
+      ]
+    },
+    "blowtorch": {
+      "category": "tools",
+      "tags": [
+        "blowtorch"
+      ]
+    },
+    "nail-gun": {
+      "category": "tools",
+      "tags": [
+        "gun",
+        "nail"
+      ]
+    },
+    "glass-cutter": {
+      "category": "tools",
+      "tags": [
+        "cutter",
+        "glass"
+      ]
+    },
+    "wire-stripper": {
+      "category": "tools",
+      "tags": [
+        "stripper",
+        "wire"
+      ]
+    },
+    "pruning-shears": {
+      "category": "tools",
+      "tags": [
+        "pruning",
+        "shears"
+      ]
+    },
+    "hedge-trimmer": {
+      "category": "tools",
+      "tags": [
+        "hedge",
+        "trimmer"
+      ]
+    },
+    "smart-speaker": {
+      "category": "devices",
+      "tags": [
+        "smart",
+        "speaker"
+      ]
+    },
+    "game-console": {
+      "category": "devices",
+      "tags": [
+        "console",
+        "game"
+      ]
+    },
+    "modem": {
+      "category": "devices",
+      "tags": [
+        "modem"
+      ]
+    },
+    "network-switch": {
+      "category": "devices",
+      "tags": [
+        "network",
+        "switch"
+      ]
+    },
+    "usb-hub": {
+      "category": "devices",
+      "tags": [
+        "hub",
+        "usb"
+      ]
+    },
+    "power-strip": {
+      "category": "devices",
+      "tags": [
+        "power",
+        "strip"
+      ]
+    },
+    "adapter": {
+      "category": "devices",
+      "tags": [
+        "adapter"
+      ]
+    },
+    "multimeter": {
+      "category": "devices",
+      "tags": [
+        "multimeter"
+      ]
+    },
+    "thermostat": {
+      "category": "devices",
+      "tags": [
+        "thermostat"
+      ]
+    },
+    "doorbell": {
+      "category": "devices",
+      "tags": [
+        "doorbell"
+      ]
+    },
+    "robot-vacuum": {
+      "category": "devices",
+      "tags": [
+        "robot",
+        "vacuum"
+      ]
+    },
+    "air-purifier": {
+      "category": "devices",
+      "tags": [
+        "air",
+        "purifier"
+      ]
+    },
+    "person-dancing": {
+      "category": "people",
+      "tags": [
+        "dancing",
+        "person"
+      ]
+    },
+    "person-sleeping": {
+      "category": "people",
+      "tags": [
+        "person",
+        "sleeping"
+      ]
+    },
+    "person-reading": {
+      "category": "people",
+      "tags": [
+        "person",
+        "reading"
+      ]
+    },
+    "person-writing": {
+      "category": "people",
+      "tags": [
+        "person",
+        "writing"
+      ]
+    },
+    "person-working": {
+      "category": "people",
+      "tags": [
+        "person",
+        "working"
+      ]
+    },
+    "person-shopping": {
+      "category": "people",
+      "tags": [
+        "person",
+        "shopping"
+      ]
+    },
+    "person-travelling": {
+      "category": "people",
+      "tags": [
+        "person",
+        "travelling"
+      ]
+    },
+    "hug": {
+      "category": "people",
+      "tags": [
+        "hug"
+      ]
+    },
+    "high-five": {
+      "category": "people",
+      "tags": [
+        "five",
+        "high"
+      ]
+    },
+    "fist-bump": {
+      "category": "people",
+      "tags": [
+        "bump",
+        "fist"
+      ]
+    },
+    "pray": {
+      "category": "people",
+      "tags": [
+        "pray"
+      ]
+    },
+    "leg": {
+      "category": "people",
+      "tags": [
+        "leg"
+      ]
+    },
+    "oven": {
+      "category": "household",
+      "tags": [
+        "oven"
+      ]
+    },
+    "stove": {
+      "category": "household",
+      "tags": [
+        "stove"
+      ]
+    },
+    "toaster": {
+      "category": "household",
+      "tags": [
+        "toaster"
+      ]
+    },
+    "blender": {
+      "category": "household",
+      "tags": [
+        "blender"
+      ]
+    },
+    "coffee-maker": {
+      "category": "household",
+      "tags": [
+        "coffee",
+        "maker"
+      ]
+    },
+    "dishwasher": {
+      "category": "household",
+      "tags": [
+        "dishwasher"
+      ]
+    },
+    "trapezoid": {
+      "category": "shapes",
+      "tags": [
+        "trapezoid"
+      ]
+    },
+    "parallelogram": {
+      "category": "shapes",
+      "tags": [
+        "parallelogram"
+      ]
+    },
+    "semicircle": {
+      "category": "shapes",
+      "tags": [
+        "semicircle"
+      ]
+    },
+    "ring": {
+      "category": "shapes",
+      "tags": [
+        "ring"
+      ]
+    },
+    "cross": {
+      "category": "shapes",
+      "tags": [
+        "cross"
+      ]
+    },
+    "lens": {
+      "category": "shapes",
+      "tags": [
+        "lens"
+      ]
+    },
+    "recycle": {
+      "category": "symbols",
+      "tags": [
+        "recycle"
+      ]
+    },
+    "copyright": {
+      "category": "symbols",
+      "tags": [
+        "copyright"
+      ]
+    },
+    "registered": {
+      "category": "symbols",
+      "tags": [
+        "registered"
+      ]
+    },
+    "trademark": {
+      "category": "symbols",
+      "tags": [
+        "trademark"
+      ]
     }
   }
 }
