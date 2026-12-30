@@ -168,220 +168,136 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
         </svg>
       </figure>
       </div>
-      <div class="framework-wrap">
-      <header class="framework-header">
-        <h3 class="framework-title" id="framework-title">in your framework</h3>
-      </header>
+    <div class="framework-wrap">
+      <h3 class="framework-title">in your framework</h3>
       <p class="framework-lede">one set of plain svg files, a snippet for every stack. react and react native ship generated bundles; everywhere else, inline the svg, import it raw, or let your server include the file.</p>
-      <div class="framework-showcase">
-        <div class="framework-tabs" role="tablist" aria-label="frameworks">
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-react" data-framework-tab="react" aria-controls="framework-panel-react" aria-selected="true">react / next.js</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-react-native" data-framework-tab="react-native" aria-controls="framework-panel-react-native" aria-selected="false" tabindex="-1">react native</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-flutter" data-framework-tab="flutter" aria-controls="framework-panel-flutter" aria-selected="false" tabindex="-1">flutter</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-plain" data-framework-tab="plain" aria-controls="framework-panel-plain" aria-selected="false" tabindex="-1">plain html / css</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-vanilla" data-framework-tab="vanilla" aria-controls="framework-panel-vanilla" aria-selected="false" tabindex="-1">vanilla js / typescript</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-web-components" data-framework-tab="web-components" aria-controls="framework-panel-web-components" aria-selected="false" tabindex="-1">web components / lit</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-htmx" data-framework-tab="htmx" aria-controls="framework-panel-htmx" aria-selected="false" tabindex="-1">htmx</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-alpine" data-framework-tab="alpine" aria-controls="framework-panel-alpine" aria-selected="false" tabindex="-1">alpine.js</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-vue" data-framework-tab="vue" aria-controls="framework-panel-vue" aria-selected="false" tabindex="-1">vue / nuxt</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-svelte" data-framework-tab="svelte" aria-controls="framework-panel-svelte" aria-selected="false" tabindex="-1">svelte / sveltekit</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-angular" data-framework-tab="angular" aria-controls="framework-panel-angular" aria-selected="false" tabindex="-1">angular</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-solid" data-framework-tab="solid" aria-controls="framework-panel-solid" aria-selected="false" tabindex="-1">solid / preact / qwik</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-astro" data-framework-tab="astro" aria-controls="framework-panel-astro" aria-selected="false" tabindex="-1">astro</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-server" data-framework-tab="server" aria-controls="framework-panel-server" aria-selected="false" tabindex="-1">server templates</button>
-        </div>
-        <div class="framework-panels">
-          <article class="framework-panel" id="framework-panel-react" role="tabpanel" data-framework-panel="react" aria-labelledby="framework-tab-react">
-            <figure class="framework-art">
-              <img src="{{ '/artworks/wireframe-to-ui.svg' | relative_url }}" alt="wireframe to ui artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>wireframe-to-ui</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>react / next.js</h4>
-              <p>install from npm, then import components by name. they work in next.js server components with no client directive needed. tint with css <code>color</code>.</p>
-              <div class="snippet">
-                <pre><code>npm install bomba-icons</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-              <div class="snippet">
-                <pre><code>import { Search } from 'bomba-icons';
+      <div class="framework-grid">
+        <div class="framework-card">
+          <h4>react / next.js</h4>
+          <p>install from npm, then import components by name. they work in next.js server components — no client directive needed. tint with css <code>color</code>.</p>
+          <div class="snippet">
+            <pre><code>npm install bomba-icons</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+          <div class="snippet">
+            <pre><code>import { Search } from 'bomba-icons';
 
 &lt;Search width={32} height={32} /&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-react-native" role="tabpanel" data-framework-panel="react-native" aria-labelledby="framework-tab-react-native" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/iphone-18.svg' | relative_url }}" alt="iphone 18 artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>iphone-18</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>react native</h4>
-              <p>install <code>react-native-svg</code> alongside, then import the same component names. metro resolves the react native entry in <code>package.json</code> automatically.</p>
-              <div class="snippet">
-                <pre><code>npm install bomba-icons react-native-svg</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-              <div class="snippet">
-                <pre><code>import { Search } from 'bomba-icons';
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>react native</h4>
+          <p>install <code>react-native-svg</code> alongside, then import the same component names. metro resolves the react native entry in <code>package.json</code> automatically.</p>
+          <div class="snippet">
+            <pre><code>npm install bomba-icons react-native-svg</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+          <div class="snippet">
+            <pre><code>import { Search } from 'bomba-icons';
 
 &lt;Search width={32} height={32} stroke="#333" /&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-flutter" role="tabpanel" data-framework-panel="flutter" aria-labelledby="framework-tab-flutter" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/pixel-10.svg' | relative_url }}" alt="pixel 10 artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>pixel-10</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>flutter</h4>
-              <p>icons are plain svg files. copy <code>icons/</code> into your project as <code>assets/icons/</code>, tint with a color filter, or copy in the <code>BombaIcon</code> helper from <code>framework/flutter/</code>.</p>
-              <div class="snippet">
-                <pre><code>dependencies:
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>flutter</h4>
+          <p>icons are plain svg files. copy <code>icons/</code> into your project as <code>assets/icons/</code>, tint with a color filter, or copy in the <code>BombaIcon</code> helper from <code>framework/flutter/</code>.</p>
+          <div class="snippet">
+            <pre><code>dependencies:
   flutter_svg:
 
 flutter:
   assets:
     - assets/icons/</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-              <div class="snippet">
-                <pre><code>SvgPicture.asset(
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+          <div class="snippet">
+            <pre><code>SvgPicture.asset(
   'assets/icons/search.svg',
   width: 32,
   height: 32,
   colorFilter: ColorFilter.mode(Colors.black, BlendMode.srcIn),
 )</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-plain" role="tabpanel" data-framework-panel="plain" aria-labelledby="framework-tab-plain" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/analytics-desk.svg' | relative_url }}" alt="analytics desk artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>analytics-desk</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>plain html / css</h4>
-              <p>reference a file with <code>&lt;img&gt;</code>, inline it to tint with <code>color</code>, or mask it for a tintable css-only icon. no javascript needed.</p>
-              <div class="snippet">
-                <pre><code>.icon-search {
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>plain html / css</h4>
+          <p>reference a file with <code>&lt;img&gt;</code>, inline it to tint with <code>color</code>, or mask it for a tintable css-only icon. no javascript needed.</p>
+          <div class="snippet">
+            <pre><code>.icon-search {
   width: 24px; height: 24px;
   background: currentColor;
   mask: url("icons/search.svg") center / contain no-repeat;
 }</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-vanilla" role="tabpanel" data-framework-panel="vanilla" aria-labelledby="framework-tab-vanilla" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/terminal-desk.svg' | relative_url }}" alt="terminal desk artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>terminal-desk</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>vanilla js / typescript</h4>
-              <p>fetch a file and inject it, or import it raw through a bundler with <code>?raw</code>. typescript uses the same imports with vite/client types.</p>
-              <div class="snippet">
-                <pre><code>const svg = await (await fetch('icons/search.svg')).text();
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>vanilla js / typescript</h4>
+          <p>fetch a file and inject it, or import it raw through a bundler with <code>?raw</code>. typescript uses the same imports with vite/client types.</p>
+          <div class="snippet">
+            <pre><code>const svg = await (await fetch('icons/search.svg')).text();
 document.querySelector('#search-slot').innerHTML = svg;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-web-components" role="tabpanel" data-framework-panel="web-components" aria-labelledby="framework-tab-web-components" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/responsive-web.svg' | relative_url }}" alt="responsive web artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>responsive-web</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>web components / lit</h4>
-              <p>define one <code>&lt;bomba-icon&gt;</code> custom element that loads an icon by name, then use the same tag everywhere: lit, vue, angular, svelte, astro and htmx fragments included.</p>
-              <div class="snippet">
-                <pre><code>&lt;bomba-icon data-name="search" data-size="32"&gt;&lt;/bomba-icon&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-htmx" role="tabpanel" data-framework-panel="htmx" aria-labelledby="framework-tab-htmx" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/commerce-flow.svg' | relative_url }}" alt="commerce flow artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>commerce-flow</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>htmx</h4>
-              <p>no icon javascript at all: your server returns a fragment containing the inline svg and htmx swaps it in, on load or on click. any backend can serve the fragment.</p>
-              <div class="snippet">
-                <pre><code>&lt;span hx-get="/icons/search"
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>web components / lit</h4>
+          <p>define one <code>&lt;bomba-icon&gt;</code> custom element that loads an icon by name, then use the same tag everywhere — lit, vue, angular, svelte, astro and htmx fragments included.</p>
+          <div class="snippet">
+            <pre><code>&lt;bomba-icon data-name="search" data-size="32"&gt;&lt;/bomba-icon&gt;</code></pre>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>htmx</h4>
+          <p>no icon javascript at all: your server returns a fragment containing the inline svg and htmx swaps it in, on load or on click. any backend can serve the fragment.</p>
+          <div class="snippet">
+            <pre><code>&lt;span hx-get="/icons/search"
       hx-trigger="load" hx-swap="innerHTML"&gt;&lt;/span&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-alpine" role="tabpanel" data-framework-panel="alpine" aria-labelledby="framework-tab-alpine" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/design-system.svg' | relative_url }}" alt="design system artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>design-system</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>alpine.js</h4>
-              <p>fetch the file into alpine data and render it with <code>x-html</code>, or inline the svg and drive tint and visibility from alpine state.</p>
-              <div class="snippet">
-                <pre><code>&lt;div x-data="{ icon: '' }"
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>alpine.js</h4>
+          <p>fetch the file into alpine data and render it with <code>x-html</code>, or inline the svg and drive tint and visibility from alpine state.</p>
+          <div class="snippet">
+            <pre><code>&lt;div x-data="{ icon: '' }"
      x-init="fetch('icons/search.svg').then(r =&gt; r.text()).then(h =&gt; icon = h)"&gt;
   &lt;template x-if="icon"&gt;&lt;span x-html="icon"&gt;&lt;/span&gt;&lt;/template&gt;
 &lt;/div&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-vue" role="tabpanel" data-framework-panel="vue" aria-labelledby="framework-tab-vue" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/macbook-air.svg' | relative_url }}" alt="macbook air artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>macbook-air</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>vue / nuxt</h4>
-              <p>import the raw file through vite and render it with <code>v-html</code>, then size and tint with css. wrap it once in a local component for reuse. nuxt works the same way.</p>
-              <div class="snippet">
-                <pre><code>import searchSvg from
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>vue / nuxt</h4>
+          <p>import the raw file through vite and render it with <code>v-html</code>, then size and tint with css. wrap it once in a local component for reuse. nuxt works the same way.</p>
+          <div class="snippet">
+            <pre><code>import searchSvg from
   'bomba-icons/icons/search.svg?raw';
 
 &lt;span class="bomba-icon" v-html="searchSvg"&gt;&lt;/span&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-svelte" role="tabpanel" data-framework-panel="svelte" aria-labelledby="framework-tab-svelte" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/macbook-pro.svg' | relative_url }}" alt="macbook pro artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>macbook-pro</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>svelte / sveltekit</h4>
-              <p>the same raw import with <code>{@html}</code>, or paste the inline svg straight into a <code>.svelte</code> file. sveltekit inherits the pattern.</p>
-              <div class="snippet">
-                <pre><code>import searchSvg from
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>svelte / sveltekit</h4>
+          <p>the same raw import with <code>{@html}</code>, or paste the inline svg straight into a <code>.svelte</code> file. sveltekit inherits the pattern.</p>
+          <div class="snippet">
+            <pre><code>import searchSvg from
   'bomba-icons/icons/search.svg?raw';
 
 &lt;span class="bomba-icon"&gt;{@html searchSvg}&lt;/span&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-angular" role="tabpanel" data-framework-panel="angular" aria-labelledby="framework-tab-angular" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/windows-pc.svg' | relative_url }}" alt="windows pc artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>windows-pc</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>angular</h4>
-              <p>paste the inline svg into a standalone component template: angular accepts svg elements and attributes natively. or load files with <code>HttpClient</code> and <code>[innerHTML]</code> for trusted local files only.</p>
-              <div class="snippet">
-                <pre><code>@Component({
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>angular</h4>
+          <p>paste the inline svg into a standalone component template — angular accepts svg elements and attributes natively. or load files with <code>HttpClient</code> and <code>[innerHTML]</code> for trusted local files only.</p>
+          <div class="snippet">
+            <pre><code>@Component({
   selector: 'app-search-icon',
   standalone: true,
   template: `&lt;svg width="32" height="32" viewBox="0 0 24 24"
@@ -390,20 +306,14 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
     &lt;circle cx="10.5" cy="10.5" r="6.5"/&gt;
     &lt;path d="M15.3 15.3l5.2 5.2"/&gt;&lt;/svg&gt;`,
 })</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-solid" role="tabpanel" data-framework-panel="solid" aria-labelledby="framework-tab-solid" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/linux-pc.svg' | relative_url }}" alt="linux pc artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>linux-pc</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>solid / preact / qwik</h4>
-              <p>the jsx markup copies over as-is with kebab-case svg attributes. wrap it per framework: a plain function in solid and preact, a <code>component$</code> in qwik.</p>
-              <div class="snippet">
-                <pre><code>export const Search = (props) =&gt; (
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>solid / preact / qwik</h4>
+          <p>the jsx markup copies over as-is with kebab-case svg attributes. wrap it per framework — a plain function in solid and preact, a <code>component$</code> in qwik.</p>
+          <div class="snippet">
+            <pre><code>export const Search = (props) =&gt; (
   &lt;svg viewBox="0 0 24 24" width={props.size ?? 24} height={props.size ?? 24}
     fill="none" stroke="currentColor" stroke-width="1.75"
     stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"&gt;
@@ -411,45 +321,31 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
     &lt;path d="M15.3 15.3l5.2 5.2" /&gt;
   &lt;/svg&gt;
 );</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-astro" role="tabpanel" data-framework-panel="astro" aria-labelledby="framework-tab-astro" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/mac-mini.svg' | relative_url }}" alt="mac mini artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>mac-mini</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>astro</h4>
-              <p>inline svg works directly in <code>.astro</code> templates. to reuse shipped files, import one raw and inject it with <code>set:html</code>.</p>
-              <div class="snippet">
-                <pre><code>---
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>astro</h4>
+          <p>inline svg works directly in <code>.astro</code> templates. to reuse shipped files, import one raw and inject it with <code>set:html</code>.</p>
+          <div class="snippet">
+            <pre><code>---
 import searchSvg from
   'bomba-icons/icons/search.svg?raw';
 ---
 &lt;Fragment set:html={searchSvg} /&gt;</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
-          <article class="framework-panel" id="framework-panel-server" role="tabpanel" data-framework-panel="server" aria-labelledby="framework-tab-server" hidden>
-            <figure class="framework-art">
-              <img src="{{ '/artworks/credit-cards.svg' | relative_url }}" alt="credit cards artwork" width="400" height="400" loading="lazy">
-              <figcaption><code>credit-cards</code> artwork</figcaption>
-            </figure>
-            <div class="framework-panel-body">
-              <h4>server templates</h4>
-              <p>any backend that can include a text file can return the inline svg: php, python, ruby, go, elixir, java, asp.net and node templating all work the same way.</p>
-              <div class="snippet">
-                <pre><code>{% raw %}php:     &lt;?= file_get_contents('icons/search.svg') ?&gt;
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
+        </div>
+        <div class="framework-card">
+          <h4>server templates</h4>
+          <p>any backend that can include a text file can return the inline svg: php, python, ruby, go, elixir, java, asp.net and node templating all work the same way.</p>
+          <div class="snippet">
+            <pre><code>{% raw %}php:     &lt;?= file_get_contents('icons/search.svg') ?&gt;
 python:  {% include "icons/search.svg" %}
 ruby:    &lt;%= File.read("icons/search.svg").html_safe %&gt;
 go:      {{ template "search.svg" . }}{% endraw %}</code></pre>
-                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
-              </div>
-            </div>
-          </article>
+            <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+          </div>
         </div>
       </div>
     </div>

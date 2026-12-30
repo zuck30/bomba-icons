@@ -1403,12 +1403,7 @@ code {
   margin: var(--spacing-xl) auto 0;
 }
 
-/* heading mirrors the usage section header: centered, large mono, underlined */
-.framework-header {
-  text-align: center;
-  margin-bottom: var(--spacing-sm);
-}
-
+/* match the usage section heading: large mono title, underlined */
 .framework-title {
   font-family: var(--font-mono);
   font-size: clamp(1.4rem, 3vw, 1.9rem);
@@ -1421,125 +1416,33 @@ code {
   gap: var(--spacing-sm);
   text-decoration: underline;
   text-underline-offset: 4px;
+  margin-bottom: var(--spacing-sm);
 }
 
 .framework-lede {
   max-width: 660px;
-  margin: 0 auto var(--spacing-xl);
-  text-align: center;
+  margin-bottom: var(--spacing-xl);
   font-family: var(--font-content);
   font-size: 0.95rem;
   line-height: 1.7;
   color: var(--text-secondary);
 }
 
-/* exhibit frame, like the usage desk: a bordered panel with a tab dock on top */
-.framework-showcase {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-  padding: var(--spacing-lg);
-}
-
-.framework-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.4rem;
-  margin-bottom: var(--spacing-lg);
-}
-
-.framework-tab {
-  padding: 8px 14px;
-  font-family: var(--font-btn);
-  font-size: 0.58rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--y-purple);
-  background: transparent;
-  border: 2px solid var(--y-purple);
-  border-radius: var(--radius-full);
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-}
-
-.framework-tab:hover {
-  color: var(--y-blue);
-  border-color: var(--y-blue);
-}
-
-.framework-tab[aria-selected='true'] {
-  color: var(--y-ink);
-  border-color: var(--y-blue);
-  background: var(--y-blue);
-  cursor: default;
-}
-
-.framework-tab:focus-visible {
-  outline: 2px solid var(--y-blue);
-  outline-offset: 2px;
-}
-
-.framework-panel {
+/* two columns like .usage-grid, entries flow like .steps (no stretched boxes) */
+.framework-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--spacing-lg);
   align-items: start;
-  animation: framework-in 0.35s ease both;
 }
 
-.framework-panel[hidden] {
-  display: none;
-}
-
-@keyframes framework-in {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.framework-art {
-  margin: 0;
-}
-
-.framework-art img {
-  display: block;
-  width: 100%;
-  height: 340px;
-  object-fit: contain;
-  padding: var(--spacing-sm);
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-md);
-}
-
-.framework-art figcaption {
-  margin-top: 0.45rem;
-  font-family: var(--font-mono);
-  font-size: 0.66rem;
-  letter-spacing: 0.04em;
-  color: var(--text-muted);
-  text-align: center;
-}
-
-.framework-art figcaption code {
-  padding: 0;
-  font-family: inherit;
-  font-size: inherit;
-  color: inherit;
+.framework-card {
   background: transparent;
   border: 0;
-  border-radius: 0;
+  padding: 0;
 }
 
-.framework-panel-body h4 {
+.framework-card h4 {
   margin-bottom: 0.15rem;
   font-family: var(--font-sans);
   font-size: 1.1rem;
@@ -1548,19 +1451,19 @@ code {
   color: var(--text-primary);
 }
 
-.framework-panel-body p {
+.framework-card p {
   font-family: var(--font-content);
   font-size: 0.88rem;
   line-height: 1.65;
   color: var(--text-secondary);
 }
 
-.framework-panel-body .snippet {
+.framework-card .snippet {
   margin-top: var(--spacing-sm);
 }
 
 /* snippet panel matches the .spec panel in the usage section */
-.framework-panel-body pre {
+.framework-card pre {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
@@ -1572,7 +1475,7 @@ code {
   color: var(--text-primary);
 }
 
-.framework-panel-body pre code {
+.framework-card pre code {
   padding: 0;
   font-family: inherit;
   font-size: inherit;
@@ -1582,7 +1485,7 @@ code {
   border-radius: 0;
 }
 
-.framework-panel-body .snippet-copy {
+.framework-card .snippet-copy {
   margin-top: 0.4rem;
 }
 
@@ -2958,16 +2861,8 @@ dialog.dialog[open] {
     grid-template-columns: 1fr;
   }
 
-  .framework-panel {
+  .framework-grid {
     grid-template-columns: 1fr;
-  }
-
-  .framework-showcase {
-    padding: var(--spacing-md);
-  }
-
-  .framework-art img {
-    height: 260px;
   }
 }
 

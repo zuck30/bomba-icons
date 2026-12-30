@@ -844,26 +844,6 @@
     });
   });
 
-  /* framework showcase tabs (mirrors the usage desk tabs above) */
-  var frameworkTabs = $$('[data-framework-tab]');
-  var frameworkPanels = $$('[data-framework-panel]');
-  var frameworkCurrent = 'react';
-  function renderFramework() {
-    frameworkTabs.forEach(function (t) {
-      var on = t.dataset.frameworkTab === frameworkCurrent;
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.tabIndex = on ? 0 : -1;
-    });
-    frameworkPanels.forEach(function (p) { p.hidden = p.dataset.frameworkPanel !== frameworkCurrent; });
-  }
-  frameworkTabs.forEach(function (t) {
-    t.addEventListener('click', function () {
-      frameworkCurrent = t.dataset.frameworkTab;
-      renderFramework();
-    });
-  });
-  if (frameworkTabs.length) renderFramework();
-
   var deskMini = $('#desk-mini');
   if (deskMini) deskMini.addEventListener('click', function () {
     usageCurrent = 'artwork';
