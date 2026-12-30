@@ -932,7 +932,7 @@ h6 {
 /* ── icon grid (lucide-style tiles) ─────────────────────────── */
 .icon-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(max(68px, calc(var(--icon-size, 24px) * 2.2 + 12px)), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
   gap: 0.5rem;
 }
 
@@ -956,6 +956,7 @@ h6 {
   justify-content: center;
   gap: 0.6rem;
   width: 100%;
+  aspect-ratio: 1 / 1;
   padding: 0.8rem 0.3rem 0.65rem;
   color: var(--text-primary);
   background: transparent;
@@ -2810,7 +2811,7 @@ dialog.dialog[open] {
 
 @media (max-width: 600px) {
   .icon-grid {
-    grid-template-columns: repeat(auto-fill, minmax(max(72px, calc(var(--icon-size, 24px) * 2 + 10px)), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
   }
 
   .wrapper {

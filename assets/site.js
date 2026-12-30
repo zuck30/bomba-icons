@@ -135,7 +135,7 @@
   var iconClear = $('#icon-clear');
   var iconEmpty = $('#icon-empty');
   var sizeControl = $('#size-control');
-  var iconState = { query: '', category: 'all', size: 24, results: [] };
+  var iconState = { query: '', category: 'all', size: 32, results: [] };
 
   var chipsHtml = '<button type="button" class="chip" data-category="all" aria-pressed="true">all</button>';
   ICON_DATA.categories.forEach(function (cat) {
