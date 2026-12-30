@@ -129,6 +129,11 @@
       "id": "hobbies",
       "label": "hobbies",
       "blurb": "leisure and play"
+    },
+    {
+      "id": "zodiac",
+      "label": "zodiac",
+      "blurb": "stars and signs"
     }
   ],
   "icons": {
@@ -4583,6 +4588,1296 @@
       "category": "interface",
       "tags": [
         "frame"
+      ]
+    },
+    "aries": {
+      "category": "zodiac",
+      "tags": [
+        "aries"
+      ]
+    },
+    "taurus": {
+      "category": "zodiac",
+      "tags": [
+        "taurus"
+      ]
+    },
+    "gemini": {
+      "category": "zodiac",
+      "tags": [
+        "gemini"
+      ]
+    },
+    "cancer": {
+      "category": "zodiac",
+      "tags": [
+        "cancer"
+      ]
+    },
+    "leo": {
+      "category": "zodiac",
+      "tags": [
+        "leo"
+      ]
+    },
+    "virgo": {
+      "category": "zodiac",
+      "tags": [
+        "virgo"
+      ]
+    },
+    "libra": {
+      "category": "zodiac",
+      "tags": [
+        "libra"
+      ]
+    },
+    "scorpio": {
+      "category": "zodiac",
+      "tags": [
+        "scorpio"
+      ]
+    },
+    "sagittarius": {
+      "category": "zodiac",
+      "tags": [
+        "sagittarius"
+      ]
+    },
+    "capricorn": {
+      "category": "zodiac",
+      "tags": [
+        "capricorn"
+      ]
+    },
+    "aquarius": {
+      "category": "zodiac",
+      "tags": [
+        "aquarius"
+      ]
+    },
+    "pisces": {
+      "category": "zodiac",
+      "tags": [
+        "pisces"
+      ]
+    },
+    "rook": {
+      "category": "gaming",
+      "tags": [
+        "rook"
+      ]
+    },
+    "knight": {
+      "category": "gaming",
+      "tags": [
+        "knight"
+      ]
+    },
+    "bishop": {
+      "category": "gaming",
+      "tags": [
+        "bishop"
+      ]
+    },
+    "queen": {
+      "category": "gaming",
+      "tags": [
+        "queen"
+      ]
+    },
+    "king": {
+      "category": "gaming",
+      "tags": [
+        "king"
+      ]
+    },
+    "spade": {
+      "category": "shapes",
+      "tags": [
+        "spade"
+      ]
+    },
+    "club": {
+      "category": "shapes",
+      "tags": [
+        "club"
+      ]
+    },
+    "surfboard": {
+      "category": "sports",
+      "tags": [
+        "surfboard"
+      ]
+    },
+    "ping-pong": {
+      "category": "sports",
+      "tags": [
+        "ping",
+        "pong"
+      ]
+    },
+    "badminton": {
+      "category": "sports",
+      "tags": [
+        "badminton"
+      ]
+    },
+    "tennis": {
+      "category": "sports",
+      "tags": [
+        "tennis"
+      ]
+    },
+    "weight": {
+      "category": "sports",
+      "tags": [
+        "weight"
+      ]
+    },
+    "goal": {
+      "category": "sports",
+      "tags": [
+        "goal"
+      ]
+    },
+    "boxing-glove": {
+      "category": "sports",
+      "tags": [
+        "boxing",
+        "glove"
+      ]
+    },
+    "ski": {
+      "category": "sports",
+      "tags": [
+        "ski"
+      ]
+    },
+    "motorcycle": {
+      "category": "transport",
+      "tags": [
+        "motorcycle"
+      ]
+    },
+    "tractor": {
+      "category": "transport",
+      "tags": [
+        "tractor"
+      ]
+    },
+    "cable-car": {
+      "category": "transport",
+      "tags": [
+        "cable",
+        "car"
+      ]
+    },
+    "ambulance": {
+      "category": "transport",
+      "tags": [
+        "ambulance"
+      ]
+    },
+    "taxi": {
+      "category": "transport",
+      "tags": [
+        "taxi"
+      ]
+    },
+    "traffic-cone": {
+      "category": "transport",
+      "tags": [
+        "cone",
+        "traffic"
+      ]
+    },
+    "submarine": {
+      "category": "transport",
+      "tags": [
+        "submarine"
+      ]
+    },
+    "helicopter": {
+      "category": "transport",
+      "tags": [
+        "helicopter"
+      ]
+    },
+    "stethoscope": {
+      "category": "health",
+      "tags": [
+        "stethoscope"
+      ]
+    },
+    "first-aid": {
+      "category": "health",
+      "tags": [
+        "aid",
+        "first"
+      ]
+    },
+    "wheelchair": {
+      "category": "health",
+      "tags": [
+        "wheelchair"
+      ]
+    },
+    "virus": {
+      "category": "health",
+      "tags": [
+        "virus"
+      ]
+    },
+    "bacteria": {
+      "category": "health",
+      "tags": [
+        "bacteria"
+      ]
+    },
+    "medical-cross": {
+      "category": "health",
+      "tags": [
+        "cross",
+        "medical"
+      ]
+    },
+    "inhaler": {
+      "category": "health",
+      "tags": [
+        "inhaler"
+      ]
+    },
+    "crutches": {
+      "category": "health",
+      "tags": [
+        "crutches"
+      ]
+    },
+    "backpack": {
+      "category": "education",
+      "tags": [
+        "backpack"
+      ]
+    },
+    "notebook": {
+      "category": "education",
+      "tags": [
+        "notebook"
+      ]
+    },
+    "atlas": {
+      "category": "education",
+      "tags": [
+        "atlas"
+      ]
+    },
+    "diploma": {
+      "category": "education",
+      "tags": [
+        "diploma"
+      ]
+    },
+    "fountain-pen": {
+      "category": "education",
+      "tags": [
+        "fountain",
+        "pen"
+      ]
+    },
+    "chalkboard": {
+      "category": "education",
+      "tags": [
+        "chalkboard"
+      ]
+    },
+    "abc-blocks": {
+      "category": "education",
+      "tags": [
+        "abc",
+        "blocks"
+      ]
+    },
+    "horse": {
+      "category": "nature",
+      "tags": [
+        "horse"
+      ]
+    },
+    "zebra": {
+      "category": "nature",
+      "tags": [
+        "zebra"
+      ]
+    },
+    "monkey": {
+      "category": "nature",
+      "tags": [
+        "monkey"
+      ]
+    },
+    "kangaroo": {
+      "category": "nature",
+      "tags": [
+        "kangaroo"
+      ]
+    },
+    "seahorse": {
+      "category": "nature",
+      "tags": [
+        "seahorse"
+      ]
+    },
+    "starfish": {
+      "category": "nature",
+      "tags": [
+        "starfish"
+      ]
+    },
+    "shark": {
+      "category": "nature",
+      "tags": [
+        "shark"
+      ]
+    },
+    "dolphin": {
+      "category": "nature",
+      "tags": [
+        "dolphin"
+      ]
+    },
+    "squirrel": {
+      "category": "nature",
+      "tags": [
+        "squirrel"
+      ]
+    },
+    "dragonfly": {
+      "category": "nature",
+      "tags": [
+        "dragonfly"
+      ]
+    },
+    "otter": {
+      "category": "nature",
+      "tags": [
+        "otter"
+      ]
+    },
+    "beaver": {
+      "category": "nature",
+      "tags": [
+        "beaver"
+      ]
+    },
+    "fern": {
+      "category": "nature",
+      "tags": [
+        "fern"
+      ]
+    },
+    "lavender": {
+      "category": "nature",
+      "tags": [
+        "lavender"
+      ]
+    },
+    "tulip": {
+      "category": "nature",
+      "tags": [
+        "tulip"
+      ]
+    },
+    "pinecone": {
+      "category": "nature",
+      "tags": [
+        "pinecone"
+      ]
+    },
+    "avocado": {
+      "category": "food",
+      "tags": [
+        "avocado"
+      ]
+    },
+    "pear": {
+      "category": "food",
+      "tags": [
+        "pear"
+      ]
+    },
+    "peach": {
+      "category": "food",
+      "tags": [
+        "peach"
+      ]
+    },
+    "watermelon": {
+      "category": "food",
+      "tags": [
+        "watermelon"
+      ]
+    },
+    "corn": {
+      "category": "food",
+      "tags": [
+        "corn"
+      ]
+    },
+    "peanut": {
+      "category": "food",
+      "tags": [
+        "peanut"
+      ]
+    },
+    "honey-pot": {
+      "category": "food",
+      "tags": [
+        "honey",
+        "pot"
+      ]
+    },
+    "bacon": {
+      "category": "food",
+      "tags": [
+        "bacon"
+      ]
+    },
+    "taco": {
+      "category": "food",
+      "tags": [
+        "taco"
+      ]
+    },
+    "noodles": {
+      "category": "food",
+      "tags": [
+        "noodles"
+      ]
+    },
+    "person-walking": {
+      "category": "people",
+      "tags": [
+        "person",
+        "walking"
+      ]
+    },
+    "person-running": {
+      "category": "people",
+      "tags": [
+        "person",
+        "running"
+      ]
+    },
+    "person-sitting": {
+      "category": "people",
+      "tags": [
+        "person",
+        "sitting"
+      ]
+    },
+    "person-jumping": {
+      "category": "people",
+      "tags": [
+        "jumping",
+        "person"
+      ]
+    },
+    "arm-flex": {
+      "category": "people",
+      "tags": [
+        "arm",
+        "flex"
+      ]
+    },
+    "handshake": {
+      "category": "people",
+      "tags": [
+        "handshake"
+      ]
+    },
+    "hand-peace": {
+      "category": "people",
+      "tags": [
+        "hand",
+        "peace"
+      ]
+    },
+    "hand-point": {
+      "category": "people",
+      "tags": [
+        "hand",
+        "point"
+      ]
+    },
+    "hand-wave": {
+      "category": "people",
+      "tags": [
+        "hand",
+        "wave"
+      ]
+    },
+    "nose": {
+      "category": "people",
+      "tags": [
+        "nose"
+      ]
+    },
+    "armchair": {
+      "category": "household",
+      "tags": [
+        "armchair"
+      ]
+    },
+    "door-open": {
+      "category": "household",
+      "tags": [
+        "door",
+        "open"
+      ]
+    },
+    "wardrobe": {
+      "category": "household",
+      "tags": [
+        "wardrobe"
+      ]
+    },
+    "bookshelf": {
+      "category": "household",
+      "tags": [
+        "bookshelf"
+      ]
+    },
+    "toilet": {
+      "category": "household",
+      "tags": [
+        "toilet"
+      ]
+    },
+    "shower": {
+      "category": "household",
+      "tags": [
+        "shower"
+      ]
+    },
+    "plant-pot": {
+      "category": "household",
+      "tags": [
+        "plant",
+        "pot"
+      ]
+    },
+    "curtain": {
+      "category": "household",
+      "tags": [
+        "curtain"
+      ]
+    },
+    "school": {
+      "category": "buildings",
+      "tags": [
+        "school"
+      ]
+    },
+    "church": {
+      "category": "buildings",
+      "tags": [
+        "church"
+      ]
+    },
+    "office-building": {
+      "category": "buildings",
+      "tags": [
+        "building",
+        "office"
+      ]
+    },
+    "garage": {
+      "category": "buildings",
+      "tags": [
+        "garage"
+      ]
+    },
+    "barn": {
+      "category": "buildings",
+      "tags": [
+        "barn"
+      ]
+    },
+    "lighthouse": {
+      "category": "buildings",
+      "tags": [
+        "lighthouse"
+      ]
+    },
+    "headset": {
+      "category": "devices",
+      "tags": [
+        "headset"
+      ]
+    },
+    "hard-drive": {
+      "category": "devices",
+      "tags": [
+        "drive",
+        "hard"
+      ]
+    },
+    "drone": {
+      "category": "devices",
+      "tags": [
+        "drone"
+      ]
+    },
+    "robot": {
+      "category": "devices",
+      "tags": [
+        "robot"
+      ]
+    },
+    "joystick": {
+      "category": "devices",
+      "tags": [
+        "joystick"
+      ]
+    },
+    "battery-warning": {
+      "category": "devices",
+      "tags": [
+        "battery",
+        "warning"
+      ]
+    },
+    "smartwatch": {
+      "category": "devices",
+      "tags": [
+        "smartwatch"
+      ]
+    },
+    "vr-headset": {
+      "category": "devices",
+      "tags": [
+        "headset",
+        "vr"
+      ]
+    },
+    "fold-phone": {
+      "category": "devices",
+      "tags": [
+        "fold",
+        "phone"
+      ]
+    },
+    "action-camera": {
+      "category": "devices",
+      "tags": [
+        "action",
+        "camera"
+      ]
+    },
+    "power-bank": {
+      "category": "devices",
+      "tags": [
+        "bank",
+        "power"
+      ]
+    },
+    "charging-pad": {
+      "category": "devices",
+      "tags": [
+        "charging",
+        "pad"
+      ]
+    },
+    "chisel": {
+      "category": "tools",
+      "tags": [
+        "chisel"
+      ]
+    },
+    "crowbar": {
+      "category": "tools",
+      "tags": [
+        "crowbar"
+      ]
+    },
+    "hex-key": {
+      "category": "tools",
+      "tags": [
+        "hex",
+        "key"
+      ]
+    },
+    "heat-gun": {
+      "category": "tools",
+      "tags": [
+        "gun",
+        "heat"
+      ]
+    },
+    "clamp": {
+      "category": "tools",
+      "tags": [
+        "clamp"
+      ]
+    },
+    "putty-knife": {
+      "category": "tools",
+      "tags": [
+        "knife",
+        "putty"
+      ]
+    },
+    "wire-brush": {
+      "category": "tools",
+      "tags": [
+        "brush",
+        "wire"
+      ]
+    },
+    "sandpaper": {
+      "category": "tools",
+      "tags": [
+        "sandpaper"
+      ]
+    },
+    "shield-x": {
+      "category": "security",
+      "tags": [
+        "shield",
+        "x"
+      ]
+    },
+    "shield-minus": {
+      "category": "security",
+      "tags": [
+        "minus",
+        "shield"
+      ]
+    },
+    "safe": {
+      "category": "security",
+      "tags": [
+        "safe"
+      ]
+    },
+    "badge-check": {
+      "category": "security",
+      "tags": [
+        "badge",
+        "check"
+      ]
+    },
+    "password": {
+      "category": "security",
+      "tags": [
+        "password"
+      ]
+    },
+    "two-factor": {
+      "category": "security",
+      "tags": [
+        "factor",
+        "two"
+      ]
+    },
+    "cart-plus": {
+      "category": "commerce",
+      "tags": [
+        "cart",
+        "plus"
+      ]
+    },
+    "cart-minus": {
+      "category": "commerce",
+      "tags": [
+        "cart",
+        "minus"
+      ]
+    },
+    "cart-x": {
+      "category": "commerce",
+      "tags": [
+        "cart",
+        "x"
+      ]
+    },
+    "cash-register": {
+      "category": "commerce",
+      "tags": [
+        "cash",
+        "register"
+      ]
+    },
+    "barcode": {
+      "category": "commerce",
+      "tags": [
+        "barcode"
+      ]
+    },
+    "qr-code": {
+      "category": "commerce",
+      "tags": [
+        "code",
+        "qr"
+      ]
+    },
+    "shopping-basket": {
+      "category": "commerce",
+      "tags": [
+        "basket",
+        "shopping"
+      ]
+    },
+    "scale": {
+      "category": "commerce",
+      "tags": [
+        "scale"
+      ]
+    },
+    "mail-x": {
+      "category": "comms",
+      "tags": [
+        "mail",
+        "x"
+      ]
+    },
+    "mail-minus": {
+      "category": "comms",
+      "tags": [
+        "mail",
+        "minus"
+      ]
+    },
+    "phone-incoming": {
+      "category": "comms",
+      "tags": [
+        "incoming",
+        "phone"
+      ]
+    },
+    "phone-outgoing": {
+      "category": "comms",
+      "tags": [
+        "outgoing",
+        "phone"
+      ]
+    },
+    "phone-off": {
+      "category": "comms",
+      "tags": [
+        "off",
+        "phone"
+      ]
+    },
+    "message-plus": {
+      "category": "comms",
+      "tags": [
+        "message",
+        "plus"
+      ]
+    },
+    "message-x": {
+      "category": "comms",
+      "tags": [
+        "message",
+        "x"
+      ]
+    },
+    "message-check": {
+      "category": "comms",
+      "tags": [
+        "check",
+        "message"
+      ]
+    },
+    "image-plus": {
+      "category": "media",
+      "tags": [
+        "image",
+        "plus"
+      ]
+    },
+    "image-minus": {
+      "category": "media",
+      "tags": [
+        "image",
+        "minus"
+      ]
+    },
+    "camera-plus": {
+      "category": "media",
+      "tags": [
+        "camera",
+        "plus"
+      ]
+    },
+    "film-strip": {
+      "category": "media",
+      "tags": [
+        "film",
+        "strip"
+      ]
+    },
+    "cast": {
+      "category": "media",
+      "tags": [
+        "cast"
+      ]
+    },
+    "playlist": {
+      "category": "media",
+      "tags": [
+        "playlist"
+      ]
+    },
+    "reel": {
+      "category": "media",
+      "tags": [
+        "reel"
+      ]
+    },
+    "spotlight": {
+      "category": "media",
+      "tags": [
+        "spotlight"
+      ]
+    },
+    "sort-ascending": {
+      "category": "interface",
+      "tags": [
+        "ascending",
+        "sort"
+      ]
+    },
+    "sort-descending": {
+      "category": "interface",
+      "tags": [
+        "descending",
+        "sort"
+      ]
+    },
+    "filter": {
+      "category": "interface",
+      "tags": [
+        "filter"
+      ]
+    },
+    "toggle-left": {
+      "category": "interface",
+      "tags": [
+        "left",
+        "toggle"
+      ]
+    },
+    "app-window": {
+      "category": "interface",
+      "tags": [
+        "app",
+        "window"
+      ]
+    },
+    "layout-list": {
+      "category": "interface",
+      "tags": [
+        "layout",
+        "list"
+      ]
+    },
+    "kanban": {
+      "category": "interface",
+      "tags": [
+        "kanban"
+      ]
+    },
+    "axis-3d": {
+      "category": "interface",
+      "tags": [
+        "3d",
+        "axis"
+      ]
+    },
+    "component": {
+      "category": "interface",
+      "tags": [
+        "component"
+      ]
+    },
+    "dock": {
+      "category": "interface",
+      "tags": [
+        "dock"
+      ]
+    },
+    "gallery": {
+      "category": "interface",
+      "tags": [
+        "gallery"
+      ]
+    },
+    "toolbar": {
+      "category": "interface",
+      "tags": [
+        "toolbar"
+      ]
+    },
+    "status-bar": {
+      "category": "interface",
+      "tags": [
+        "bar",
+        "status"
+      ]
+    },
+    "text-cursor": {
+      "category": "interface",
+      "tags": [
+        "cursor",
+        "text"
+      ]
+    },
+    "arrow-down-to-line": {
+      "category": "arrows",
+      "tags": [
+        "arrow",
+        "down",
+        "line",
+        "to"
+      ]
+    },
+    "arrow-up-from-line": {
+      "category": "arrows",
+      "tags": [
+        "arrow",
+        "from",
+        "line",
+        "up"
+      ]
+    },
+    "arrow-down-from-line": {
+      "category": "arrows",
+      "tags": [
+        "arrow",
+        "down",
+        "from",
+        "line"
+      ]
+    },
+    "arrow-up-to-line": {
+      "category": "arrows",
+      "tags": [
+        "arrow",
+        "line",
+        "to",
+        "up"
+      ]
+    },
+    "arrow-right-to-line": {
+      "category": "arrows",
+      "tags": [
+        "arrow",
+        "line",
+        "right",
+        "to"
+      ]
+    },
+    "arrow-left-to-line": {
+      "category": "arrows",
+      "tags": [
+        "arrow",
+        "left",
+        "line",
+        "to"
+      ]
+    },
+    "mars": {
+      "category": "symbols",
+      "tags": [
+        "mars"
+      ]
+    },
+    "venus": {
+      "category": "symbols",
+      "tags": [
+        "venus"
+      ]
+    },
+    "peace": {
+      "category": "symbols",
+      "tags": [
+        "peace"
+      ]
+    },
+    "yin-yang": {
+      "category": "symbols",
+      "tags": [
+        "yang",
+        "yin"
+      ]
+    },
+    "octagon-x": {
+      "category": "symbols",
+      "tags": [
+        "octagon",
+        "x"
+      ]
+    },
+    "octagon-check": {
+      "category": "symbols",
+      "tags": [
+        "check",
+        "octagon"
+      ]
+    },
+    "octagon-plus": {
+      "category": "symbols",
+      "tags": [
+        "octagon",
+        "plus"
+      ]
+    },
+    "octagon-minus": {
+      "category": "symbols",
+      "tags": [
+        "minus",
+        "octagon"
+      ]
+    },
+    "hexagon-check": {
+      "category": "symbols",
+      "tags": [
+        "check",
+        "hexagon"
+      ]
+    },
+    "hexagon-x": {
+      "category": "symbols",
+      "tags": [
+        "hexagon",
+        "x"
+      ]
+    },
+    "italic": {
+      "category": "text",
+      "tags": [
+        "italic"
+      ]
+    },
+    "strikethrough": {
+      "category": "text",
+      "tags": [
+        "strikethrough"
+      ]
+    },
+    "quote": {
+      "category": "text",
+      "tags": [
+        "quote"
+      ]
+    },
+    "heading": {
+      "category": "text",
+      "tags": [
+        "heading"
+      ]
+    },
+    "list-checks": {
+      "category": "text",
+      "tags": [
+        "checks",
+        "list"
+      ]
+    },
+    "list-x": {
+      "category": "text",
+      "tags": [
+        "list",
+        "x"
+      ]
+    },
+    "list-plus": {
+      "category": "text",
+      "tags": [
+        "list",
+        "plus"
+      ]
+    },
+    "indent": {
+      "category": "text",
+      "tags": [
+        "indent"
+      ]
+    },
+    "outdent": {
+      "category": "text",
+      "tags": [
+        "outdent"
+      ]
+    },
+    "paragraph": {
+      "category": "text",
+      "tags": [
+        "paragraph"
+      ]
+    },
+    "eclipse": {
+      "category": "weather",
+      "tags": [
+        "eclipse"
+      ]
+    },
+    "humidity": {
+      "category": "weather",
+      "tags": [
+        "humidity"
+      ]
+    },
+    "uv-index": {
+      "category": "weather",
+      "tags": [
+        "index",
+        "uv"
+      ]
+    },
+    "frost": {
+      "category": "weather",
+      "tags": [
+        "frost"
+      ]
+    },
+    "heatwave": {
+      "category": "weather",
+      "tags": [
+        "heatwave"
+      ]
+    },
+    "tetris": {
+      "category": "gaming",
+      "tags": [
+        "tetris"
+      ]
+    },
+    "pacman": {
+      "category": "gaming",
+      "tags": [
+        "pacman"
+      ]
+    },
+    "yarn": {
+      "category": "hobbies",
+      "tags": [
+        "yarn"
+      ]
+    },
+    "origami": {
+      "category": "hobbies",
+      "tags": [
+        "origami"
+      ]
+    },
+    "yo-yo": {
+      "category": "hobbies",
+      "tags": [
+        "yo"
       ]
     }
   }
