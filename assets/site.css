@@ -326,23 +326,21 @@ h6 {
   font-weight: 600;
   color: var(--nav-ink);
   background: transparent;
-  border: 2px solid var(--y-purple);
-  border-radius: 4px;
-  transition: color var(--transition), border-color var(--transition);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  transition: color var(--transition);
   white-space: nowrap;
   line-height: 1.5;
 }
 
 .nav-item:hover {
   color: var(--y-blue);
-  border-color: var(--y-blue);
   background: transparent;
   text-decoration: none;
 }
 
 .nav-item[aria-current='page'] {
   color: var(--y-blue);
-  border-color: var(--y-blue);
 }
 
 .nav-ico {
