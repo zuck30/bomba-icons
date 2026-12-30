@@ -1,2 +1,2 @@
 # bomba icons
-icons and svgs for professional aesthetics front-end engineers.
+icons and svgs for professional aesthetics front-end engineers with good taste in UI.
