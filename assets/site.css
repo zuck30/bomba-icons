@@ -1667,37 +1667,6 @@ code {
   transform: scale(1.07, 0.93);
 }
 
-/* segmented track: the end tabs take the bar's corner curve */
-.desk-dock .code-tabs {
-  flex-wrap: nowrap;
-  gap: 0;
-  padding: 0;
-  background: rgba(120, 120, 136, 0.16);
-  border-radius: 999px;
-  overflow: hidden;
-}
-
-[data-theme='light'] .desk-dock .code-tabs {
-  background: rgba(36, 33, 89, 0.08);
-}
-
-.desk-dock .code-tabs .code-tab {
-  flex: 1 1 auto;
-  border-radius: 0;
-}
-
-.desk-dock .code-tabs .code-tab:first-child {
-  border-radius: 999px 0 0 999px;
-}
-
-.desk-dock .code-tabs .code-tab:last-child {
-  border-radius: 0 999px 999px 0;
-}
-
-.desk-dock .code-tabs .code-tab:active {
-  z-index: 1;
-}
-
 .desk-dock .code-tab {
   color: #d7d7de;
 }
