@@ -17,12 +17,13 @@
         var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
         document.documentElement.setAttribute('data-theme', theme);
         var meta = document.querySelector('meta[name="theme-color"]');
-        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0f0f11' : '#ffffff');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0f0f11' : '#fafffd');
       } catch (e) {}
     })();
   </script>
   <script>window.BOMBA_BASE = {{ '/' | relative_url | jsonify }};</script>
   <link rel="preload" href="{{ '/assets/fonts/francode.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="{{ '/assets/fonts/poppins/Poppins-SemiBold.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>

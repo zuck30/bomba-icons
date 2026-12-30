@@ -104,7 +104,7 @@
 
   function applyTheme(dark) {
     root.setAttribute('data-theme', dark ? 'dark' : 'light');
-    if (themeMeta) themeMeta.setAttribute('content', dark ? '#0f0f11' : '#ffffff');
+    if (themeMeta) themeMeta.setAttribute('content', dark ? '#0f0f11' : '#fafffd');
   }
   function renderThemeBtn() {
     var dark = root.getAttribute('data-theme') === 'dark';

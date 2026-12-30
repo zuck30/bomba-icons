@@ -1,5 +1,14 @@
 # bomba icons
 
+[![deploy](https://img.shields.io/badge/deploy-github%20pages-black)](https://github.com/zuck30/bomba-icons/actions/workflows/jekyll.yml)
+[![website](https://img.shields.io/website?url=https%3A%2F%2Fzuck30.github.io%2Fbomba-icons%2F&label=website)](https://zuck30.github.io/bomba-icons/)
+[![jekyll](https://img.shields.io/badge/jekyll-3.10-cc0000?logo=jekyll&logoColor=white)](https://jekyllrb.com/)
+[![ruby](https://img.shields.io/badge/ruby-3.3-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![node](https://img.shields.io/badge/node-20-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![icons](https://img.shields.io/badge/icons-63-161616)](data/icons.json)
+[![artworks](https://img.shields.io/badge/artworks-6-161616)](data/artworks.json)
+[![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
+
 hand-drawn stroke icons and layered inline svg scenes for front-end interfaces.
 
 63 icons on a 24px grid and 6 desk scenes on a 400px grid, shipped as plain svg files with a static jekyll gallery.
@@ -42,7 +51,7 @@ the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-ico
 
 ## development
 
-node 18+ runs the build and validation scripts. ruby 3.3 with bundler runs the jekyll site.
+node 20+ runs the build and validation scripts. ruby 3.3 with bundler runs the jekyll site.
 
 ```sh
 npm run verify             # rebuild data/ and validate every svg
