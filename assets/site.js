@@ -165,17 +165,15 @@
     var results = filterIcons();
     iconState.results = results;
     iconGrid.style.setProperty('--icon-size', iconState.size + 'px');
-    var body = $('#icon-table-body');
-    if (body) {
-      body.innerHTML = results.map(function (icon) {
-        return '<tr class="icon-row" data-name="' + esc(icon.name) + '">' +
-          '<td><button class="icon-row-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon"><span class="icon-row-glyph" aria-hidden="true">' + icon.svg + '</span></button></td>' +
-          '<td><button class="icon-row-name" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' + esc(icon.name) + '</button></td>' +
-          '<td class="icon-cell-cat">' + esc(catLabel(icon.category)) + '</td>' +
-          '<td class="icon-cell-copy"><button class="icon-row-copy" type="button" data-copy-icon="' + esc(icon.name) + '" aria-label="copy ' + esc(icon.name) + ' svg" title="copy svg">' + uiIcon('copy') + '</button></td>' +
-        '</tr>';
-      }).join('');
-    }
+    iconGrid.innerHTML = results.map(function (icon) {
+      return '<article class="icon-tile" data-name="' + esc(icon.name) + '">' +
+        '<button class="icon-tile-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' +
+          '<span class="icon-tile-glyph" aria-hidden="true">' + icon.svg + '</span>' +
+          '<span class="icon-tile-name">' + esc(icon.name) + '</span>' +
+        '</button>' +
+        '<button class="icon-tile-copy" type="button" data-copy-icon="' + esc(icon.name) + '" aria-label="copy ' + esc(icon.name) + ' svg" title="copy svg">' + uiIcon('copy') + '</button>' +
+      '</article>';
+    }).join('');
 
     var none = results.length === 0;
     iconEmpty.hidden = !none;

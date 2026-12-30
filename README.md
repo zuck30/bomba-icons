@@ -47,7 +47,7 @@ icons ship with `width="24"` and `height="24"`. artworks use `viewBox="0 0 400 4
 
 ## gallery
 
-the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) lists every icon in a searchable table, copies svg or jsx, and shows the scenes on paper, night and sky surfaces at `/artworks/`. it supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
+the gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, copies svg or jsx, and shows the scenes on paper, night and sky surfaces at `/artworks/`. it supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
 
 ## development
 
