@@ -1,0 +1,88 @@
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- manga panel -->
+  <rect x="36" y="36" width="328" height="328" rx="18" fill="#FAF7F0"/>
+  <rect x="52" y="52" width="296" height="296" rx="12" fill="none" stroke="#171310" stroke-width="3"/>
+
+  <!-- screentone dots -->
+  <g fill="#171310" opacity=".3">
+    <circle cx="76" cy="84" r="1.8"/><circle cx="92" cy="84" r="1.8"/><circle cx="76" cy="100" r="1.8"/>
+    <circle cx="312" cy="84" r="1.8"/><circle cx="328" cy="84" r="1.8"/><circle cx="312" cy="100" r="1.8"/>
+  </g>
+
+  <!-- emphasis lines -->
+  <g stroke="#171310" stroke-width="2.5" stroke-linecap="round" opacity=".55">
+    <path d="M96 150l14 4M94 176h16M100 204l13-5"/>
+    <path d="M304 150l-14 4M306 176h-16M300 204l-13-5"/>
+  </g>
+
+  <!-- jacket and shoulders -->
+  <path d="M96 364 L118 298 Q200 272 282 298 L304 364 Z" fill="#1B1B1F"/>
+  <path d="M168 270h64v24q-32 16-64 0z" fill="#1B1B1F"/>
+  <path d="M186 298h28l-14 26z" fill="#FAF7F0"/>
+  <path d="M200 322v42" stroke="#FAF7F0" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/>
+  <path d="M118 306q-8 26-2 48M282 306q8 26 2 48" fill="none" stroke="#3A3A40" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- neck -->
+  <path d="M178 254h44v30q-22 12-44 0z" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+  <path d="M178 266q22 10 44 0" fill="none" stroke="#8A8A8A" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- ears -->
+  <ellipse cx="121" cy="198" rx="11" ry="17" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+  <ellipse cx="279" cy="198" rx="11" ry="17" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+  <path d="M119 192q5 6 0 12M281 192q-5 6 0 12" fill="none" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- face -->
+  <ellipse cx="200" cy="188" rx="79" ry="90" fill="#FFFFFF" stroke="#171310" stroke-width="3"/>
+
+  <!-- hair -->
+  <path d="M121 202C112 104 150 62 200 62c50 0 88 42 79 140-3-24-10-42-24-54 4 12 2 22-4 30-6-20-22-34-51-34s-45 14-51 34c-6-8-8-18-4-30-14 12-21 30-24 54z" fill="#171310"/>
+  <path d="M121 176l-18 8 16 9-6 12 20-6c-5-8-8-16-12-23z" fill="#171310"/>
+  <path d="M279 176l18 8-16 9 6 12-20-6c5-8 8-16 12-23z" fill="#171310"/>
+  <path d="M212 66l14-12 3 16z" fill="#171310"/>
+  <path d="M200 68q3 20-2 38" fill="none" stroke="#FAF7F0" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M150 110q-8 14-6 30M252 106q10 14 8 32" fill="none" stroke="#3A3A40" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- eyebrows furrowed up and inward -->
+  <path d="M146 174L182 160" fill="none" stroke="#171310" stroke-width="5" stroke-linecap="round"/>
+  <path d="M254 174L218 160" fill="none" stroke="#171310" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- glasses -->
+  <ellipse cx="166" cy="194" rx="31" ry="27" fill="none" stroke="#171310" stroke-width="3"/>
+  <ellipse cx="234" cy="194" rx="31" ry="27" fill="none" stroke="#171310" stroke-width="3"/>
+  <path d="M197 190h6M135 188L122 182M265 188l13-6" fill="none" stroke="#171310" stroke-width="3" stroke-linecap="round"/>
+  <path d="M146 176q6-5 14-4" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+
+  <!-- eyes squeezed shut -->
+  <path d="M150 196q16-13 32 0" fill="none" stroke="#171310" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M218 196q16-13 32 0" fill="none" stroke="#171310" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M154 184q12-7 24-2M222 182q12-5 24 2" fill="none" stroke="#8A8A8A" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- blush hatching -->
+  <g stroke="#8A8A8A" stroke-width="2" stroke-linecap="round">
+    <path d="M142 214v14M150 216v14M158 217v13M242 217v13M250 216v14M258 214v14"/>
+    <path d="M154 206l3 9M162 207l2 9M240 207l-2 9M248 206l-3 9"/>
+  </g>
+
+  <!-- nose -->
+  <path d="M200 198q7 15 3 25-2 7-9 7" fill="none" stroke="#171310" stroke-width="2.5" stroke-linecap="round"/>
+  <g stroke="#8A8A8A" stroke-width="2" stroke-linecap="round">
+    <path d="M195 230v10M200 231v10M205 230v10"/>
+  </g>
+
+  <!-- shouting mouth -->
+  <rect x="170" y="250" width="60" height="38" rx="17" fill="#171310"/>
+  <ellipse cx="200" cy="279" rx="18" ry="8" fill="#8A8A8A"/>
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity=".85">
+    <path d="M184 259h32M186 266h28"/>
+  </g>
+
+  <!-- sweat drops -->
+  <path d="M104 140c5 8 8 12 8 17a8 8 0 1 1-16 0c0-5 3-9 8-17z" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+  <path d="M112 228c4 7 7 10 7 14a7 7 0 1 1-14 0c0-4 3-7 7-14z" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+  <path d="M296 140c5 8 8 12 8 17a8 8 0 1 1-16 0c0-5 3-9 8-17z" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+  <path d="M288 228c4 7 7 10 7 14a7 7 0 1 1-14 0c0-4 3-7 7-14z" fill="#FFFFFF" stroke="#171310" stroke-width="2.5"/>
+
+  <!-- heart hands -->
+  <path d="M200 360C172 338 156 324 158 308c2-14 16-20 28-14 8 4 14 12 14 20 0-8 6-16 14-20 12-6 26 0 28 14 2 16-14 30-42 52z" fill="#FFFFFF" stroke="#171310" stroke-width="3"/>
+  <path d="M182 302q4 8 10 10M218 302q-4 8-10 10M200 314v12" fill="none" stroke="#171310" stroke-width="2" stroke-linecap="round"/>
+</svg>

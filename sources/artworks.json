@@ -17,7 +17,10 @@
     "headset",
     "ipod",
     "airpods",
-    "man-face"
+    "man-face",
+    "manga-face",
+    "credit-cards",
+    "woman-face"
   ],
   "artworks": {
     "analytics-desk": {
@@ -198,6 +201,38 @@
         "face",
         "man",
         "leather"
+      ]
+    },
+    "manga-face": {
+      "title": "manga face",
+      "description": "a flustered manga boy with round glasses, squeezed-shut eyes, blushing hatch marks, sweat drops, and a heart gesture, shouting with feeling.",
+      "tags": [
+        "manga",
+        "face",
+        "glasses",
+        "heart",
+        "blush"
+      ]
+    },
+    "credit-cards": {
+      "title": "credit cards",
+      "description": "a fanned spread of card types, black premium in front with gold, red, silver, navy, and teal cards behind.",
+      "tags": [
+        "credit card",
+        "cards",
+        "payment",
+        "finance"
+      ]
+    },
+    "woman-face": {
+      "title": "woman face",
+      "description": "a smiling woman in a taupe hijab and rose-gold glasses against a plain off-white background, wearing a lace-detailed top.",
+      "tags": [
+        "woman",
+        "portrait",
+        "hijab",
+        "glasses",
+        "smile"
       ]
     }
   }

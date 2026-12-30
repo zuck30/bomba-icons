@@ -1,0 +1,81 @@
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <!-- plain off-white background -->
+  <rect x="36" y="36" width="328" height="328" rx="18" fill="#F5F1EA"/>
+  <circle cx="200" cy="192" r="146" fill="#EFE8DF"/>
+
+  <!-- top with lace shoulders -->
+  <path d="M92 400 L116 322 Q200 294 284 322 L308 400 Z" fill="#E8E6E1"/>
+  <path d="M186 306h28l-14 22z" fill="#D8D2C8"/>
+  <path d="M200 322v34" stroke="#B9B0A4" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="200" cy="330" r="4" fill="#B9B0A4"/>
+  <path d="M196 334l-6 14M204 334l6 14" stroke="#B9B0A4" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="none" stroke="#B9B0A4" stroke-width="2">
+    <circle cx="126" cy="332" r="6"/><circle cx="140" cy="322" r="6"/><circle cx="156" cy="315" r="6"/>
+    <circle cx="274" cy="332" r="6"/><circle cx="260" cy="322" r="6"/><circle cx="244" cy="315" r="6"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".8">
+    <circle cx="126" cy="332" r="2"/><circle cx="140" cy="322" r="2"/><circle cx="274" cy="332" r="2"/><circle cx="260" cy="322" r="2"/>
+  </g>
+
+  <!-- hijab drape -->
+  <path d="M200 54C126 54 90 118 92 198c1 62 26 114 62 138l92 0c36-24 61-76 62-138 2-80-34-144-108-144z" fill="#B49A8E"/>
+  <path d="M118 148c4 66 22 122 52 156M282 148c-4 66-22 122-52 156" fill="none" stroke="#9A7E70" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M146 308q54 24 108 0" fill="none" stroke="#9A7E70" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M104 220q10 44 34 76M296 220q-10 44-34 76" fill="none" stroke="#C7AEA0" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+
+  <!-- face -->
+  <ellipse cx="200" cy="194" rx="77" ry="91" fill="#9C6B47"/>
+  <ellipse cx="200" cy="152" rx="48" ry="24" fill="#B98A5F" opacity=".4"/>
+  <ellipse cx="150" cy="234" rx="20" ry="12" fill="#C47A52" opacity=".25"/>
+  <ellipse cx="250" cy="234" rx="20" ry="12" fill="#C47A52" opacity=".25"/>
+  <ellipse cx="200" cy="280" rx="36" ry="14" fill="#7E5233" opacity=".25"/>
+
+  <!-- hijab front band over forehead -->
+  <path d="M124 152C124 96 156 68 200 68s76 28 76 84c-24-22-50-32-76-32s-52 10-76 32z" fill="#B49A8E"/>
+  <path d="M136 138c10-34 34-52 64-52" fill="none" stroke="#C7AEA0" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="258" cy="98" r="7" fill="#E88CA0"/>
+  <circle cx="258" cy="98" r="2.8" fill="#C95F7E"/>
+
+  <!-- eyebrows -->
+  <path d="M146 176q20-10 40-2" fill="none" stroke="#2A1D16" stroke-width="5" stroke-linecap="round"/>
+  <path d="M214 174q20-8 40 2" fill="none" stroke="#2A1D16" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- eyes -->
+  <g>
+    <ellipse cx="166" cy="196" rx="13" ry="8" fill="#FFFFFF"/>
+    <circle cx="166" cy="196" r="6" fill="#3A2418"/>
+    <circle cx="166" cy="196" r="3" fill="#171310"/>
+    <circle cx="164" cy="193" r="1.6" fill="#FFFFFF"/>
+    <path d="M153 194q13-9 26 0" fill="none" stroke="#2A1D16" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M156 203q10 4 20 0" fill="none" stroke="#6E4525" stroke-width="1.8" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <g>
+    <ellipse cx="234" cy="196" rx="13" ry="8" fill="#FFFFFF"/>
+    <circle cx="234" cy="196" r="6" fill="#3A2418"/>
+    <circle cx="234" cy="196" r="3" fill="#171310"/>
+    <circle cx="232" cy="193" r="1.6" fill="#FFFFFF"/>
+    <path d="M221 194q13-9 26 0" fill="none" stroke="#2A1D16" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M224 203q10 4 20 0" fill="none" stroke="#6E4525" stroke-width="1.8" stroke-linecap="round" opacity=".7"/>
+  </g>
+
+  <!-- glasses: thin rose-gold round frames -->
+  <ellipse cx="166" cy="196" rx="28" ry="24" fill="none" stroke="#B76E79" stroke-width="2.5"/>
+  <ellipse cx="234" cy="196" rx="28" ry="24" fill="none" stroke="#B76E79" stroke-width="2.5"/>
+  <path d="M194 192h12M138 190L118 182M262 190l20-8" fill="none" stroke="#B76E79" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M150 184l12 16M218 184l12 16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+
+  <!-- nose -->
+  <path d="M195 202q-4 16-5 26M205 202q4 16 5 26" fill="none" stroke="#7E5233" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+  <ellipse cx="200" cy="230" rx="12" ry="8" fill="#B98A5F" opacity=".5"/>
+  <path d="M188 230q12 9 24 0" fill="none" stroke="#6E4525" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="193" cy="233" rx="3.2" ry="2" fill="#4E2C18" opacity=".85"/>
+  <ellipse cx="207" cy="233" rx="3.2" ry="2" fill="#4E2C18" opacity=".85"/>
+
+  <!-- wide warm smile showing upper teeth -->
+  <path d="M162 254q38 36 76 0-10 26-38 26t-38-26z" fill="#5C2E22"/>
+  <path d="M176 256q24 10 48 0l-4 12q-20 8-40 0z" fill="#FFFDF8"/>
+  <path d="M182 272q18 12 36 0-6 10-18 10t-18-10z" fill="#B96A5E"/>
+  <ellipse cx="200" cy="269" rx="10" ry="4" fill="#C97A6A" opacity=".8"/>
+  <path d="M162 254q38 30 76 0" fill="none" stroke="#6E4525" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M160 250q-4 3-3 8M240 250q4 3 3 8" fill="none" stroke="#7E5233" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
