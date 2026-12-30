@@ -1,0 +1,25 @@
+title: bomba icons
+tagline: icons & svgs with good taste
+description: hand-built inline svg icons and artworks for front-end engineers with good taste in ui.
+
+baseurl: ""
+url: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - package.json
+  - package-lock.json
+  - .gitignore
+  - .DS_Store
+  - node_modules
+  - vendor
+  - scripts
+  - sources
+  - docs

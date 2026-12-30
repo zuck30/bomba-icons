@@ -1,0 +1,13 @@
+{
+  "name": "bomba-icons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "hand-built inline svg icons and artworks for front-end engineers with good taste in ui.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check-svg.mjs && node scripts/check-icons.mjs",
+    "verify": "npm run build && npm run check"
+  }
+}

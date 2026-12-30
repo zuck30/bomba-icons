@@ -1,0 +1,96 @@
+<!-- ── icon dialog ────────────────────────────────────────────── -->
+<dialog id="icon-dialog" class="dialog" aria-labelledby="dlg-icon-name">
+  <div class="dialog-panel icon-dialog-panel">
+    <header class="dlg-head">
+      <span class="dlg-crumb mono">icon / <strong id="dlg-icon-crumb">search</strong></span>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="close dialog"></button>
+    </header>
+    <div class="dlg-grid">
+      <div class="dlg-preview-col">
+        <div class="icon-preview edge" id="icon-preview" data-surface="paper">
+          <span class="preview-corner mono" aria-hidden="true">24 grid</span>
+          <span class="icon-preview-glyph" id="icon-preview-glyph"></span>
+        </div>
+        <div class="preview-controls">
+          <div class="control-group">
+            <span class="control-label mono">surface</span>
+            <div class="swatches" id="icon-surface-swatches" role="group" aria-label="preview surface"></div>
+          </div>
+          <div class="control-group">
+            <span class="control-label mono">ink</span>
+            <div class="swatches" id="icon-color-swatches" role="group" aria-label="icon color"></div>
+          </div>
+          <div class="control-group control-size">
+            <label class="control-label mono" for="icon-size-range">size <span id="icon-size-value">88</span>px</label>
+            <input id="icon-size-range" type="range" min="24" max="160" step="4" value="88">
+          </div>
+        </div>
+      </div>
+      <div class="dlg-info">
+        <p class="dlg-eyebrow mono" id="dlg-icon-category">interface</p>
+        <h2 id="dlg-icon-name">search</h2>
+        <p class="dlg-tags mono" id="dlg-icon-tags"></p>
+        <div class="code-head">
+          <div class="tabs" role="tablist" aria-label="copy format">
+            <button class="tab mono" type="button" role="tab" data-icon-tab="svg" aria-selected="true">svg</button>
+            <button class="tab mono" type="button" role="tab" data-icon-tab="jsx" aria-selected="false">jsx</button>
+          </div>
+          <button class="mini-copy mono" type="button" id="dlg-icon-code-copy"></button>
+        </div>
+        <pre class="dlg-code" tabindex="0"><code id="dlg-icon-code"></code></pre>
+        <div class="dlg-actions">
+          <button class="btn btn-primary" type="button" id="dlg-icon-copy"></button>
+          <a class="btn btn-ghost" id="dlg-icon-download" download>download .svg</a>
+        </div>
+        <div class="dlg-nav">
+          <button class="btn-quiet mono" type="button" id="dlg-icon-prev"></button>
+          <span class="mono dlg-count" id="dlg-icon-count"></span>
+          <button class="btn-quiet mono" type="button" id="dlg-icon-next"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- ── artwork dialog ─────────────────────────────────────────── -->
+<dialog id="art-dialog" class="dialog" aria-labelledby="dlg-art-title">
+  <div class="dialog-panel art-dialog-panel">
+    <header class="dlg-head">
+      <span class="dlg-crumb mono">artwork / <strong id="dlg-art-crumb">01</strong></span>
+      <button class="icon-btn" type="button" data-close-dialog aria-label="close dialog"></button>
+    </header>
+    <div class="dlg-grid">
+      <div class="dlg-preview-col">
+        <div class="art-preview edge" id="art-preview" data-surface="paper">
+          <div class="art-mount" id="art-preview-mount"></div>
+        </div>
+        <div class="preview-controls">
+          <div class="control-group">
+            <span class="control-label mono">surface</span>
+            <div class="swatches" id="art-surface-swatches" role="group" aria-label="artwork preview surface"></div>
+          </div>
+          <span class="preview-note mono">transparent canvas · ids namespaced per scene</span>
+        </div>
+      </div>
+      <div class="dlg-info">
+        <p class="dlg-eyebrow mono" id="dlg-art-index">artwork 01 / 06</p>
+        <h2 id="dlg-art-title">analytics desk</h2>
+        <p class="dlg-desc" id="dlg-art-desc"></p>
+        <p class="dlg-tags mono" id="dlg-art-tags"></p>
+        <div class="dlg-actions">
+          <button class="btn btn-primary" type="button" id="dlg-art-copy"></button>
+          <a class="btn btn-ghost" id="dlg-art-download" download>download .svg</a>
+        </div>
+        <details class="dlg-source">
+          <summary class="mono">view svg source</summary>
+          <pre class="dlg-code" tabindex="0"><code id="dlg-art-code"></code></pre>
+        </details>
+        <div class="dlg-nav">
+          <button class="btn-quiet mono" type="button" id="dlg-art-prev"></button>
+          <span class="mono dlg-count" id="dlg-art-count"></span>
+          <button class="btn-quiet mono" type="button" id="dlg-art-next"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>

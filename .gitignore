@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# dependencies and local bundles
+node_modules/
+vendor/
+
+# jekyll build output
+_site/
+.jekyll-cache/
+.jekyll-metadata
+
+# logs and temp files
+*.log
+*.tmp

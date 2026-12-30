@@ -1,0 +1,238 @@
+---
+layout: default
+title: bomba icons — svgs with good taste
+description: hand-built inline svg icons and artworks for front-end engineers with good taste in ui. 63 icons on a 24px grid, 6 layered desk scenes, plain files, no dependencies.
+---
+
+<!-- ── hero ───────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>hand-built icons &amp; inline svg artworks</p>
+      <h1>icons &amp; svgs<br>with <em>good taste</em><span class="h1-dot">.</span></h1>
+      <p class="hero-lede">a small, opinionated set of <strong>63 icons</strong> on a 24px grid and <strong>6 layered desk scenes</strong>, drawn by hand for people who ship interfaces. plain svg, <code>currentColor</code>, no dependencies, no tracking.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#icons">browse icons <span data-ui-icon="arrow-down"></span></a>
+        <a class="btn btn-ghost" href="#artworks">see artworks</a>
+      </div>
+      <ul class="hero-meta mono">
+        <li>63 icons</li>
+        <li>6 artworks</li>
+        <li>1.75 stroke</li>
+        <li>mit</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <figure class="hero-art edge">
+        <div class="hero-art-stage">
+          <div class="art-mount" id="hero-art"></div>
+        </div>
+        <figcaption class="hero-art-cap mono">
+          <span><span class="cap-index">01</span> analytics desk</span>
+          <span>400 × 400 · inline</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ── icons ──────────────────────────────────────────────────── -->
+<section class="section" id="icons">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-head-copy">
+        <p class="eyebrow"><span class="eyebrow-index">01</span> icons</p>
+        <h2>one family, sixty-three marks.</h2>
+        <p class="section-lede">24px grid, 1.75 stroke, round caps, <code>currentColor</code>. filled dots are the only fills. search by name or tag, then click to inspect and copy svg or jsx.</p>
+      </div>
+      <a class="head-link mono" href="{{ '/data/icons.json' | relative_url }}" download>icons.json <span data-ui-icon="download"></span></a>
+    </header>
+
+    <div class="toolbar">
+      <div class="toolbar-row">
+        <label class="search edge" for="icon-search">
+          <span class="search-icon" data-ui-icon="search"></span>
+          <input id="icon-search" type="search" placeholder="search icons — try terminal, chart, lock" autocomplete="off" spellcheck="false">
+          <kbd class="mono" aria-hidden="true">/</kbd>
+          <button class="search-clear" type="button" id="icon-clear" aria-label="clear search" hidden></button>
+        </label>
+        <div class="size-wrap">
+          <span class="control-label mono" id="size-label">size</span>
+          <div class="seg" id="size-control" role="group" aria-labelledby="size-label">
+            <button type="button" data-size="16" aria-pressed="false">16</button>
+            <button type="button" data-size="20" aria-pressed="false">20</button>
+            <button type="button" data-size="24" aria-pressed="true">24</button>
+            <button type="button" data-size="32" aria-pressed="false">32</button>
+            <button type="button" data-size="48" aria-pressed="false">48</button>
+          </div>
+        </div>
+      </div>
+      <div class="chips" id="icon-chips" role="group" aria-label="filter by category"></div>
+    </div>
+
+    <div class="result-bar mono">
+      <span id="icon-count" aria-live="polite">showing all 63</span>
+      <span class="result-hint">click to inspect · hover to quick-copy</span>
+    </div>
+
+    <div class="icon-grid" id="icon-grid" style="--icon-size:24px"></div>
+    <div class="empty-state" id="icon-empty" hidden>
+      <p class="mono">no icons match <strong id="icon-empty-query"></strong>.</p>
+      <button class="btn btn-ghost" type="button" id="icon-empty-reset">clear filters</button>
+    </div>
+    <noscript><p class="noscript">this gallery renders with javascript. the raw files live in <code>icons/</code>, <code>artworks/</code> and <code>data/</code>.</p></noscript>
+  </div>
+</section>
+
+<!-- ── artworks ───────────────────────────────────────────────── -->
+<section class="section" id="artworks">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-head-copy">
+        <p class="eyebrow"><span class="eyebrow-index">02</span> artworks</p>
+        <h2>scenes drawn in layers.</h2>
+        <p class="section-lede">six 400 × 400 inline illustrations built from bezels, screens, keys and small desk props. transparent canvas, two-stop metal and screen ramps, ids prefixed per scene, no filters or rasters.</p>
+      </div>
+      <div class="surface-picker">
+        <span class="control-label mono" id="surface-label">preview surface</span>
+        <div class="chips chips-sm" id="surface-switch" role="group" aria-labelledby="surface-label">
+          <button type="button" class="chip" data-surface="paper" aria-pressed="true"><i class="swatch-dot" style="--dot:#F4F0E7"></i>paper</button>
+          <button type="button" class="chip" data-surface="night" aria-pressed="false"><i class="swatch-dot" style="--dot:#0C1D26"></i>night</button>
+          <button type="button" class="chip" data-surface="sky" aria-pressed="false"><i class="swatch-dot" style="--dot:#D8EDF6"></i>sky</button>
+        </div>
+      </div>
+    </header>
+    <div class="art-grid" id="art-grid" data-surface="paper"></div>
+  </div>
+</section>
+
+<!-- ── usage ──────────────────────────────────────────────────── -->
+<section class="section" id="usage">
+  <div class="wrap">
+    <header class="section-head">
+      <div class="section-head-copy">
+        <p class="eyebrow"><span class="eyebrow-index">03</span> usage</p>
+        <h2>plain files, copied or downloaded.</h2>
+        <p class="section-lede">every icon and artwork is a standalone svg you can inline, import as an asset, or drive from the generated manifests. the gallery's copy buttons hand you svg and jsx directly.</p>
+      </div>
+      <a class="head-link mono" href="{{ '/data/artworks.json' | relative_url }}" download>artworks.json <span data-ui-icon="download"></span></a>
+    </header>
+
+    <div class="usage-grid">
+      <div class="usage-notes">
+        <ol class="steps">
+          <li>
+            <span class="step-no mono">01</span>
+            <div>
+              <h3>copy</h3>
+              <p>pick an icon or artwork, then copy svg — or jsx for icons — from the dialog. jsx output is a plain <code>&lt;svg&gt;</code> with camelCase attributes, ready to paste into react or vue. tint it by setting <code>color</code> on a parent.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no mono">02</span>
+            <div>
+              <h3>reference</h3>
+              <p>use <code>icons/&lt;name&gt;.svg</code> or <code>artworks/&lt;name&gt;.svg</code> straight from a bundler, cdn, or <code>&lt;img&gt;</code>. icons ship at 24 × 24; override width, height or stroke in css if a layout needs it.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-no mono">03</span>
+            <div>
+              <h3>extend</h3>
+              <p>drop a new svg into <code>icons/</code> or <code>artworks/</code>, add its entry in <code>sources/</code>, then run the scripts below. no dependencies — just node.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="spec edge">
+          <div class="spec-col">
+            <p class="spec-title mono">icons</p>
+            <ul class="mono">
+              <li>24 × 24 viewBox</li>
+              <li>1.75 stroke · round caps</li>
+              <li>currentColor, no hex</li>
+              <li>dots are the only fills</li>
+            </ul>
+          </div>
+          <div class="spec-col">
+            <p class="spec-title mono">artworks</p>
+            <ul class="mono">
+              <li>400 × 400 viewBox</li>
+              <li>transparent canvas</li>
+              <li>two-stop ramps · prefixed ids</li>
+              <li>no filters, rasters, or fonts</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="script-strip mono">
+          <span><b>npm run build</b> rebuild data/</span>
+          <span><b>npm run check</b> validate svgs</span>
+        </div>
+      </div>
+
+      <div class="code-card edge">
+        <div class="code-top">
+          <div class="code-tabs" role="tablist" aria-label="usage examples">
+            <button class="code-tab mono" type="button" role="tab" data-code-tab="html" aria-selected="true">html</button>
+            <button class="code-tab mono" type="button" role="tab" data-code-tab="jsx" aria-selected="false">jsx</button>
+            <button class="code-tab mono" type="button" role="tab" data-code-tab="artwork" aria-selected="false">artwork</button>
+            <button class="code-tab mono" type="button" role="tab" data-code-tab="manifest" aria-selected="false">manifest</button>
+          </div>
+          <button class="code-copy mono" type="button" id="usage-copy"></button>
+        </div>
+        <pre class="usage-code" tabindex="0"><code data-code-panel="html"><span class="c">&lt;!-- inline; size it and tint it with css --&gt;</span>
+<span class="t">&lt;button</span> <span class="a">class</span>=<span class="s">"icon-btn"</span> <span class="a">aria-label</span>=<span class="s">"search"</span><span class="t">&gt;</span>
+  <span class="t">&lt;svg</span> <span class="a">xmlns</span>=<span class="s">"http://www.w3.org/2000/svg"</span> <span class="a">viewBox</span>=<span class="s">"0 0 24 24"</span>
+       <span class="a">width</span>=<span class="s">"20"</span> <span class="a">height</span>=<span class="s">"20"</span> <span class="a">fill</span>=<span class="s">"none"</span> <span class="a">stroke</span>=<span class="s">"currentColor"</span>
+       <span class="a">stroke-width</span>=<span class="s">"1.75"</span> <span class="a">stroke-linecap</span>=<span class="s">"round"</span> <span class="a">stroke-linejoin</span>=<span class="s">"round"</span>
+       <span class="a">aria-hidden</span>=<span class="s">"true"</span><span class="t">&gt;</span>
+    <span class="t">&lt;circle</span> <span class="a">cx</span>=<span class="s">"10.5"</span> <span class="a">cy</span>=<span class="s">"10.5"</span> <span class="a">r</span>=<span class="s">"6.5"</span><span class="t">/&gt;</span>
+    <span class="t">&lt;path</span> <span class="a">d</span>=<span class="s">"M15.3 15.3l5.2 5.2"</span><span class="t">/&gt;</span>
+  <span class="t">&lt;/svg&gt;</span>
+<span class="t">&lt;/button&gt;</span></code><code data-code-panel="jsx" hidden><span class="k">export function</span> <span class="f">Search</span>({ size = <span class="n">20</span>, ...props }) {
+  <span class="k">return</span> (
+    <span class="t">&lt;svg</span>
+      <span class="a">xmlns</span>=<span class="s">"http://www.w3.org/2000/svg"</span>
+      <span class="a">width</span>={size} <span class="a">height</span>={size}
+      <span class="a">viewBox</span>=<span class="s">"0 0 24 24"</span>
+      <span class="a">fill</span>=<span class="s">"none"</span> <span class="a">stroke</span>=<span class="s">"currentColor"</span>
+      <span class="a">strokeWidth</span>=<span class="s">"1.75"</span> <span class="a">strokeLinecap</span>=<span class="s">"round"</span> <span class="a">strokeLinejoin</span>=<span class="s">"round"</span>
+      <span class="a">aria-hidden</span>=<span class="s">"true"</span> {...props}
+    <span class="t">&gt;</span>
+      <span class="t">&lt;circle</span> <span class="a">cx</span>=<span class="s">"10.5"</span> <span class="a">cy</span>=<span class="s">"10.5"</span> <span class="a">r</span>=<span class="s">"6.5"</span> <span class="t">/&gt;</span>
+      <span class="t">&lt;path</span> <span class="a">d</span>=<span class="s">"M15.3 15.3l5.2 5.2"</span> <span class="t">/&gt;</span>
+    <span class="t">&lt;/svg&gt;</span>
+  );
+}</code><code data-code-panel="artwork" hidden><span class="c">&lt;!-- every artwork is self-contained and transparent --&gt;</span>
+<span class="t">&lt;figure</span> <span class="a">class</span>=<span class="s">"artwork"</span><span class="t">&gt;</span>
+  <span class="t">&lt;svg</span> <span class="a">viewBox</span>=<span class="s">"0 0 400 400"</span> <span class="a">preserveAspectRatio</span>=<span class="s">"xMidYMid slice"</span>
+       <span class="a">xmlns</span>=<span class="s">"http://www.w3.org/2000/svg"</span> <span class="a">aria-hidden</span>=<span class="s">"true"</span><span class="t">&gt;</span>
+    <span class="t">&lt;defs&gt;</span>
+      <span class="t">&lt;linearGradient</span> <span class="a">id</span>=<span class="s">"bmA-screen"</span> <span class="a">x1</span>=<span class="s">"0"</span> <span class="a">y1</span>=<span class="s">"0"</span> <span class="a">x2</span>=<span class="s">"1"</span> <span class="a">y2</span>=<span class="s">"1"</span><span class="t">&gt;</span>
+        <span class="t">&lt;stop</span> <span class="a">offset</span>=<span class="s">"0"</span> <span class="a">stop-color</span>=<span class="s">"#0B7FA8"</span><span class="t">/&gt;</span>
+        <span class="t">&lt;stop</span> <span class="a">offset</span>=<span class="s">"1"</span> <span class="a">stop-color</span>=<span class="s">"#07465F"</span><span class="t">/&gt;</span>
+      <span class="t">&lt;/linearGradient&gt;</span>
+    <span class="t">&lt;/defs&gt;</span>
+    <span class="c">&lt;!-- desk, devices, screen ui, accessories --&gt;</span>
+  <span class="t">&lt;/svg&gt;</span>
+<span class="t">&lt;/figure&gt;</span></code><code data-code-panel="manifest" hidden><span class="c">// data/icons.json</span>
+{
+  <span class="a">"name"</span>: <span class="s">"bomba-icons"</span>,
+  <span class="a">"grid"</span>: <span class="n">24</span>,
+  <span class="a">"stroke"</span>: <span class="n">1.75</span>,
+  <span class="a">"count"</span>: <span class="n">63</span>,
+  <span class="a">"categories"</span>: [{ <span class="a">"id"</span>: <span class="s">"interface"</span>, <span class="a">"label"</span>: <span class="s">"interface"</span>, <span class="a">"blurb"</span>: <span class="s">"…"</span> }],
+  <span class="a">"icons"</span>: [
+    {
+      <span class="a">"name"</span>: <span class="s">"search"</span>,
+      <span class="a">"category"</span>: <span class="s">"interface"</span>,
+      <span class="a">"tags"</span>: [<span class="s">"find"</span>, <span class="s">"magnifier"</span>, <span class="s">"query"</span>, <span class="s">"lookup"</span>],
+      <span class="a">"svg"</span>: <span class="s">"&lt;svg xmlns=…&gt;…&lt;/svg&gt;"</span>
+    }
+  ]
+}</code></pre>
+      </div>
+    </div>
+  </div>
+</section>

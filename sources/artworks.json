@@ -1,0 +1,42 @@
+{
+  "order": [
+    "analytics-desk",
+    "design-system",
+    "terminal-desk",
+    "wireframe-to-ui",
+    "responsive-web",
+    "commerce-flow"
+  ],
+  "artworks": {
+    "analytics-desk": {
+      "title": "analytics desk",
+      "description": "an external monitor and laptop trading dashboard notes, with a keyboard, trackpad, sticky note and coffee.",
+      "tags": ["dashboard", "monitor", "laptop", "charts"]
+    },
+    "design-system": {
+      "title": "design system",
+      "description": "a studio display running a design tool: layers panel, component canvas, inspector, mac mini and keyboard.",
+      "tags": ["design tool", "components", "studio", "mac mini"]
+    },
+    "terminal-desk": {
+      "title": "terminal desk",
+      "description": "a wide monitor full of code and file tree, a floating terminal card, mac mini, keyboard and coffee.",
+      "tags": ["editor", "terminal", "code", "monitor"]
+    },
+    "wireframe-to-ui": {
+      "title": "wireframe to ui",
+      "description": "a dashed lo-fi wireframe on a tablet beside the polished interface on a phone, a stylus and sticky note.",
+      "tags": ["wireframe", "process", "tablet", "phone"]
+    },
+    "responsive-web": {
+      "title": "responsive web",
+      "description": "one landing page reflowed across a laptop, a tablet and a phone, all sharing the same type and accent blocks.",
+      "tags": ["responsive", "layout", "laptop", "mobile"]
+    },
+    "commerce-flow": {
+      "title": "commerce flow",
+      "description": "a tablet product page, a phone checkout, a floating order confirmation, a receipt and a shopping bag.",
+      "tags": ["commerce", "checkout", "tablet", "phone"]
+    }
+  }
+}

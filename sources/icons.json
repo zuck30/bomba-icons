@@ -1,0 +1,603 @@
+{
+  "categories": [
+    {
+      "id": "interface",
+      "label": "interface",
+      "blurb": "navigation, layout, theme"
+    },
+    {
+      "id": "actions",
+      "label": "actions",
+      "blurb": "small verbs and states"
+    },
+    {
+      "id": "files",
+      "label": "files & code",
+      "blurb": "docs, repos, shells, data"
+    },
+    {
+      "id": "commerce",
+      "label": "commerce & data",
+      "blurb": "storefronts, payments, charts"
+    },
+    {
+      "id": "comms",
+      "label": "communication",
+      "blurb": "mail, chat, feeds, links"
+    },
+    {
+      "id": "devices",
+      "label": "devices & web",
+      "blurb": "screens, network, browsers"
+    }
+  ],
+  "icons": {
+    "cursor": {
+      "category": "interface",
+      "tags": [
+        "pointer",
+        "select",
+        "mouse",
+        "arrow"
+      ]
+    },
+    "search": {
+      "category": "interface",
+      "tags": [
+        "find",
+        "magnifier",
+        "query",
+        "lookup"
+      ]
+    },
+    "command": {
+      "category": "interface",
+      "tags": [
+        "shortcut",
+        "meta",
+        "key",
+        "loop"
+      ]
+    },
+    "layers": {
+      "category": "interface",
+      "tags": [
+        "stack",
+        "levels",
+        "group",
+        "depth"
+      ]
+    },
+    "grid": {
+      "category": "interface",
+      "tags": [
+        "layout",
+        "dashboard",
+        "apps",
+        "tiles"
+      ]
+    },
+    "sliders": {
+      "category": "interface",
+      "tags": [
+        "settings",
+        "controls",
+        "tune",
+        "preferences"
+      ]
+    },
+    "sidebar": {
+      "category": "interface",
+      "tags": [
+        "panel",
+        "layout",
+        "drawer",
+        "nav"
+      ]
+    },
+    "external-link": {
+      "category": "interface",
+      "tags": [
+        "open",
+        "new-tab",
+        "outbound",
+        "visit"
+      ]
+    },
+    "copy": {
+      "category": "interface",
+      "tags": [
+        "duplicate",
+        "clone",
+        "clipboard",
+        "paste"
+      ]
+    },
+    "eye": {
+      "category": "interface",
+      "tags": [
+        "view",
+        "preview",
+        "visible",
+        "watch"
+      ]
+    },
+    "sun": {
+      "category": "interface",
+      "tags": [
+        "light",
+        "theme",
+        "day",
+        "bright"
+      ]
+    },
+    "moon": {
+      "category": "interface",
+      "tags": [
+        "dark",
+        "theme",
+        "night",
+        "dim"
+      ]
+    },
+    "menu": {
+      "category": "interface",
+      "tags": [
+        "hamburger",
+        "nav",
+        "list",
+        "bars"
+      ]
+    },
+    "arrow-left": {
+      "category": "actions",
+      "tags": [
+        "back",
+        "previous",
+        "prev",
+        "return"
+      ]
+    },
+    "arrow-right": {
+      "category": "actions",
+      "tags": [
+        "forward",
+        "next",
+        "go",
+        "continue"
+      ]
+    },
+    "arrow-up-right": {
+      "category": "actions",
+      "tags": [
+        "external",
+        "diagonal",
+        "open",
+        "link"
+      ]
+    },
+    "arrow-down": {
+      "category": "actions",
+      "tags": [
+        "down",
+        "scroll",
+        "bottom",
+        "expand"
+      ]
+    },
+    "plus": {
+      "category": "actions",
+      "tags": [
+        "add",
+        "new",
+        "create",
+        "insert"
+      ]
+    },
+    "x": {
+      "category": "actions",
+      "tags": [
+        "close",
+        "dismiss",
+        "cancel",
+        "clear"
+      ]
+    },
+    "check": {
+      "category": "actions",
+      "tags": [
+        "done",
+        "confirm",
+        "tick",
+        "success"
+      ]
+    },
+    "more-horizontal": {
+      "category": "actions",
+      "tags": [
+        "dots",
+        "menu",
+        "options",
+        "ellipsis"
+      ]
+    },
+    "bell": {
+      "category": "actions",
+      "tags": [
+        "notification",
+        "alert",
+        "ring",
+        "inbox"
+      ]
+    },
+    "bookmark": {
+      "category": "actions",
+      "tags": [
+        "save",
+        "flag",
+        "favorite",
+        "keep"
+      ]
+    },
+    "lock": {
+      "category": "actions",
+      "tags": [
+        "secure",
+        "private",
+        "password",
+        "auth"
+      ]
+    },
+    "shield-check": {
+      "category": "actions",
+      "tags": [
+        "verified",
+        "safe",
+        "trust",
+        "guard"
+      ]
+    },
+    "file": {
+      "category": "files",
+      "tags": [
+        "document",
+        "page",
+        "doc",
+        "text"
+      ]
+    },
+    "file-code": {
+      "category": "files",
+      "tags": [
+        "source",
+        "script",
+        "document",
+        "config"
+      ]
+    },
+    "folder": {
+      "category": "files",
+      "tags": [
+        "directory",
+        "project",
+        "group",
+        "archive"
+      ]
+    },
+    "image": {
+      "category": "files",
+      "tags": [
+        "photo",
+        "picture",
+        "media",
+        "gallery"
+      ]
+    },
+    "terminal": {
+      "category": "files",
+      "tags": [
+        "shell",
+        "console",
+        "cli",
+        "prompt"
+      ]
+    },
+    "git-branch": {
+      "category": "files",
+      "tags": [
+        "git",
+        "version",
+        "fork",
+        "merge"
+      ]
+    },
+    "code": {
+      "category": "files",
+      "tags": [
+        "brackets",
+        "developer",
+        "source",
+        "snippet"
+      ]
+    },
+    "database": {
+      "category": "files",
+      "tags": [
+        "storage",
+        "data",
+        "sql",
+        "records"
+      ]
+    },
+    "package": {
+      "category": "files",
+      "tags": [
+        "npm",
+        "module",
+        "box",
+        "dependency"
+      ]
+    },
+    "play": {
+      "category": "files",
+      "tags": [
+        "run",
+        "start",
+        "video",
+        "media"
+      ]
+    },
+    "bag": {
+      "category": "commerce",
+      "tags": [
+        "shop",
+        "store",
+        "buy",
+        "purchase"
+      ]
+    },
+    "cart": {
+      "category": "commerce",
+      "tags": [
+        "basket",
+        "checkout",
+        "buy",
+        "order"
+      ]
+    },
+    "card": {
+      "category": "commerce",
+      "tags": [
+        "credit",
+        "payment",
+        "pay",
+        "debit"
+      ]
+    },
+    "receipt": {
+      "category": "commerce",
+      "tags": [
+        "invoice",
+        "bill",
+        "order",
+        "tax"
+      ]
+    },
+    "tag": {
+      "category": "commerce",
+      "tags": [
+        "price",
+        "label",
+        "sale",
+        "offer"
+      ]
+    },
+    "wallet": {
+      "category": "commerce",
+      "tags": [
+        "money",
+        "balance",
+        "funds",
+        "account"
+      ]
+    },
+    "percent": {
+      "category": "commerce",
+      "tags": [
+        "discount",
+        "sale",
+        "deal",
+        "off"
+      ]
+    },
+    "chart-bar": {
+      "category": "commerce",
+      "tags": [
+        "analytics",
+        "stats",
+        "metrics",
+        "report"
+      ]
+    },
+    "chart-line": {
+      "category": "commerce",
+      "tags": [
+        "trend",
+        "growth",
+        "graph",
+        "analytics"
+      ]
+    },
+    "mail": {
+      "category": "comms",
+      "tags": [
+        "email",
+        "message",
+        "inbox",
+        "letter"
+      ]
+    },
+    "chat": {
+      "category": "comms",
+      "tags": [
+        "message",
+        "bubble",
+        "comment",
+        "talk"
+      ]
+    },
+    "send": {
+      "category": "comms",
+      "tags": [
+        "paper-plane",
+        "submit",
+        "deliver",
+        "publish"
+      ]
+    },
+    "link": {
+      "category": "comms",
+      "tags": [
+        "chain",
+        "url",
+        "connect",
+        "anchor"
+      ]
+    },
+    "share": {
+      "category": "comms",
+      "tags": [
+        "nodes",
+        "network",
+        "social",
+        "spread"
+      ]
+    },
+    "at-sign": {
+      "category": "comms",
+      "tags": [
+        "mention",
+        "handle",
+        "email",
+        "user"
+      ]
+    },
+    "rss": {
+      "category": "comms",
+      "tags": [
+        "feed",
+        "subscribe",
+        "news",
+        "blog"
+      ]
+    },
+    "monitor": {
+      "category": "devices",
+      "tags": [
+        "display",
+        "screen",
+        "desktop",
+        "imac"
+      ]
+    },
+    "laptop": {
+      "category": "devices",
+      "tags": [
+        "macbook",
+        "notebook",
+        "computer",
+        "screen"
+      ]
+    },
+    "phone": {
+      "category": "devices",
+      "tags": [
+        "mobile",
+        "smartphone",
+        "call",
+        "iphone"
+      ]
+    },
+    "tablet": {
+      "category": "devices",
+      "tags": [
+        "ipad",
+        "slate",
+        "mobile",
+        "touch"
+      ]
+    },
+    "globe": {
+      "category": "devices",
+      "tags": [
+        "world",
+        "language",
+        "locale",
+        "international"
+      ]
+    },
+    "cloud": {
+      "category": "devices",
+      "tags": [
+        "hosting",
+        "server",
+        "saas",
+        "storage"
+      ]
+    },
+    "download": {
+      "category": "devices",
+      "tags": [
+        "save",
+        "fetch",
+        "import",
+        "get"
+      ]
+    },
+    "upload": {
+      "category": "devices",
+      "tags": [
+        "publish",
+        "deploy",
+        "import",
+        "push"
+      ]
+    },
+    "wifi": {
+      "category": "devices",
+      "tags": [
+        "network",
+        "signal",
+        "wireless",
+        "online"
+      ]
+    },
+    "cpu": {
+      "category": "devices",
+      "tags": [
+        "chip",
+        "processor",
+        "hardware",
+        "compute"
+      ]
+    },
+    "palette": {
+      "category": "devices",
+      "tags": [
+        "color",
+        "design",
+        "theme",
+        "swatch"
+      ]
+    },
+    "browser": {
+      "category": "devices",
+      "tags": [
+        "window",
+        "web",
+        "app",
+        "frame"
+      ]
+    }
+  }
+}
