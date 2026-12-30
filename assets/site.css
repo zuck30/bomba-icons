@@ -1433,7 +1433,7 @@ code {
   color: var(--text-secondary);
 }
 
-/* exhibit frame under the buttons, like the usage desk figure */
+/* exhibit frame, like the usage desk: a bordered panel with a tab dock on top */
 .framework-showcase {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
@@ -1450,23 +1450,23 @@ code {
   margin-bottom: var(--spacing-lg);
 }
 
-/* original tab pills, with theme-readable text (primary on card) instead of low-contrast purple */
 .framework-tab {
   padding: 8px 14px;
   font-family: var(--font-btn);
-  font-size: 0.62rem;
+  font-size: 0.58rem;
   font-weight: 600;
   letter-spacing: 0.05em;
   text-transform: uppercase;
-  color: var(--text-primary);
-  background: var(--bg-card);
-  border: 2px solid var(--border-hover);
+  color: var(--y-purple);
+  background: transparent;
+  border: 2px solid var(--y-purple);
   border-radius: var(--radius-full);
   cursor: pointer;
   transition: all 0.3s ease-in-out;
 }
 
 .framework-tab:hover {
+  color: var(--y-blue);
   border-color: var(--y-blue);
 }
 
@@ -1482,10 +1482,11 @@ code {
   outline-offset: 2px;
 }
 
-/* one static artwork image for every button; only the doc below switches */
 .framework-panel {
-  width: min(760px, 100%);
-  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-lg);
+  align-items: start;
   animation: framework-in 0.35s ease both;
 }
 
@@ -1505,14 +1506,13 @@ code {
 }
 
 .framework-art {
-  margin: 0 auto var(--spacing-lg);
-  width: min(560px, 100%);
+  margin: 0;
 }
 
 .framework-art img {
   display: block;
   width: 100%;
-  height: 280px;
+  height: 340px;
   object-fit: contain;
   padding: var(--spacing-sm);
   background: var(--bg-card);
@@ -1537,10 +1537,6 @@ code {
   background: transparent;
   border: 0;
   border-radius: 0;
-}
-
-.framework-panel-body {
-  width: 100%;
 }
 
 .framework-panel-body h4 {
@@ -2962,12 +2958,16 @@ dialog.dialog[open] {
     grid-template-columns: 1fr;
   }
 
+  .framework-panel {
+    grid-template-columns: 1fr;
+  }
+
   .framework-showcase {
     padding: var(--spacing-md);
   }
 
   .framework-art img {
-    height: 240px;
+    height: 260px;
   }
 }
 
