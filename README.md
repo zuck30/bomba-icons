@@ -17,42 +17,6 @@ hand-drawn stroke icons and layered inline svg scenes for front-end interfaces.
 
 plain svg files with transparent canvases, shipped with a static jekyll gallery for browsing, copying, and deep links.
 
-<div align="center">
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="artworks/analytics-desk.svg" width="150" alt="analytics desk"><br><code>analytics-desk</code></td>
-    <td align="center"><img src="artworks/design-system.svg" width="150" alt="design system"><br><code>design-system</code></td>
-    <td align="center"><img src="artworks/terminal-desk.svg" width="150" alt="terminal desk"><br><code>terminal-desk</code></td>
-    <td align="center"><img src="artworks/wireframe-to-ui.svg" width="150" alt="wireframe to ui"><br><code>wireframe-to-ui</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/responsive-web.svg" width="150" alt="responsive web"><br><code>responsive-web</code></td>
-    <td align="center"><img src="artworks/commerce-flow.svg" width="150" alt="commerce flow"><br><code>commerce-flow</code></td>
-    <td align="center"><img src="artworks/iphone-18.svg" width="150" alt="iphone 18"><br><code>iphone-18</code></td>
-    <td align="center"><img src="artworks/pixel-10.svg" width="150" alt="google pixel 10"><br><code>pixel-10</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/samsung-galaxy.svg" width="150" alt="samsung galaxy"><br><code>samsung-galaxy</code></td>
-    <td align="center"><img src="artworks/mac-mini.svg" width="150" alt="mac mini"><br><code>mac-mini</code></td>
-    <td align="center"><img src="artworks/macbook-pro.svg" width="150" alt="macbook pro"><br><code>macbook-pro</code></td>
-    <td align="center"><img src="artworks/macbook-air.svg" width="150" alt="macbook air"><br><code>macbook-air</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/windows-pc.svg" width="150" alt="windows pc"><br><code>windows-pc</code></td>
-    <td align="center"><img src="artworks/linux-pc.svg" width="150" alt="linux pc"><br><code>linux-pc</code></td>
-    <td align="center"><img src="artworks/ipod.svg" width="150" alt="ipod"><br><code>ipod</code></td>
-    <td align="center"><img src="artworks/airpods.svg" width="150" alt="airpods"><br><code>airpods</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/manga-face.svg" width="150" alt="manga face"><br><code>manga-face</code></td>
-    <td align="center"><img src="artworks/credit-cards.svg" width="150" alt="credit cards"><br><code>credit-cards</code></td>
-    <td align="center"><img src="artworks/basketball.svg" width="150" alt="basketball"><br><code>basketball</code></td>
-  </tr>
-</table>
-
-</div>
-
 ## examples
 
 every stroke icon in the set, rendered as plain files:
@@ -254,3 +218,41 @@ describe the scene in `sources/artworks.json` and add its name to `order`, then 
 ## license
 
 mit. see `LICENSE`.
+
+## artworks
+
+<div align="center">
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="artworks/analytics-desk.svg" width="150" alt="analytics desk"><br><code>analytics-desk</code></td>
+    <td align="center"><img src="artworks/design-system.svg" width="150" alt="design system"><br><code>design-system</code></td>
+    <td align="center"><img src="artworks/terminal-desk.svg" width="150" alt="terminal desk"><br><code>terminal-desk</code></td>
+    <td align="center"><img src="artworks/wireframe-to-ui.svg" width="150" alt="wireframe to ui"><br><code>wireframe-to-ui</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="artworks/responsive-web.svg" width="150" alt="responsive web"><br><code>responsive-web</code></td>
+    <td align="center"><img src="artworks/commerce-flow.svg" width="150" alt="commerce flow"><br><code>commerce-flow</code></td>
+    <td align="center"><img src="artworks/iphone-18.svg" width="150" alt="iphone 18"><br><code>iphone-18</code></td>
+    <td align="center"><img src="artworks/pixel-10.svg" width="150" alt="google pixel 10"><br><code>pixel-10</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="artworks/samsung-galaxy.svg" width="150" alt="samsung galaxy"><br><code>samsung-galaxy</code></td>
+    <td align="center"><img src="artworks/mac-mini.svg" width="150" alt="mac mini"><br><code>mac-mini</code></td>
+    <td align="center"><img src="artworks/macbook-pro.svg" width="150" alt="macbook pro"><br><code>macbook-pro</code></td>
+    <td align="center"><img src="artworks/macbook-air.svg" width="150" alt="macbook air"><br><code>macbook-air</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="artworks/windows-pc.svg" width="150" alt="windows pc"><br><code>windows-pc</code></td>
+    <td align="center"><img src="artworks/linux-pc.svg" width="150" alt="linux pc"><br><code>linux-pc</code></td>
+    <td align="center"><img src="artworks/ipod.svg" width="150" alt="ipod"><br><code>ipod</code></td>
+    <td align="center"><img src="artworks/airpods.svg" width="150" alt="airpods"><br><code>airpods</code></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="artworks/manga-face.svg" width="150" alt="manga face"><br><code>manga-face</code></td>
+    <td align="center"><img src="artworks/credit-cards.svg" width="150" alt="credit cards"><br><code>credit-cards</code></td>
+    <td align="center"><img src="artworks/basketball.svg" width="150" alt="basketball"><br><code>basketball</code></td>
+  </tr>
+</table>
+
+</div>
