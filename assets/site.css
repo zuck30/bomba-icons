@@ -2479,7 +2479,7 @@ dialog.dialog[open] {
   overflow: hidden;
   color: var(--text-primary);
   background-color: var(--bg-card);
-  background-image: linear-gradient(rgba(15, 15, 17, 0.78), rgba(15, 15, 17, 0.84)), url("images/d2989755f36affc1f0745b04e3f9941a.webp");
+  background-image: linear-gradient(rgba(15, 15, 17, 0.88), rgba(15, 15, 17, 0.92)), url("images/d2989755f36affc1f0745b04e3f9941a.webp");
   background-size: cover;
   background-position: center;
   border: 1px solid var(--border);
@@ -2834,7 +2834,7 @@ dialog.dialog[open] {
 
 [data-theme='light'] .command-palette {
   background-color: #ffffff;
-  background-image: linear-gradient(rgba(250, 255, 253, 0.8), rgba(250, 255, 253, 0.86)), url("images/d2989755f36affc1f0745b04e3f9941a.webp");
+  background-image: linear-gradient(rgba(250, 255, 253, 0.88), rgba(250, 255, 253, 0.92)), url("images/d2989755f36affc1f0745b04e3f9941a.webp");
   background-size: cover;
   background-position: center;
   border-color: var(--border);
