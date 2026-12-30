@@ -553,11 +553,11 @@ h6 {
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(10, 10, 14, 0.52);
+  background: rgba(10, 10, 14, 0.74);
 }
 
 [data-theme='light'] .hero-photo::after {
-  background: rgba(250, 255, 253, 0.58);
+  background: rgba(250, 255, 253, 0.64);
 }
 
 .hero-photo-img {
