@@ -6,7 +6,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
 
 <section class="hero" id="home" aria-labelledby="hero-title">
   <div class="hero-photo" aria-hidden="true">
-    <img class="hero-photo-img" src="{{ '/assets/images/monalisa.webp' | relative_url }}" alt="" width="840" height="1252" fetchpriority="high" decoding="async">
+    <img class="hero-photo-img" src="{{ '/assets/images/hero-1.webp' | relative_url }}" alt="" width="1600" height="914" fetchpriority="high" decoding="async">
   </div>
   <h1 id="hero-title" class="hero-title">bomba icons</h1>
   <h2 class="hero-headline">svg icons and scenes with <span class="highlight">good taste</span></h2>
@@ -133,6 +133,13 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
           </div>
           <button class="code-copy" type="button" id="usage-copy"></button>
         </figcaption>
+        <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+          <filter id="glass-refract" x="-10%" y="-10%" width="120%" height="120%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="soft" />
+            <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='64'><defs><radialGradient id='g' cx='50%' cy='50%' r='50%'><stop offset='60%' stop-color='%23808080'/><stop offset='100%' stop-color='%23000'/></radialGradient></defs><rect width='160' height='64' fill='url(%23g)'/></svg>" result="map" />
+            <feDisplacementMap in="soft" in2="map" scale="18" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+        </svg>
       </figure>
       </div>
     </div>
