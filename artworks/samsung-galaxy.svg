@@ -1,0 +1,85 @@
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="bmI-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3D7BDB"/><stop offset="1" stop-color="#0A4F9E"/>
+    </linearGradient>
+    <linearGradient id="bmI-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B9CBD6"/><stop offset=".5" stop-color="#EAF2F6"/><stop offset="1" stop-color="#9FB4C2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ambient -->
+  <circle cx="346" cy="58" r="46" fill="#F1C74F" opacity=".26"/>
+  <circle cx="52" cy="52" r="20" fill="#88CBE4" opacity=".3"/>
+  <g fill="#07465F" opacity=".12">
+    <circle cx="330" cy="150" r="1.6"/><circle cx="352" cy="150" r="1.6"/><circle cx="330" cy="172" r="1.6"/>
+    <circle cx="34" cy="150" r="1.6"/><circle cx="56" cy="150" r="1.6"/>
+  </g>
+  <g fill="#88CBE4" opacity=".6">
+    <circle cx="74" cy="40" r="3"/><circle cx="88" cy="40" r="3"/><circle cx="102" cy="40" r="3"/>
+  </g>
+
+  <!-- desk -->
+  <ellipse cx="200" cy="338" rx="182" ry="16" fill="#07465F" opacity=".10"/>
+  <rect x="12" y="322" width="376" height="8" rx="4" fill="#A9C4D3"/>
+  <rect x="12" y="330" width="376" height="3" rx="1.5" fill="#7FA3B8" opacity=".7"/>
+  <ellipse cx="204" cy="298" rx="60" ry="7" fill="#07465F" opacity=".12"/>
+
+  <!-- galaxy -->
+  <rect x="259" y="116" width="4" height="24" rx="2" fill="#3D7BDB"/>
+  <rect x="148" y="60" width="112" height="222" rx="20" fill="url(#bmI-metal)"/>
+  <rect x="156" y="68" width="96" height="206" rx="14" fill="url(#bmI-screen)"/>
+  <circle cx="204" cy="80" r="3" fill="#04141F"/>
+  <circle cx="204" cy="80" r="1.2" fill="#1B4A66"/>
+  <circle cx="230" cy="80" r="1.6" fill="#FFFFFF" opacity=".85"/>
+  <circle cx="236" cy="80" r="1.6" fill="#FFFFFF" opacity=".85"/>
+  <rect x="241" y="78" width="8" height="5" rx="2.5" fill="#FFFFFF" opacity=".85"/>
+
+  <!-- weather card -->
+  <rect x="166" y="98" width="76" height="34" rx="10" fill="#FFFFFF" opacity=".16"/>
+  <circle cx="181" cy="115" r="7" fill="#F1C74F"/>
+  <path d="M181 102v-3M181 131v3M168 115h-3M197 115h-3M172 106l-2-2M192 128l2 2M190 106l2-2M172 128l-2 2" stroke="#F1C74F" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <rect x="198" y="107" width="28" height="4" rx="2" fill="#FFFFFF" opacity=".7"/>
+  <rect x="198" y="116" width="20" height="3.5" rx="1.75" fill="#FFFFFF" opacity=".5"/>
+  <rect x="198" y="124" width="24" height="3" rx="1.5" fill="#FFFFFF" opacity=".4"/>
+
+  <!-- app grid -->
+  <g>
+    <rect x="166" y="144" width="16" height="16" rx="5" fill="#88CBE4"/>
+    <rect x="188" y="144" width="16" height="16" rx="5" fill="#F47D41"/>
+    <rect x="210" y="144" width="16" height="16" rx="5" fill="#F1C74F"/>
+    <rect x="232" y="144" width="16" height="16" rx="5" fill="#FFFFFF" opacity=".9"/>
+    <rect x="166" y="166" width="16" height="16" rx="5" fill="#FFFFFF" opacity=".9"/>
+    <rect x="188" y="166" width="16" height="16" rx="5" fill="#88CBE4"/>
+    <rect x="210" y="166" width="16" height="16" rx="5" fill="#F47D41"/>
+    <rect x="232" y="166" width="16" height="16" rx="5" fill="#F1C74F"/>
+    <rect x="166" y="188" width="16" height="16" rx="5" fill="#F1C74F"/>
+    <rect x="188" y="188" width="16" height="16" rx="5" fill="#FFFFFF" opacity=".9"/>
+    <rect x="210" y="188" width="16" height="16" rx="5" fill="#88CBE4"/>
+    <rect x="232" y="188" width="16" height="16" rx="5" fill="#F47D41"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".85">
+    <circle cx="174" cy="152" r="2"/><circle cx="196" cy="152" r="2"/><circle cx="218" cy="152" r="2"/>
+    <circle cx="174" cy="174" r="2"/><circle cx="218" cy="174" r="2"/><circle cx="196" cy="196" r="2"/>
+  </g>
+
+  <!-- dock -->
+  <rect x="164" y="240" width="80" height="18" rx="9" fill="#FFFFFF" opacity=".18"/>
+  <rect x="172" y="244.5" width="11" height="11" rx="3.5" fill="#88CBE4"/>
+  <rect x="188.5" y="244.5" width="11" height="11" rx="3.5" fill="#F47D41"/>
+  <rect x="205" y="244.5" width="11" height="11" rx="3.5" fill="#F1C74F"/>
+  <rect x="221.5" y="244.5" width="11" height="11" rx="3.5" fill="#FFFFFF" opacity=".9"/>
+  <rect x="190" y="264" width="28" height="3" rx="1.5" fill="#FFFFFF" opacity=".8"/>
+
+  <!-- sticky note -->
+  <g transform="rotate(-6 52 280)">
+    <rect x="28" y="262" width="48" height="42" rx="3" fill="#F1C74F"/>
+    <path d="M35 274h28M35 283h20M35 292h14" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- coffee -->
+  <path d="M316 284h32l-4 34h-24z" fill="#F47D41"/>
+  <path d="M348 291c10 0 11 14 0 14" fill="none" stroke="#F47D41" stroke-width="4.2" stroke-linecap="round"/>
+  <rect x="314" y="280" width="36" height="7" rx="3.5" fill="#FFFFFF" opacity=".9"/>
+  <rect x="322" y="286.5" width="24" height="2.5" rx="1.25" fill="#B9542A" opacity=".65"/>
+</svg>

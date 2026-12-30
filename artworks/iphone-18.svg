@@ -1,0 +1,79 @@
+<svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <linearGradient id="bmG-screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B7FA8"/><stop offset="1" stop-color="#07465F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ambient -->
+  <circle cx="342" cy="60" r="50" fill="#F1C74F" opacity=".26"/>
+  <circle cx="48" cy="44" r="22" fill="#88CBE4" opacity=".32"/>
+  <g fill="#07465F" opacity=".12">
+    <circle cx="26" cy="120" r="1.6"/><circle cx="48" cy="120" r="1.6"/><circle cx="26" cy="142" r="1.6"/>
+    <circle cx="330" cy="150" r="1.6"/><circle cx="352" cy="150" r="1.6"/><circle cx="330" cy="172" r="1.6"/>
+  </g>
+  <g fill="#88CBE4" opacity=".6">
+    <circle cx="70" cy="60" r="3"/><circle cx="84" cy="60" r="3"/><circle cx="98" cy="60" r="3"/>
+  </g>
+
+  <!-- desk -->
+  <ellipse cx="200" cy="338" rx="182" ry="16" fill="#07465F" opacity=".10"/>
+  <rect x="12" y="322" width="376" height="8" rx="4" fill="#A9C4D3"/>
+  <rect x="12" y="330" width="376" height="3" rx="1.5" fill="#7FA3B8" opacity=".7"/>
+  <ellipse cx="204" cy="294" rx="56" ry="7" fill="#07465F" opacity=".12"/>
+
+  <!-- iphone -->
+  <rect x="147" y="108" width="4" height="18" rx="2" fill="#07465F"/>
+  <rect x="147" y="132" width="4" height="26" rx="2" fill="#07465F"/>
+  <rect x="254" y="116" width="4" height="34" rx="2" fill="#07465F"/>
+  <rect x="152" y="62" width="104" height="216" rx="24" fill="#07465F"/>
+  <rect x="160" y="70" width="88" height="200" rx="17" fill="url(#bmG-screen)"/>
+  <rect x="186" y="78" width="36" height="9" rx="4.5" fill="#04141F"/>
+  <circle cx="214" cy="82.5" r="2.4" fill="#0B7FA8"/>
+  <circle cx="228" cy="82.5" r="1.6" fill="#FFFFFF" opacity=".85"/>
+  <circle cx="234" cy="82.5" r="1.6" fill="#FFFFFF" opacity=".85"/>
+  <rect x="239" y="80" width="9" height="5" rx="2.5" fill="#FFFFFF" opacity=".85"/>
+
+  <!-- screen: greeting card -->
+  <rect x="170" y="100" width="68" height="44" rx="8" fill="#FFFFFF" opacity=".95"/>
+  <circle cx="182" cy="118" r="7" fill="#88CBE4"/>
+  <rect x="194" y="110" width="34" height="4" rx="2" fill="#07465F" opacity=".55"/>
+  <rect x="194" y="119" width="24" height="3.5" rx="1.75" fill="#07465F" opacity=".4"/>
+  <rect x="194" y="127" width="30" height="3.5" rx="1.75" fill="#07465F" opacity=".4"/>
+  <rect x="170" y="133" width="30" height="9" rx="4.5" fill="#F47D41"/>
+  <circle cx="182" cy="137.5" r="2" fill="#FFFFFF" opacity=".9"/>
+
+  <!-- screen: music card -->
+  <rect x="170" y="154" width="68" height="30" rx="8" fill="#FFFFFF" opacity=".18"/>
+  <circle cx="183" cy="169" r="7" fill="#F47D41"/>
+  <path d="M180.5 165.5l5 3.5-5 3.5z" fill="#FFFFFF"/>
+  <rect x="196" y="162" width="26" height="3.5" rx="1.75" fill="#FFFFFF" opacity=".65"/>
+  <rect x="196" y="170" width="18" height="3.5" rx="1.75" fill="#FFFFFF" opacity=".45"/>
+  <rect x="196" y="178" width="22" height="2.5" rx="1.25" fill="#FFFFFF" opacity=".3"/>
+
+  <!-- screen: list rows -->
+  <g>
+    <rect x="170" y="194" width="68" height="10" rx="5" fill="#FFFFFF" opacity=".16"/>
+    <circle cx="177" cy="199" r="2.5" fill="#88CBE4"/>
+    <rect x="184" y="197.5" width="30" height="3" rx="1.5" fill="#FFFFFF" opacity=".5"/>
+    <rect x="170" y="208" width="68" height="10" rx="5" fill="#FFFFFF" opacity=".16"/>
+    <circle cx="177" cy="213" r="2.5" fill="#F1C74F"/>
+    <rect x="184" y="211.5" width="24" height="3" rx="1.5" fill="#FFFFFF" opacity=".5"/>
+    <rect x="170" y="222" width="68" height="10" rx="5" fill="#FFFFFF" opacity=".16"/>
+    <circle cx="177" cy="227" r="2.5" fill="#F47D41"/>
+    <rect x="184" y="225.5" width="34" height="3" rx="1.5" fill="#FFFFFF" opacity=".5"/>
+  </g>
+  <rect x="188" y="258" width="32" height="3.5" rx="1.75" fill="#FFFFFF" opacity=".85"/>
+
+  <!-- sticky note -->
+  <g transform="rotate(-7 58 282)">
+    <rect x="34" y="264" width="48" height="42" rx="3" fill="#F1C74F"/>
+    <path d="M41 276h28M41 285h20M41 294h14" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- coffee -->
+  <path d="M312 284h32l-4 34h-24z" fill="#F47D41"/>
+  <path d="M344 291c10 0 11 14 0 14" fill="none" stroke="#F47D41" stroke-width="4.2" stroke-linecap="round"/>
+  <rect x="310" y="280" width="36" height="7" rx="3.5" fill="#FFFFFF" opacity=".9"/>
+  <rect x="318" y="286.5" width="24" height="2.5" rx="1.25" fill="#B9542A" opacity=".65"/>
+</svg>
