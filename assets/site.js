@@ -322,7 +322,7 @@
   var iconPrevBtn = $('#dlg-icon-prev');
   var iconNextBtn = $('#dlg-icon-next');
   var iconTabs = $$('[data-icon-tab]');
-  var iconDetail = { name: null, tab: 'svg', size: 128, surface: 'white', inkId: 'ocean', ink: '#0071A5' };
+  var iconDetail = { name: null, tab: 'svg', size: 128, surface: 'white', inkId: 'red', ink: '#E80032' };
 
   var ICON_SURFACES = [
     { id: 'night', label: 'night' },
