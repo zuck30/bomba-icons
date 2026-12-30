@@ -12286,6 +12286,1289 @@
       "tags": [
         "wolf"
       ]
+    },
+    "big-ben": {
+      "category": "buildings",
+      "tags": [
+        "ben",
+        "big"
+      ]
+    },
+    "eiffel-tower": {
+      "category": "buildings",
+      "tags": [
+        "eiffel",
+        "tower"
+      ]
+    },
+    "colosseum": {
+      "category": "buildings",
+      "tags": [
+        "colosseum"
+      ]
+    },
+    "pyramid": {
+      "category": "buildings",
+      "tags": [
+        "pyramid"
+      ]
+    },
+    "acropolis": {
+      "category": "buildings",
+      "tags": [
+        "acropolis"
+      ]
+    },
+    "kremlin": {
+      "category": "buildings",
+      "tags": [
+        "kremlin"
+      ]
+    },
+    "taj-mahal": {
+      "category": "buildings",
+      "tags": [
+        "mahal",
+        "taj"
+      ]
+    },
+    "great-wall": {
+      "category": "buildings",
+      "tags": [
+        "great",
+        "wall"
+      ]
+    },
+    "moai": {
+      "category": "buildings",
+      "tags": [
+        "moai"
+      ]
+    },
+    "totem-pole": {
+      "category": "buildings",
+      "tags": [
+        "pole",
+        "totem"
+      ]
+    },
+    "trex": {
+      "category": "nature",
+      "tags": [
+        "trex"
+      ]
+    },
+    "triceratops": {
+      "category": "nature",
+      "tags": [
+        "triceratops"
+      ]
+    },
+    "stegosaurus": {
+      "category": "nature",
+      "tags": [
+        "stegosaurus"
+      ]
+    },
+    "brachiosaurus": {
+      "category": "nature",
+      "tags": [
+        "brachiosaurus"
+      ]
+    },
+    "pterodactyl": {
+      "category": "nature",
+      "tags": [
+        "pterodactyl"
+      ]
+    },
+    "trilobite": {
+      "category": "nature",
+      "tags": [
+        "trilobite"
+      ]
+    },
+    "ammonite": {
+      "category": "nature",
+      "tags": [
+        "ammonite"
+      ]
+    },
+    "diya-lamp": {
+      "category": "household",
+      "tags": [
+        "diya",
+        "lamp"
+      ]
+    },
+    "paper-lantern": {
+      "category": "hobbies",
+      "tags": [
+        "lantern",
+        "paper"
+      ]
+    },
+    "firecracker": {
+      "category": "hobbies",
+      "tags": [
+        "firecracker"
+      ]
+    },
+    "sparkler": {
+      "category": "hobbies",
+      "tags": [
+        "sparkler"
+      ]
+    },
+    "pinata": {
+      "category": "hobbies",
+      "tags": [
+        "pinata"
+      ]
+    },
+    "menorah": {
+      "category": "symbols",
+      "tags": [
+        "menorah"
+      ]
+    },
+    "ankh": {
+      "category": "symbols",
+      "tags": [
+        "ankh"
+      ]
+    },
+    "torii": {
+      "category": "buildings",
+      "tags": [
+        "torii"
+      ]
+    },
+    "centrifuge": {
+      "category": "education",
+      "tags": [
+        "centrifuge"
+      ]
+    },
+    "incubator": {
+      "category": "education",
+      "tags": [
+        "incubator"
+      ]
+    },
+    "autoclave": {
+      "category": "education",
+      "tags": [
+        "autoclave"
+      ]
+    },
+    "petri-dish": {
+      "category": "education",
+      "tags": [
+        "dish",
+        "petri"
+      ]
+    },
+    "pipette": {
+      "category": "education",
+      "tags": [
+        "pipette"
+      ]
+    },
+    "bunsen-burner": {
+      "category": "education",
+      "tags": [
+        "bunsen",
+        "burner"
+      ]
+    },
+    "volumetric-flask": {
+      "category": "education",
+      "tags": [
+        "flask",
+        "volumetric"
+      ]
+    },
+    "distillation": {
+      "category": "education",
+      "tags": [
+        "distillation"
+      ]
+    },
+    "seismograph": {
+      "category": "education",
+      "tags": [
+        "seismograph"
+      ]
+    },
+    "periscope": {
+      "category": "education",
+      "tags": [
+        "periscope"
+      ]
+    },
+    "kaleidoscope": {
+      "category": "education",
+      "tags": [
+        "kaleidoscope"
+      ]
+    },
+    "specimen-jar": {
+      "category": "education",
+      "tags": [
+        "jar",
+        "specimen"
+      ]
+    },
+    "violin": {
+      "category": "media",
+      "tags": [
+        "violin"
+      ]
+    },
+    "harp": {
+      "category": "media",
+      "tags": [
+        "harp"
+      ]
+    },
+    "clarinet": {
+      "category": "media",
+      "tags": [
+        "clarinet"
+      ]
+    },
+    "saxophone": {
+      "category": "media",
+      "tags": [
+        "saxophone"
+      ]
+    },
+    "didgeridoo": {
+      "category": "media",
+      "tags": [
+        "didgeridoo"
+      ]
+    },
+    "bagpipes": {
+      "category": "media",
+      "tags": [
+        "bagpipes"
+      ]
+    },
+    "tambourine": {
+      "category": "media",
+      "tags": [
+        "tambourine"
+      ]
+    },
+    "maraca": {
+      "category": "media",
+      "tags": [
+        "maraca"
+      ]
+    },
+    "ballet": {
+      "category": "sports",
+      "tags": [
+        "ballet"
+      ]
+    },
+    "breakdancing": {
+      "category": "sports",
+      "tags": [
+        "breakdancing"
+      ]
+    },
+    "capoeira": {
+      "category": "sports",
+      "tags": [
+        "capoeira"
+      ]
+    },
+    "kendo": {
+      "category": "sports",
+      "tags": [
+        "kendo"
+      ]
+    },
+    "sumo": {
+      "category": "sports",
+      "tags": [
+        "sumo"
+      ]
+    },
+    "ravioli": {
+      "category": "food",
+      "tags": [
+        "ravioli"
+      ]
+    },
+    "couscous": {
+      "category": "food",
+      "tags": [
+        "couscous"
+      ]
+    },
+    "tagine": {
+      "category": "food",
+      "tags": [
+        "tagine"
+      ]
+    },
+    "biryani": {
+      "category": "food",
+      "tags": [
+        "biryani"
+      ]
+    },
+    "hummus": {
+      "category": "food",
+      "tags": [
+        "hummus"
+      ]
+    },
+    "kimchi": {
+      "category": "food",
+      "tags": [
+        "kimchi"
+      ]
+    },
+    "bibimbap": {
+      "category": "food",
+      "tags": [
+        "bibimbap"
+      ]
+    },
+    "tempura": {
+      "category": "food",
+      "tags": [
+        "tempura"
+      ]
+    },
+    "takoyaki": {
+      "category": "food",
+      "tags": [
+        "takoyaki"
+      ]
+    },
+    "onigiri": {
+      "category": "food",
+      "tags": [
+        "onigiri"
+      ]
+    },
+    "dango": {
+      "category": "food",
+      "tags": [
+        "dango"
+      ]
+    },
+    "taiyaki": {
+      "category": "food",
+      "tags": [
+        "taiyaki"
+      ]
+    },
+    "arepa": {
+      "category": "food",
+      "tags": [
+        "arepa"
+      ]
+    },
+    "poutine": {
+      "category": "food",
+      "tags": [
+        "poutine"
+      ]
+    },
+    "baby-bottle": {
+      "category": "household",
+      "tags": [
+        "baby",
+        "bottle"
+      ]
+    },
+    "pacifier": {
+      "category": "household",
+      "tags": [
+        "pacifier"
+      ]
+    },
+    "diaper": {
+      "category": "household",
+      "tags": [
+        "diaper"
+      ]
+    },
+    "crib": {
+      "category": "household",
+      "tags": [
+        "crib"
+      ]
+    },
+    "baby-mobile": {
+      "category": "household",
+      "tags": [
+        "baby",
+        "mobile"
+      ]
+    },
+    "rattle": {
+      "category": "hobbies",
+      "tags": [
+        "rattle"
+      ]
+    },
+    "high-chair": {
+      "category": "household",
+      "tags": [
+        "chair",
+        "high"
+      ]
+    },
+    "playpen": {
+      "category": "household",
+      "tags": [
+        "playpen"
+      ]
+    },
+    "hoe": {
+      "category": "tools",
+      "tags": [
+        "hoe"
+      ]
+    },
+    "loppers": {
+      "category": "tools",
+      "tags": [
+        "loppers"
+      ]
+    },
+    "scythe": {
+      "category": "tools",
+      "tags": [
+        "scythe"
+      ]
+    },
+    "plow": {
+      "category": "tools",
+      "tags": [
+        "plow"
+      ]
+    },
+    "seeder": {
+      "category": "tools",
+      "tags": [
+        "seeder"
+      ]
+    },
+    "sprayer": {
+      "category": "tools",
+      "tags": [
+        "sprayer"
+      ]
+    },
+    "harvester": {
+      "category": "transport",
+      "tags": [
+        "harvester"
+      ]
+    },
+    "stable": {
+      "category": "buildings",
+      "tags": [
+        "stable"
+      ]
+    },
+    "irrigation": {
+      "category": "tools",
+      "tags": [
+        "irrigation"
+      ]
+    },
+    "sprinkler": {
+      "category": "tools",
+      "tags": [
+        "sprinkler"
+      ]
+    },
+    "garden-hose": {
+      "category": "tools",
+      "tags": [
+        "garden",
+        "hose"
+      ]
+    },
+    "garden-cloche": {
+      "category": "household",
+      "tags": [
+        "cloche",
+        "garden"
+      ]
+    },
+    "snow-depth": {
+      "category": "weather",
+      "tags": [
+        "depth",
+        "snow"
+      ]
+    },
+    "fallstreak": {
+      "category": "weather",
+      "tags": [
+        "fallstreak"
+      ]
+    },
+    "contrail": {
+      "category": "weather",
+      "tags": [
+        "contrail"
+      ]
+    },
+    "roll-cloud": {
+      "category": "weather",
+      "tags": [
+        "cloud",
+        "roll"
+      ]
+    },
+    "mackerel-sky": {
+      "category": "weather",
+      "tags": [
+        "mackerel",
+        "sky"
+      ]
+    },
+    "asperitas": {
+      "category": "weather",
+      "tags": [
+        "asperitas"
+      ]
+    },
+    "frost-flowers": {
+      "category": "weather",
+      "tags": [
+        "flowers",
+        "frost"
+      ]
+    },
+    "sea-smoke": {
+      "category": "weather",
+      "tags": [
+        "sea",
+        "smoke"
+      ]
+    },
+    "history-scroll": {
+      "category": "education",
+      "tags": [
+        "history",
+        "scroll"
+      ]
+    },
+    "literature": {
+      "category": "education",
+      "tags": [
+        "literature"
+      ]
+    },
+    "astronomy": {
+      "category": "education",
+      "tags": [
+        "astronomy"
+      ]
+    },
+    "botany": {
+      "category": "education",
+      "tags": [
+        "botany"
+      ]
+    },
+    "zoology": {
+      "category": "education",
+      "tags": [
+        "zoology"
+      ]
+    },
+    "anatomy": {
+      "category": "education",
+      "tags": [
+        "anatomy"
+      ]
+    },
+    "geology": {
+      "category": "education",
+      "tags": [
+        "geology"
+      ]
+    },
+    "robotics": {
+      "category": "education",
+      "tags": [
+        "robotics"
+      ]
+    },
+    "police-officer": {
+      "category": "people",
+      "tags": [
+        "officer",
+        "police"
+      ]
+    },
+    "soldier": {
+      "category": "people",
+      "tags": [
+        "soldier"
+      ]
+    },
+    "judge": {
+      "category": "people",
+      "tags": [
+        "judge"
+      ]
+    },
+    "scientist": {
+      "category": "people",
+      "tags": [
+        "scientist"
+      ]
+    },
+    "engineer": {
+      "category": "people",
+      "tags": [
+        "engineer"
+      ]
+    },
+    "architect": {
+      "category": "people",
+      "tags": [
+        "architect"
+      ]
+    },
+    "artist": {
+      "category": "people",
+      "tags": [
+        "artist"
+      ]
+    },
+    "musician": {
+      "category": "people",
+      "tags": [
+        "musician"
+      ]
+    },
+    "librarian": {
+      "category": "people",
+      "tags": [
+        "librarian"
+      ]
+    },
+    "barber": {
+      "category": "people",
+      "tags": [
+        "barber"
+      ]
+    },
+    "person-situp": {
+      "category": "people",
+      "tags": [
+        "person",
+        "situp"
+      ]
+    },
+    "person-throwing": {
+      "category": "people",
+      "tags": [
+        "person",
+        "throwing"
+      ]
+    },
+    "person-catching": {
+      "category": "people",
+      "tags": [
+        "catching",
+        "person"
+      ]
+    },
+    "person-kicking": {
+      "category": "people",
+      "tags": [
+        "kicking",
+        "person"
+      ]
+    },
+    "person-serving": {
+      "category": "people",
+      "tags": [
+        "person",
+        "serving"
+      ]
+    },
+    "person-bowling": {
+      "category": "people",
+      "tags": [
+        "bowling",
+        "person"
+      ]
+    },
+    "person-archery": {
+      "category": "people",
+      "tags": [
+        "archery",
+        "person"
+      ]
+    },
+    "person-skateboarding": {
+      "category": "people",
+      "tags": [
+        "person",
+        "skateboarding"
+      ]
+    },
+    "person-surfing": {
+      "category": "people",
+      "tags": [
+        "person",
+        "surfing"
+      ]
+    },
+    "person-diving-board": {
+      "category": "people",
+      "tags": [
+        "board",
+        "diving",
+        "person"
+      ]
+    },
+    "roller-derby": {
+      "category": "sports",
+      "tags": [
+        "derby",
+        "roller"
+      ]
+    },
+    "speed-skating": {
+      "category": "sports",
+      "tags": [
+        "skating",
+        "speed"
+      ]
+    },
+    "figure-skating": {
+      "category": "sports",
+      "tags": [
+        "figure",
+        "skating"
+      ]
+    },
+    "water-polo": {
+      "category": "sports",
+      "tags": [
+        "polo",
+        "water"
+      ]
+    },
+    "handball": {
+      "category": "sports",
+      "tags": [
+        "handball"
+      ]
+    },
+    "hurling": {
+      "category": "sports",
+      "tags": [
+        "hurling"
+      ]
+    },
+    "lacrosse": {
+      "category": "sports",
+      "tags": [
+        "lacrosse"
+      ]
+    },
+    "rugby": {
+      "category": "sports",
+      "tags": [
+        "rugby"
+      ]
+    },
+    "dodgeball": {
+      "category": "sports",
+      "tags": [
+        "dodgeball"
+      ]
+    },
+    "beach-volleyball": {
+      "category": "sports",
+      "tags": [
+        "beach",
+        "volleyball"
+      ]
+    },
+    "go-game": {
+      "category": "gaming",
+      "tags": [
+        "game",
+        "go"
+      ]
+    },
+    "backgammon": {
+      "category": "gaming",
+      "tags": [
+        "backgammon"
+      ]
+    },
+    "charades": {
+      "category": "gaming",
+      "tags": [
+        "charades"
+      ]
+    },
+    "draw-guess": {
+      "category": "gaming",
+      "tags": [
+        "draw",
+        "guess"
+      ]
+    },
+    "trivia": {
+      "category": "gaming",
+      "tags": [
+        "trivia"
+      ]
+    },
+    "poker": {
+      "category": "gaming",
+      "tags": [
+        "poker"
+      ]
+    },
+    "blackjack": {
+      "category": "gaming",
+      "tags": [
+        "blackjack"
+      ]
+    },
+    "craps": {
+      "category": "gaming",
+      "tags": [
+        "craps"
+      ]
+    },
+    "escape-room": {
+      "category": "gaming",
+      "tags": [
+        "escape",
+        "room"
+      ]
+    },
+    "scavenger-hunt": {
+      "category": "gaming",
+      "tags": [
+        "hunt",
+        "scavenger"
+      ]
+    },
+    "french-horn": {
+      "category": "media",
+      "tags": [
+        "french",
+        "horn"
+      ]
+    },
+    "tuba": {
+      "category": "media",
+      "tags": [
+        "tuba"
+      ]
+    },
+    "trombone": {
+      "category": "media",
+      "tags": [
+        "trombone"
+      ]
+    },
+    "harmonica": {
+      "category": "media",
+      "tags": [
+        "harmonica"
+      ]
+    },
+    "xylophone": {
+      "category": "media",
+      "tags": [
+        "xylophone"
+      ]
+    },
+    "handpan": {
+      "category": "media",
+      "tags": [
+        "handpan"
+      ]
+    },
+    "djembe": {
+      "category": "media",
+      "tags": [
+        "djembe"
+      ]
+    },
+    "tabla": {
+      "category": "media",
+      "tags": [
+        "tabla"
+      ]
+    },
+    "teleprompter": {
+      "category": "media",
+      "tags": [
+        "teleprompter"
+      ]
+    },
+    "boom-mic": {
+      "category": "media",
+      "tags": [
+        "boom",
+        "mic"
+      ]
+    },
+    "oscilloscope": {
+      "category": "devices",
+      "tags": [
+        "oscilloscope"
+      ]
+    },
+    "night-vision": {
+      "category": "devices",
+      "tags": [
+        "night",
+        "vision"
+      ]
+    },
+    "rangefinder": {
+      "category": "devices",
+      "tags": [
+        "rangefinder"
+      ]
+    },
+    "camera-360": {
+      "category": "devices",
+      "tags": [
+        "360",
+        "camera"
+      ]
+    },
+    "smart-plug": {
+      "category": "devices",
+      "tags": [
+        "plug",
+        "smart"
+      ]
+    },
+    "gps-device": {
+      "category": "devices",
+      "tags": [
+        "device",
+        "gps"
+      ]
+    },
+    "walkie-talkie": {
+      "category": "devices",
+      "tags": [
+        "talkie",
+        "walkie"
+      ]
+    },
+    "pager": {
+      "category": "devices",
+      "tags": [
+        "pager"
+      ]
+    },
+    "vault-door": {
+      "category": "security",
+      "tags": [
+        "door",
+        "vault"
+      ]
+    },
+    "key-safe": {
+      "category": "security",
+      "tags": [
+        "key",
+        "safe"
+      ]
+    },
+    "alarm-beacon": {
+      "category": "security",
+      "tags": [
+        "alarm",
+        "beacon"
+      ]
+    },
+    "security-light": {
+      "category": "security",
+      "tags": [
+        "light",
+        "security"
+      ]
+    },
+    "door-sensor": {
+      "category": "security",
+      "tags": [
+        "door",
+        "sensor"
+      ]
+    },
+    "keypad-lock": {
+      "category": "security",
+      "tags": [
+        "keypad",
+        "lock"
+      ]
+    },
+    "cctv-monitor": {
+      "category": "security",
+      "tags": [
+        "cctv",
+        "monitor"
+      ]
+    },
+    "security-guard": {
+      "category": "security",
+      "tags": [
+        "guard",
+        "security"
+      ]
+    },
+    "sledgehammer": {
+      "category": "tools",
+      "tags": [
+        "sledgehammer"
+      ]
+    },
+    "mallet": {
+      "category": "tools",
+      "tags": [
+        "mallet"
+      ]
+    },
+    "bolt-cutter": {
+      "category": "tools",
+      "tags": [
+        "bolt",
+        "cutter"
+      ]
+    },
+    "pipe-cutter": {
+      "category": "tools",
+      "tags": [
+        "cutter",
+        "pipe"
+      ]
+    },
+    "funnel": {
+      "category": "tools",
+      "tags": [
+        "funnel"
+      ]
+    },
+    "oil-can": {
+      "category": "tools",
+      "tags": [
+        "can",
+        "oil"
+      ]
+    },
+    "grease-gun": {
+      "category": "tools",
+      "tags": [
+        "grease",
+        "gun"
+      ]
+    },
+    "cable-tie": {
+      "category": "tools",
+      "tags": [
+        "cable",
+        "tie"
+      ]
+    },
+    "stud-finder": {
+      "category": "tools",
+      "tags": [
+        "finder",
+        "stud"
+      ]
+    },
+    "laser-measure": {
+      "category": "tools",
+      "tags": [
+        "laser",
+        "measure"
+      ]
+    },
+    "opening-hours": {
+      "category": "commerce",
+      "tags": [
+        "hours",
+        "opening"
+      ]
+    },
+    "closed-sign": {
+      "category": "commerce",
+      "tags": [
+        "closed",
+        "sign"
+      ]
+    },
+    "delivery-van": {
+      "category": "commerce",
+      "tags": [
+        "delivery",
+        "van"
+      ]
+    },
+    "courier": {
+      "category": "people",
+      "tags": [
+        "courier"
+      ]
+    },
+    "fragile": {
+      "category": "commerce",
+      "tags": [
+        "fragile"
+      ]
+    },
+    "return-package": {
+      "category": "commerce",
+      "tags": [
+        "package",
+        "return"
+      ]
+    },
+    "gift-wrap": {
+      "category": "commerce",
+      "tags": [
+        "gift",
+        "wrap"
+      ]
+    },
+    "bestseller": {
+      "category": "commerce",
+      "tags": [
+        "bestseller"
+      ]
+    },
+    "priority-mail": {
+      "category": "comms",
+      "tags": [
+        "mail",
+        "priority"
+      ]
+    },
+    "registered-mail": {
+      "category": "comms",
+      "tags": [
+        "mail",
+        "registered"
+      ]
+    },
+    "mailing-list": {
+      "category": "comms",
+      "tags": [
+        "list",
+        "mailing"
+      ]
+    },
+    "fax": {
+      "category": "comms",
+      "tags": [
+        "fax"
+      ]
+    },
+    "ham-radio": {
+      "category": "comms",
+      "tags": [
+        "ham",
+        "radio"
+      ]
+    },
+    "satellite-phone": {
+      "category": "comms",
+      "tags": [
+        "phone",
+        "satellite"
+      ]
+    },
+    "folder-link": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "link"
+      ]
+    },
+    "folder-key": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "key"
+      ]
+    },
+    "file-zip": {
+      "category": "files",
+      "tags": [
+        "file",
+        "zip"
+      ]
+    },
+    "file-pdf": {
+      "category": "files",
+      "tags": [
+        "file",
+        "pdf"
+      ]
+    },
+    "outbox": {
+      "category": "files",
+      "tags": [
+        "outbox"
+      ]
+    },
+    "backup": {
+      "category": "files",
+      "tags": [
+        "backup"
+      ]
+    },
+    "shared-folder": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "shared"
+      ]
+    },
+    "hidden-folder": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "hidden"
+      ]
+    },
+    "recent-folder": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "recent"
+      ]
+    },
+    "zip-folder": {
+      "category": "files",
+      "tags": [
+        "folder",
+        "zip"
+      ]
     }
   }
 }

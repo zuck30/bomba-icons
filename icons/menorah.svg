@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M6 6v8M9.5 6v8M13.5 6v8M17 6v10"/>
+  <path d="M6 14a6 6 0 0 0 11 0"/>
+  <path d="M12 14v4.5"/>
+  <path d="M8 20h8"/>
+  <path d="M6 4.2c.8 1 1.2 1.7 1.2 2.5"/>
+  <path d="M9.5 4.2c.8 1 1.2 1.7 1.2 2.5"/>
+  <path d="M12 3.5c.8 1 1.2 1.7 1.2 2.5"/>
+  <path d="M14.5 4.2c.8 1 1.2 1.7 1.2 2.5"/>
+  <path d="M17 4.2c.8 1 1.2 1.7 1.2 2.5"/>
+  <polygon points="10,18.5 12,18.5 12.8,20.8 11.2,20.2 10.2,21" fill="currentColor" stroke="none"/>
+</svg>
