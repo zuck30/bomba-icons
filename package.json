@@ -1,7 +1,6 @@
 {
   "name": "bomba-icons",
   "version": "1.0.0",
-  "private": true,
   "description": "hand-built inline svg icons and artworks for front-end engineers with good taste in ui.",
   "type": "module",
   "license": "MIT",
@@ -13,5 +12,9 @@
   },
   "main": "framework/react/index.js",
   "react-native": "framework/react-native/index.js",
-  "sideEffects": false
+  "sideEffects": false,
+  "files": [
+    "framework",
+    "icons"
+  ]
 }
