@@ -641,6 +641,21 @@ h6 {
   50%, 100% { opacity: 0; }
 }
 
+.hero-tagline {
+  margin: calc(var(--spacing-2xl) * -0.6) auto var(--spacing-xl);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.hero-tagline span {
+  color: var(--accent);
+}
+
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
