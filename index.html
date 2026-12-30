@@ -169,29 +169,10 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
       </figure>
       </div>
       <div class="framework-wrap">
-      <header class="framework-header">
-        <h3 class="framework-title" id="framework-title">in your framework</h3>
-      </header>
+      <h3 class="framework-title" id="framework-title">in your framework</h3>
       <p class="framework-lede">one set of plain svg files, a snippet for every stack. react and react native ship generated bundles; everywhere else, inline the svg, import it raw, or let your server include the file.</p>
-      <div class="framework-showcase">
-        <div class="framework-tabs" role="tablist" aria-label="frameworks">
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-react" data-framework-tab="react" aria-controls="framework-panel-react" aria-selected="true">react / next.js</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-react-native" data-framework-tab="react-native" aria-controls="framework-panel-react-native" aria-selected="false" tabindex="-1">react native</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-flutter" data-framework-tab="flutter" aria-controls="framework-panel-flutter" aria-selected="false" tabindex="-1">flutter</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-plain" data-framework-tab="plain" aria-controls="framework-panel-plain" aria-selected="false" tabindex="-1">plain html / css</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-vanilla" data-framework-tab="vanilla" aria-controls="framework-panel-vanilla" aria-selected="false" tabindex="-1">vanilla js / typescript</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-web-components" data-framework-tab="web-components" aria-controls="framework-panel-web-components" aria-selected="false" tabindex="-1">web components / lit</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-htmx" data-framework-tab="htmx" aria-controls="framework-panel-htmx" aria-selected="false" tabindex="-1">htmx</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-alpine" data-framework-tab="alpine" aria-controls="framework-panel-alpine" aria-selected="false" tabindex="-1">alpine.js</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-vue" data-framework-tab="vue" aria-controls="framework-panel-vue" aria-selected="false" tabindex="-1">vue / nuxt</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-svelte" data-framework-tab="svelte" aria-controls="framework-panel-svelte" aria-selected="false" tabindex="-1">svelte / sveltekit</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-angular" data-framework-tab="angular" aria-controls="framework-panel-angular" aria-selected="false" tabindex="-1">angular</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-solid" data-framework-tab="solid" aria-controls="framework-panel-solid" aria-selected="false" tabindex="-1">solid / preact / qwik</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-astro" data-framework-tab="astro" aria-controls="framework-panel-astro" aria-selected="false" tabindex="-1">astro</button>
-          <button class="framework-tab" type="button" role="tab" id="framework-tab-server" data-framework-tab="server" aria-controls="framework-panel-server" aria-selected="false" tabindex="-1">server templates</button>
-        </div>
-        <div class="framework-panels">
-          <article class="framework-panel" id="framework-panel-react" role="tabpanel" data-framework-panel="react" aria-labelledby="framework-tab-react">
+      <div class="framework-grid">
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/wireframe-to-ui.svg' | relative_url }}" alt="wireframe to ui artwork" width="400" height="400" loading="lazy">
               <figcaption><code>wireframe-to-ui</code> artwork</figcaption>
@@ -211,7 +192,7 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-react-native" role="tabpanel" data-framework-panel="react-native" aria-labelledby="framework-tab-react-native" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/iphone-18.svg' | relative_url }}" alt="iphone 18 artwork" width="400" height="400" loading="lazy">
               <figcaption><code>iphone-18</code> artwork</figcaption>
@@ -231,7 +212,7 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-flutter" role="tabpanel" data-framework-panel="flutter" aria-labelledby="framework-tab-flutter" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/pixel-10.svg' | relative_url }}" alt="pixel 10 artwork" width="400" height="400" loading="lazy">
               <figcaption><code>pixel-10</code> artwork</figcaption>
@@ -259,7 +240,7 @@ flutter:
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-plain" role="tabpanel" data-framework-panel="plain" aria-labelledby="framework-tab-plain" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/analytics-desk.svg' | relative_url }}" alt="analytics desk artwork" width="400" height="400" loading="lazy">
               <figcaption><code>analytics-desk</code> artwork</figcaption>
@@ -277,7 +258,7 @@ flutter:
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-vanilla" role="tabpanel" data-framework-panel="vanilla" aria-labelledby="framework-tab-vanilla" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/terminal-desk.svg' | relative_url }}" alt="terminal desk artwork" width="400" height="400" loading="lazy">
               <figcaption><code>terminal-desk</code> artwork</figcaption>
@@ -292,7 +273,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-web-components" role="tabpanel" data-framework-panel="web-components" aria-labelledby="framework-tab-web-components" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/responsive-web.svg' | relative_url }}" alt="responsive web artwork" width="400" height="400" loading="lazy">
               <figcaption><code>responsive-web</code> artwork</figcaption>
@@ -306,7 +287,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-htmx" role="tabpanel" data-framework-panel="htmx" aria-labelledby="framework-tab-htmx" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/commerce-flow.svg' | relative_url }}" alt="commerce flow artwork" width="400" height="400" loading="lazy">
               <figcaption><code>commerce-flow</code> artwork</figcaption>
@@ -321,7 +302,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-alpine" role="tabpanel" data-framework-panel="alpine" aria-labelledby="framework-tab-alpine" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/design-system.svg' | relative_url }}" alt="design system artwork" width="400" height="400" loading="lazy">
               <figcaption><code>design-system</code> artwork</figcaption>
@@ -338,7 +319,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-vue" role="tabpanel" data-framework-panel="vue" aria-labelledby="framework-tab-vue" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/macbook-air.svg' | relative_url }}" alt="macbook air artwork" width="400" height="400" loading="lazy">
               <figcaption><code>macbook-air</code> artwork</figcaption>
@@ -355,7 +336,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-svelte" role="tabpanel" data-framework-panel="svelte" aria-labelledby="framework-tab-svelte" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/macbook-pro.svg' | relative_url }}" alt="macbook pro artwork" width="400" height="400" loading="lazy">
               <figcaption><code>macbook-pro</code> artwork</figcaption>
@@ -372,7 +353,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-angular" role="tabpanel" data-framework-panel="angular" aria-labelledby="framework-tab-angular" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/windows-pc.svg' | relative_url }}" alt="windows pc artwork" width="400" height="400" loading="lazy">
               <figcaption><code>windows-pc</code> artwork</figcaption>
@@ -394,7 +375,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-solid" role="tabpanel" data-framework-panel="solid" aria-labelledby="framework-tab-solid" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/linux-pc.svg' | relative_url }}" alt="linux pc artwork" width="400" height="400" loading="lazy">
               <figcaption><code>linux-pc</code> artwork</figcaption>
@@ -415,7 +396,7 @@ document.querySelector('#search-slot').innerHTML = svg;</code></pre>
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-astro" role="tabpanel" data-framework-panel="astro" aria-labelledby="framework-tab-astro" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/mac-mini.svg' | relative_url }}" alt="mac mini artwork" width="400" height="400" loading="lazy">
               <figcaption><code>mac-mini</code> artwork</figcaption>
@@ -433,7 +414,7 @@ import searchSvg from
               </div>
             </div>
           </article>
-          <article class="framework-panel" id="framework-panel-server" role="tabpanel" data-framework-panel="server" aria-labelledby="framework-tab-server" hidden>
+          <article class="framework-panel">
             <figure class="framework-art">
               <img src="{{ '/artworks/credit-cards.svg' | relative_url }}" alt="credit cards artwork" width="400" height="400" loading="lazy">
               <figcaption><code>credit-cards</code> artwork</figcaption>
@@ -450,7 +431,6 @@ go:      {{ template "search.svg" . }}{% endraw %}</code></pre>
               </div>
             </div>
           </article>
-        </div>
       </div>
     </div>
   </div>

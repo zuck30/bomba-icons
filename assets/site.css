@@ -1403,12 +1403,7 @@ code {
   margin: var(--spacing-xl) auto 0;
 }
 
-/* heading mirrors the usage section header: centered, large mono, underlined */
-.framework-header {
-  text-align: center;
-  margin-bottom: var(--spacing-sm);
-}
-
+/* heading mirrors the usage section heading: large mono title, underlined */
 .framework-title {
   font-family: var(--font-mono);
   font-size: clamp(1.4rem, 3vw, 1.9rem);
@@ -1421,101 +1416,38 @@ code {
   gap: var(--spacing-sm);
   text-decoration: underline;
   text-underline-offset: 4px;
+  margin-bottom: var(--spacing-sm);
 }
 
 .framework-lede {
   max-width: 660px;
-  margin: 0 auto var(--spacing-xl);
-  text-align: center;
+  margin-bottom: var(--spacing-xl);
   font-family: var(--font-content);
   font-size: 0.95rem;
   line-height: 1.7;
   color: var(--text-secondary);
 }
 
-/* exhibit frame, like the usage desk: a bordered panel with a tab dock on top */
-.framework-showcase {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-md);
-  padding: var(--spacing-lg);
-}
-
-.framework-tabs {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-  margin-bottom: var(--spacing-lg);
-}
-
-/* big high-contrast pills, readable in both themes (selected = filled blue, like the usage dock tabs) */
-.framework-tab {
-  min-height: 44px;
-  padding: 0.55rem 1.05rem;
-  font-family: var(--font-btn);
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--text-primary);
-  background: var(--bg-card);
-  border: 2px solid var(--border-hover);
-  border-radius: var(--radius-full);
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-}
-
-.framework-tab:hover {
-  border-color: var(--y-blue);
-}
-
-.framework-tab[aria-selected='true'] {
-  color: var(--y-ink);
-  border-color: var(--y-blue);
-  background: var(--y-blue);
-  cursor: default;
-}
-
-.framework-tab:focus-visible {
-  outline: 2px solid var(--y-blue);
-  outline-offset: 2px;
-}
-
-/* stacked like the usage desk: artwork figure first, its doc directly below the buttons */
-.framework-panel {
+/* old simple docs grid: every framework visible, artwork on top, doc below it */
+.framework-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--spacing-lg);
-  animation: framework-in 0.35s ease both;
+  align-items: start;
 }
 
-.framework-panel[hidden] {
-  display: none;
-}
-
-@keyframes framework-in {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.framework-panel {
+  min-width: 0;
 }
 
 .framework-art {
   margin: 0;
-  width: min(560px, 100%);
 }
 
 .framework-art img {
   display: block;
   width: 100%;
-  height: 300px;
+  height: 210px;
   object-fit: contain;
   padding: var(--spacing-sm);
   background: var(--bg-card);
@@ -1543,7 +1475,7 @@ code {
 }
 
 .framework-panel-body {
-  width: min(760px, 100%);
+  margin-top: var(--spacing-sm);
 }
 
 .framework-panel-body h4 {
@@ -2965,16 +2897,12 @@ dialog.dialog[open] {
     grid-template-columns: 1fr;
   }
 
-  .framework-panel {
+  .framework-grid {
     grid-template-columns: 1fr;
   }
 
-  .framework-showcase {
-    padding: var(--spacing-md);
-  }
-
   .framework-art img {
-    height: 240px;
+    height: 190px;
   }
 }
 
@@ -3195,11 +3123,6 @@ dialog.dialog[open] {
 
   .icon-pagination-controls {
     justify-content: center;
-  }
-
-  .framework-tab {
-    padding-inline: 0.85rem;
-    font-size: 0.62rem;
   }
 
   .wrapper {
