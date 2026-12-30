@@ -38,10 +38,5 @@
   <rect x="252" y="286" width="56" height="22" rx="5" fill="#DCE9F0"/>
   <rect x="262" y="293" width="36" height="3" rx="1.5" fill="#9FB4C2"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 52 212)">
-    <rect x="30" y="194" width="46" height="40" rx="3" fill="#F1C74F"/>
-    <path d="M37 206h26M37 215h19M37 224h13" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   </svg>

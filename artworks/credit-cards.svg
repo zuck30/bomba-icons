@@ -76,10 +76,5 @@
     <rect x="130" y="202" width="30" height="4" rx="2" fill="#FFFFFF" opacity=".3"/>
   </g>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 52 292)">
-    <rect x="30" y="274" width="44" height="38" rx="3" fill="#F1C74F"/>
-    <path d="M37 285h26M37 294h18M37 303h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   </svg>

@@ -91,9 +91,4 @@
   <!-- trackpad -->
   <rect x="280" y="294" width="34" height="24" rx="4" fill="#DCE9F0" stroke="#A9C4D3" stroke-width="2"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 44 254)">
-    <rect x="26" y="236" width="36" height="36" rx="3" fill="#F1C74F"/>
-    <path d="M33 246h22M33 253h22M33 260h14" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 </svg>

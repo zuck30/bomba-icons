@@ -88,11 +88,6 @@
   <circle cx="307" cy="235" r="3" fill="#FFFFFF" opacity=".5"/>
   <rect x="277" y="253" width="20" height="2.5" rx="1.25" fill="#FFFFFF" opacity=".5"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(9 359 133)">
-    <rect x="342" y="116" width="34" height="34" rx="3" fill="#F1C74F"/>
-    <path d="M349 126h20M349 132.5h20M349 139h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   <!-- stylus -->
   <g transform="rotate(-10 206 308)">

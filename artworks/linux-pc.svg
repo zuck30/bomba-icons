@@ -61,9 +61,4 @@
   <circle cx="327" cy="235" r="2.2" fill="#0E2233"/>
   <polygon points="322,247 316,242 328,242" fill="#F47D41"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 52 292)">
-    <rect x="30" y="274" width="44" height="38" rx="3" fill="#F1C74F"/>
-    <path d="M37 285h26M37 294h18M37 303h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 </svg>

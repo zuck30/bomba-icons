@@ -54,10 +54,5 @@
   <path d="M68 166a44 44 0 0 1 0 64" fill="none" stroke="#F47D41" stroke-width="4" stroke-linecap="round" opacity=".8"/>
   <path d="M316 190a26 26 0 0 0 0 36" fill="none" stroke="#88CBE4" stroke-width="4" stroke-linecap="round"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-7 54 284)">
-    <rect x="32" y="266" width="46" height="40" rx="3" fill="#F1C74F"/>
-    <path d="M39 278h26M39 287h18M39 296h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   </svg>

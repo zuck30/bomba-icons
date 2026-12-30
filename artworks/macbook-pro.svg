@@ -55,6 +55,7 @@
   <rect x="195" y="207.5" width="10" height="10" rx="3" fill="#FFFFFF" opacity=".9"/>
   <rect x="210" y="207.5" width="10" height="10" rx="3" fill="#88CBE4"/>
   <rect x="225" y="207.5" width="10" height="10" rx="3" fill="#F47D41"/>
+  <path d="M150 226l14-4 14 2 16-5 14 3 16-3" fill="none" stroke="#F1C74F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
 
   <!-- base -->
   <polygon points="44,240 356,240 378,282 22,282" fill="url(#bmK-metal)"/>
@@ -71,9 +72,4 @@
   <rect x="22" y="282" width="356" height="12" rx="5" fill="#8FA6B4"/>
   <rect x="188" y="282" width="24" height="4" rx="2" fill="#5E7A8E"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 322 296)">
-    <rect x="300" y="278" width="44" height="38" rx="3" fill="#F1C74F"/>
-    <path d="M307 289h26M307 298h18M307 307h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 </svg>

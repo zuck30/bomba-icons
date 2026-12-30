@@ -45,11 +45,6 @@
   <rect x="128" y="202" width="24" height="10" fill="#07465F"/>
   <rect x="104" y="212" width="72" height="8" rx="4" fill="#07465F"/>
 
-  <!-- sticky note on monitor corner -->
-  <g transform="rotate(-10 222 92)">
-    <rect x="202" y="74" width="40" height="36" rx="3" fill="#F1C74F"/>
-    <path d="M208 85h24M208 93h17M208 101h11" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   <!-- tower -->
   <rect x="268" y="96" width="64" height="148" rx="8" fill="#0E2A3A"/>

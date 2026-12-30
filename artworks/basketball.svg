@@ -25,11 +25,6 @@
     <circle cx="176" cy="146" r="2.4"/><circle cx="142" cy="180" r="2.4"/>
   </g>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 52 292)">
-    <rect x="30" y="274" width="46" height="40" rx="3" fill="#F1C74F"/>
-    <path d="M37 286h26M37 295h18M37 304h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   <!-- motion lines -->
   <path d="M288 210h34M284 238h26" fill="none" stroke="#07465F" stroke-width="3" stroke-linecap="round" opacity=".5"/>

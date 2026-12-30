@@ -53,9 +53,4 @@
     <circle cx="312" cy="292" r="4" fill="#B9CBD6"/>
   </g>
 
-  <!-- sticky note -->
-  <g transform="rotate(-8 56 284)">
-    <rect x="34" y="266" width="46" height="40" rx="3" fill="#F1C74F"/>
-    <path d="M41 278h26M41 287h18M41 296h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 </svg>

@@ -21,10 +21,5 @@
   <ellipse cx="308" cy="330" rx="5" ry="2.5" fill="#7FA3B8"/>
   <ellipse cx="248" cy="331" rx="6" ry="3" fill="#9FB4C2"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-7 52 292)">
-    <rect x="30" y="274" width="46" height="40" rx="3" fill="#F1C74F"/>
-    <path d="M37 286h26M37 295h18M37 304h12" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
 </svg>

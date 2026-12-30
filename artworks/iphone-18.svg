@@ -52,12 +52,8 @@
     <circle cx="177" cy="227" r="2.5" fill="#F47D41"/>
     <rect x="184" y="225.5" width="34" height="3" rx="1.5" fill="#FFFFFF" opacity=".5"/>
   </g>
+  <path d="M172 248l10-6 10 3 12-7 11 2 12-5" fill="none" stroke="#F1C74F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="188" y="258" width="32" height="3.5" rx="1.75" fill="#FFFFFF" opacity=".85"/>
 
-  <!-- sticky note -->
-  <g transform="rotate(-7 58 282)">
-    <rect x="34" y="264" width="48" height="42" rx="3" fill="#F1C74F"/>
-    <path d="M41 276h28M41 285h20M41 294h14" fill="none" stroke="#B58A20" stroke-width="2" stroke-linecap="round"/>
-  </g>
 
   </svg>
