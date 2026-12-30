@@ -87,6 +87,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
       </div>
 
 <figure class="desk-stage">
+        <div class="desk-stage-media">
         <img src="{{ '/assets/images/usage-desk.png' | relative_url }}" alt="" aria-hidden="true" width="1800" height="1150">
         <pre class="usage-code desk-screen-code" tabindex="0" aria-label="code example on the macbook screen"><code data-code-panel="html"><span class="c">&lt;!-- inline; size it and tint it with css --&gt;</span>
 <span class="t">&lt;button</span> <span class="a">class</span>=<span class="s">"icon-btn"</span> <span class="a">aria-label</span>=<span class="s">"search"</span><span class="t">&gt;</span>
@@ -125,6 +126,7 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
   <span class="t">&lt;/svg&gt;</span>
 <span class="t">&lt;/figure&gt;</span></code></pre>
         <button class="desk-hotspot" id="desk-mini" type="button" aria-label="show the artwork example on the macbook screen" title="mac mini: show artwork example"></button>
+        </div>
         <figcaption class="desk-dock">
           <div class="code-tabs" role="tablist" aria-label="usage examples">
             <button class="code-tab" type="button" role="tab" data-code-tab="html" aria-selected="true">html</button>
@@ -137,7 +139,19 @@ description: stroke icons and layered inline svg scenes for front-end engineers 
           <filter id="glass-refract" x="-10%" y="-10%" width="120%" height="120%">
             <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="soft" />
             <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='64'><defs><radialGradient id='g' cx='50%' cy='50%' r='50%'><stop offset='60%' stop-color='%23808080'/><stop offset='100%' stop-color='%23000'/></radialGradient></defs><rect width='160' height='64' fill='url(%23g)'/></svg>" result="map" />
-            <feDisplacementMap in="soft" in2="map" scale="18" xChannelSelector="R" yChannelSelector="G" />
+            <feDisplacementMap in="soft" in2="map" scale="30" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+          <filter id="glass-refract-aberration" x="-10%" y="-10%" width="120%" height="120%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="soft" />
+            <feImage href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='64'><defs><radialGradient id='g' cx='50%' cy='50%' r='50%'><stop offset='60%' stop-color='%23808080'/><stop offset='100%' stop-color='%23000'/></radialGradient></defs><rect width='160' height='64' fill='url(%23g)'/></svg>" result="map" />
+            <feDisplacementMap in="soft" in2="map" scale="30" xChannelSelector="R" yChannelSelector="G" result="disp" />
+            <feColorMatrix in="disp" type="matrix" values="1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" result="redraw" />
+            <feOffset in="redraw" dx="2.5" dy="0" result="red" />
+            <feColorMatrix in="disp" type="matrix" values="0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 0" result="green" />
+            <feColorMatrix in="disp" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 0" result="blueRaw" />
+            <feOffset in="blueRaw" dx="-2.5" dy="0" result="blue" />
+            <feBlend in="green" in2="red" mode="screen" result="rg" />
+            <feBlend in="rg" in2="blue" mode="screen" />
           </filter>
         </svg>
       </figure>

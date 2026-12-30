@@ -741,6 +741,16 @@
     });
   });
 
+  var deskDock = $('.desk-dock');
+  if (deskDock) deskDock.addEventListener('pointermove', function (e) {
+    var control = e.target.closest('.code-tab, .code-copy');
+    if (!control) return;
+    var rect = control.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    control.style.setProperty('--mx', ((e.clientX - rect.left) / rect.width * 100) + '%');
+    control.style.setProperty('--my', ((e.clientY - rect.top) / rect.height * 100) + '%');
+  });
+
   var deskMini = $('#desk-mini');
   if (deskMini) deskMini.addEventListener('click', function () {
     usageCurrent = 'artwork';
