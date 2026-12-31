@@ -22,7 +22,7 @@ styles live in `sources/styles.json`; `line` is the default in `icons/`, and `du
 
 - duotone adds a light wash to closed body shapes: `fill="currentColor" fill-opacity="0.18" data-duo=""`. preserve existing solid accents (`fill="currentColor" stroke="none"`) as they are; never put `data-duo` on them.
 - start from `node scripts/derive-duotone.mjs <name> ...` (or `--all`, `--category <id>`, `--force`), then review the result at 32px and 16px and hand-fix any glyph whose wash reads wrong. committed svgs are the source of truth; the script is only a first pass.
-- glyphs with no closed body to wash stay pure line. do not invent a backing shape just to force a fill.
+- glyphs with no closed body to wash stay pure line. do not invent a backing shape just to force a fill. glyphs listed under `openFill` in `sources/duotone-overrides.json` are the reviewed exceptions where washing their open paths reads well.
 - a non-default style may be partial while a batch is in progress, but the goal is full coverage. `npm run verify` reports each style's coverage.
 
 ### texture

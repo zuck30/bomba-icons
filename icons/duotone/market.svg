@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M4.5 10.5c1-2 2.5-3 4-3h7c1.5 0 3 1 4 3"/>
-  <path d="M4.5 10.5l1 8M19.5 10.5l-1 8"/>
-  <path d="M5.5 18.5h13"/>
-  <path d="M8 10.5v8M12 10.5v8M16 10.5v8"/>
-  <path d="M7 7.5V5.5M12 7.5V5.2M17 7.5V5.5"/>
+  <path d="M4.5 10.5c1-2 2.5-3 4-3h7c1.5 0 3 1 4 3" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <path d="M4.5 10.5l1 8M19.5 10.5l-1 8" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <path d="M5.5 18.5h13" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <path d="M8 10.5v8M12 10.5v8M16 10.5v8" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <path d="M7 7.5V5.5M12 7.5V5.2M17 7.5V5.5" fill="currentColor" fill-opacity="0.18" data-duo=""/>
 </svg>

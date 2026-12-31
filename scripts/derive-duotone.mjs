@@ -10,6 +10,9 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const meta = JSON.parse(fs.readFileSync(path.join(root, 'sources', 'icons.json'), 'utf8'));
+const overridesPath = path.join(root, 'sources', 'duotone-overrides.json');
+const overrides = fs.existsSync(overridesPath) ? JSON.parse(fs.readFileSync(overridesPath, 'utf8')) : {};
+const openFill = new Set(overrides.openFill || []);
 const args = process.argv.slice(2);
 const force = args.includes('--force');
 const all = args.includes('--all');
@@ -63,6 +66,7 @@ for (const name of names) {
       const d = (tag.match(/\bd="([^"]*)"/) || [])[1] || '';
       closed = /[zZ]/.test(d);
     }
+    if (openFill.has(name) && tagName !== 'line') closed = true;
     if (!isSolid && closed && !hasFill) {
       tag = tag.replace(/\s*\/?>$/, ' fill="currentColor" fill-opacity="0.18" data-duo=""/>');
     }
