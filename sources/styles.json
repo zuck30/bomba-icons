@@ -19,6 +19,13 @@
       "blurb": "heavier hand-drawn monoline",
       "dir": "icons/bold",
       "stroke": 2.25
+    },
+    {
+      "id": "solid",
+      "label": "solid",
+      "blurb": "filled silhouettes (curated starter set)",
+      "dir": "icons/solid",
+      "stroke": 2.25
     }
   ]
 }

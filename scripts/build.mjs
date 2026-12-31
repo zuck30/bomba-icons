@@ -15,6 +15,7 @@ function fail(message) {
   process.exit(1);
 }
 
+const pkg = JSON.parse(read('package.json'));
 const iconMeta = JSON.parse(read('sources', 'icons.json'));
 const styleMeta = JSON.parse(read('sources', 'styles.json'));
 const iconFiles = listSvg('icons');
@@ -75,7 +76,7 @@ const icons = Object.entries(iconMeta.icons)
 
 const iconsData = {
   name: 'bomba-icons',
-  version: '1.0.0',
+  version: pkg.version,
   grid: 24,
   stroke: 1.75,
   count: icons.length,

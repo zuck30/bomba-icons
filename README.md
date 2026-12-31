@@ -16,11 +16,12 @@ Hand-drawn stroke icons for front-end interfaces, as plain SVG files with transp
 
 ## Styles
 
-Every icon ships in three styles on the same 24 × 24 grid:
+Every icon ships in the hand-drawn styles on the same 24 × 24 grid, plus a growing solid starter set:
 
 - **line** (default): the original hand-drawn monoline in `icons/<name>.svg`.
 - **duotone**: the same line with a light `currentColor` wash on its closed body shapes in `icons/duotone/<name>.svg`. The wash uses `fill="currentColor" fill-opacity="0.18"` and a `data-duo` hook, so it tints with the glyph and can be restyled with CSS. Glyphs without a closed body stay pure line.
 - **bold**: the same geometry with a heavier `2.25` stroke in `icons/bold/<name>.svg`.
+- **solid**: a curated starter set of filled silhouettes in `icons/solid/<name>.svg` (27 icons today). Icons without a solid version fall back to line in the gallery.
 
 ## Examples
 
@@ -164,7 +165,7 @@ import { Search } from 'bomba-icons/duotone';
 <Search width={32} height={32} duotoneColor="#88CBE4" duotoneOpacity={0.22} />
 ```
 
-The plain SVG equivalent lives at `icons/duotone/search.svg`; override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`. The bold style works the same way from `bomba-icons/bold` (plain SVGs at `icons/bold/search.svg`): `import { Search } from 'bomba-icons/bold';`.
+The plain SVG equivalent lives at `icons/duotone/search.svg`; override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`. Bold and solid work the same way: `import { Search } from 'bomba-icons/bold';` for the heavier stroke, or `import { Search } from 'bomba-icons/solid';` for the filled starter set.
 
 ### React Native
 
@@ -389,7 +390,7 @@ Only mark the result as safe HTML (`html_safe`, `raw`, `<%-`) for these trusted 
 
 ## Gallery
 
-The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, switches between the line, duotone and bold styles, and copies SVG or JSX. It supports deep links such as `#icon/search`, `#icon/duotone/search` and `#icon/bold/search`, light and dark themes, and a `⌘K` command palette.
+The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, switches between the line, duotone, bold and solid styles, and copies SVG or JSX. It supports deep links such as `#icon/search`, `#icon/duotone/search` and `#icon/bold/search`, light and dark themes, and a `⌘K` command palette.
 
 ## Development
 
@@ -408,7 +409,7 @@ Pushes to `main` deploy the gallery to GitHub Pages through `.github/workflows/j
 
 Add `icons/<name>.svg` in kebab-case with the root attributes shown above. Allowed elements are `path`, `circle`, `rect`, `ellipse`, `line`, `polyline` and `polygon`. Keep `stroke="currentColor"`, `stroke-width="1.75"`, round caps and joins, and no inline hex, IDs, classes, gradients or text. Filled dots use `fill="currentColor" stroke="none"`.
 
-Add the icon to `sources/icons.json` with a `category` and `tags`. For the duotone style, start with `node scripts/derive-duotone.mjs <name>` (or `npm run derive:duotone -- <name>`) and review `icons/duotone/<name>.svg`; derive bold with `node scripts/derive-bold.mjs <name>` (or `npm run derive:bold -- <name>`). Then run `npm run verify` and `npm run generate:frameworks`.
+Add the icon to `sources/icons.json` with a `category` and `tags`. For the duotone style, start with `node scripts/derive-duotone.mjs <name>` (or `npm run derive:duotone -- <name>`) and review `icons/duotone/<name>.svg`; derive bold with `node scripts/derive-bold.mjs <name>` (or `npm run derive:bold -- <name>`). If the glyph reads as a clean silhouette when filled, add it with `node scripts/derive-solid.mjs <name>` (or `npm run derive:solid -- <name>`) and add its name to `sources/solid-icons.json`. Then run `npm run verify` and `npm run generate:frameworks`.
 
 ## License
 

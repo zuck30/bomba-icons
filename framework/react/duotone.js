@@ -436,10 +436,10 @@ export const Ammonite = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Amphitheater = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-    <path d="M5 9.5h14"/>
-    <path d="M6.5 13h11M8 16.5h8"/>
-    <path d="M5 9.5c0 5 3 8.5 7 8.5s7-3.5 7-8.5"/>
-    <path d="M8 9.5V7M12 9.5V6.5M16 9.5V7"/>
+    <path d="M5 9.5h14" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <path d="M6.5 13h11M8 16.5h8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <path d="M5 9.5c0 5 3 8.5 7 8.5s7-3.5 7-8.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <path d="M8 9.5V7M12 9.5V6.5M16 9.5V7" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </svg>
 );
 
@@ -1451,10 +1451,10 @@ export const Banner = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const Banyan = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>
-    <path d="M9 20.5c-.5-4 .5-7.5 3-10 2.5 2.5 3.5 6 3 10"/>
-    <path d="M11 11C8 9 6 9.5 4.5 11.5M13 11c3-2 5-1.5 6.5.5"/>
-    <path d="M8 11v5M16 11v5M12 10v6"/>
-    <path d="M5 20.5h14"/>
+    <path d="M9 20.5c-.5-4 .5-7.5 3-10 2.5 2.5 3.5 6 3 10" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <path d="M11 11C8 9 6 9.5 4.5 11.5M13 11c3-2 5-1.5 6.5.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <path d="M8 11v5M16 11v5M12 10v6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <path d="M5 20.5h14" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </svg>
 );
 

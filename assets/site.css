@@ -957,12 +957,34 @@ h6 {
   }
 }
 
+@media (max-width: 600px) {
+  .style-switch-wrap {
+    gap: 0.4rem;
+  }
+  .glass-switch {
+    padding: 4px;
+    gap: 1px;
+  }
+  .glass-switch-thumb {
+    top: 4px;
+    bottom: 4px;
+    left: 4px;
+    width: calc((100% - 8px - (var(--style-count) - 1) * 1px) / var(--style-count));
+    transform: translateX(calc(var(--style-index) * (100% + 1px)));
+  }
+  .glass-switch button {
+    min-width: 78px;
+    height: 42px;
+    padding: 0 0.4rem;
+    font-size: 0.72rem;
+  }
+}
+
 @media (max-width: 480px) {
   .glass-switch button {
-    min-width: 100px;
-    height: 44px;
-    padding: 0 0.8rem;
-    font-size: 0.74rem;
+    min-width: 70px;
+    padding: 0 0.3rem;
+    font-size: 0.68rem;
   }
 }
 
