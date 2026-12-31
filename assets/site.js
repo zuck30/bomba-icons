@@ -173,7 +173,10 @@
       if (styleControlWrap) styleControlWrap.hidden = true;
       return;
     }
-    styleControl.innerHTML = STYLE_DATA.map(function (s) {
+    var activeIndex = Math.max(0, STYLE_DATA.findIndex(function (s) { return s.id === iconState.style; }));
+    styleControl.style.setProperty('--style-count', STYLE_DATA.length);
+    styleControl.style.setProperty('--style-index', activeIndex);
+    styleControl.innerHTML = '<span class="glass-switch-thumb" aria-hidden="true"></span>' + STYLE_DATA.map(function (s) {
       var count = s.complete ? (s.count || ICON_DATA.icons.length) + ' icons' : (s.count || 0) + ' of ' + ICON_DATA.icons.length + ' icons';
       return '<button type="button" data-icon-style="' + esc(s.id) + '" aria-pressed="' + (s.id === iconState.style ? 'true' : 'false') + '" title="' + esc((s.blurb || s.label) + ' (' + count + ')') + '">' + esc(s.label) + '</button>';
     }).join('');
