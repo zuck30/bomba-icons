@@ -789,6 +789,12 @@ h6 {
   margin: -0.35rem 0 var(--spacing-md);
 }
 
+.style-switch-wrap .control-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
 .glass-switch {
   --style-count: 2;
   --style-index: 0;
@@ -806,8 +812,8 @@ h6 {
   grid-auto-columns: 1fr;
   align-items: center;
   gap: 2px;
-  padding: 4px;
-  border-radius: 999px;
+  padding: 5px;
+  border-radius: 15px;
   background: var(--glass-surface);
   -webkit-backdrop-filter: saturate(1.5) blur(8px);
   backdrop-filter: saturate(1.5) blur(8px);
@@ -852,12 +858,12 @@ h6 {
 
 .glass-switch-thumb {
   position: absolute;
-  top: 4px;
-  bottom: 4px;
-  left: 4px;
+  top: 5px;
+  bottom: 5px;
+  left: 5px;
   z-index: 1;
-  width: calc((100% - 8px - (var(--style-count) - 1) * 2px) / var(--style-count));
-  border-radius: 999px;
+  width: calc((100% - 10px - (var(--style-count) - 1) * 2px) / var(--style-count));
+  border-radius: 10px;
   background: linear-gradient(180deg, var(--glass-thumb-top), var(--glass-thumb-bottom));
   box-shadow:
     0 2px 8px rgba(0, 0, 0, 0.14),
@@ -870,19 +876,19 @@ h6 {
 .glass-switch button {
   position: relative;
   z-index: 2;
-  min-width: 86px;
-  height: 36px;
-  padding: 0 1rem;
-  font-family: var(--font-btn);
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
+  min-width: 112px;
+  height: 46px;
+  padding: 0 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   line-height: 1;
   text-transform: uppercase;
   color: var(--text-secondary);
   background: transparent;
   border: 0;
-  border-radius: 999px;
+  border-radius: 10px;
   cursor: pointer;
   transition:
     color 180ms ease,
@@ -950,8 +956,10 @@ h6 {
 
 @media (max-width: 480px) {
   .glass-switch button {
-    min-width: 78px;
+    min-width: 100px;
+    height: 44px;
     padding: 0 0.8rem;
+    font-size: 0.74rem;
   }
 }
 
@@ -2000,7 +2008,7 @@ code {
   padding: 0.7rem 0.8rem;
   background: var(--glass-surface);
   border: 0;
-  border-radius: 999px;
+  border-radius: 20px;
   -webkit-backdrop-filter: saturate(1.8) blur(6px);
   backdrop-filter: saturate(1.8) blur(6px);
   box-shadow:
@@ -2060,7 +2068,7 @@ code {
   overflow: hidden;
   min-height: 52px;
   padding: 0.6rem 1.05rem 0.55rem;
-  border-radius: 999px;
+  border-radius: 11px;
   transition:
     transform 350ms cubic-bezier(0.34, 1.56, 0.64, 1),
     background-color 0.3s ease-in-out,
