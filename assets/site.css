@@ -3220,3 +3220,17 @@ dialog.dialog[open] {
     scroll-behavior: auto !important;
   }
 }
+
+/* keep the current page nav item in the same ink as its neighbours, like bomba art */
+.nav-item[aria-current='page'] {
+  color: var(--nav-ink);
+}
+.nav-item[aria-current='page']:hover {
+  color: var(--y-blue);
+}
+.nav-item[aria-current='page'] .nav-ico {
+  color: var(--nav-ink);
+}
+.nav-item:hover .nav-ico {
+  color: var(--y-blue);
+}
