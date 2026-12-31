@@ -12,6 +12,13 @@
       "label": "duotone",
       "blurb": "hand-drawn line with a tinted wash",
       "dir": "icons/duotone"
+    },
+    {
+      "id": "bold",
+      "label": "bold",
+      "blurb": "heavier hand-drawn monoline",
+      "dir": "icons/bold",
+      "stroke": 2.25
     }
   ]
 }

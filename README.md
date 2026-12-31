@@ -17,10 +17,11 @@ Hand-drawn stroke icons and layered inline SVG scenes for front-end interfaces, 
 
 ## Styles
 
-Every icon ships in two styles on the same 24 × 24 grid:
+Every icon ships in three styles on the same 24 × 24 grid:
 
 - **line** (default): the original hand-drawn monoline in `icons/<name>.svg`.
 - **duotone**: the same line with a light `currentColor` wash on its closed body shapes in `icons/duotone/<name>.svg`. The wash uses `fill="currentColor" fill-opacity="0.18"` and a `data-duo` hook, so it tints with the glyph and can be restyled with CSS. Glyphs without a closed body stay pure line.
+- **bold**: the same geometry with a heavier `2.25` stroke in `icons/bold/<name>.svg`.
 
 ## Examples
 
@@ -164,7 +165,7 @@ import { Search } from 'bomba-icons/duotone';
 <Search width={32} height={32} duotoneColor="#88CBE4" duotoneOpacity={0.22} />
 ```
 
-The plain SVG equivalent lives at `icons/duotone/search.svg`; override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`.
+The plain SVG equivalent lives at `icons/duotone/search.svg`; override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`. The bold style works the same way from `bomba-icons/bold` (plain SVGs at `icons/bold/search.svg`): `import { Search } from 'bomba-icons/bold';`.
 
 ### React Native
 
@@ -408,7 +409,7 @@ Pushes to `main` deploy the gallery to GitHub Pages through `.github/workflows/j
 
 Add `icons/<name>.svg` in kebab-case with the root attributes shown above. Allowed elements are `path`, `circle`, `rect`, `ellipse`, `line`, `polyline` and `polygon`. Keep `stroke="currentColor"`, `stroke-width="1.75"`, round caps and joins, and no inline hex, IDs, classes, gradients or text. Filled dots use `fill="currentColor" stroke="none"`.
 
-Add the icon to `sources/icons.json` with a `category` and `tags`. For the duotone style, start with `node scripts/derive-duotone.mjs <name>` (or `npm run derive:duotone -- <name>`), review `icons/duotone/<name>.svg`, then run `npm run verify` and `npm run generate:frameworks`.
+Add the icon to `sources/icons.json` with a `category` and `tags`. For the duotone style, start with `node scripts/derive-duotone.mjs <name>` (or `npm run derive:duotone -- <name>`) and review `icons/duotone/<name>.svg`; derive bold with `node scripts/derive-bold.mjs <name>` (or `npm run derive:bold -- <name>`). Then run `npm run verify` and `npm run generate:frameworks`.
 
 ## Adding an Artwork
 

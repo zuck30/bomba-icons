@@ -9,7 +9,8 @@
     "check": "node scripts/check-svg.mjs && node scripts/check-icons.mjs",
     "verify": "npm run build && npm run check",
     "generate:frameworks": "node scripts/generate-frameworks.mjs",
-    "derive:duotone": "node scripts/derive-duotone.mjs"
+    "derive:duotone": "node scripts/derive-duotone.mjs",
+    "derive:bold": "node scripts/derive-bold.mjs"
   },
   "main": "framework/react/index.js",
   "react-native": "framework/react-native/index.js",
@@ -21,6 +22,10 @@
     "./duotone": {
       "react-native": "./framework/react-native/duotone.js",
       "default": "./framework/react/duotone.js"
+    },
+    "./bold": {
+      "react-native": "./framework/react-native/bold.js",
+      "default": "./framework/react/bold.js"
     },
     "./icons/*": "./icons/*",
     "./framework/*": "./framework/*",

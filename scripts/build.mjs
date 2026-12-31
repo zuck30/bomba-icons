@@ -110,6 +110,7 @@ const iconsData = {
       blurb: style.blurb || '',
       default: Boolean(style.default),
       dir: style.dir,
+      stroke: style.stroke || 1.75,
       count,
       complete: count === icons.length,
     };

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M12 20.5V7"/>
+  <path d="M8.5 20.5a3.5 3.5 0 0 1 0-7"/>
+  <path d="M15.5 20.5a3.5 3.5 0 0 1 0-7"/>
+  <polygon points="7,9 8.5,11 7,13.5 5.5,11"/>
+  <polygon points="17,9 18.5,11 17,13.5 15.5,11"/>
+</svg>

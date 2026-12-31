@@ -90,7 +90,7 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
           <li>
             <div>
               <h3>reference</h3>
-              <p>load <code>icons/&lt;name&gt;.svg</code>, <code>icons/duotone/&lt;name&gt;.svg</code> or <code>artworks/&lt;name&gt;.svg</code> from a bundler, cdn or <code>&lt;img&gt;</code>. icons ship at 24 × 24; override size in css when needed.</p>
+              <p>load <code>icons/&lt;name&gt;.svg</code>, <code>icons/duotone/&lt;name&gt;.svg</code>, <code>icons/bold/&lt;name&gt;.svg</code> or <code>artworks/&lt;name&gt;.svg</code> from a bundler, cdn or <code>&lt;img&gt;</code>. icons ship at 24 × 24; override size in css when needed.</p>
             </div>
           </li>
           <li>
@@ -200,7 +200,7 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
           <article class="framework-panel" id="framework-panel-react" role="tabpanel" data-framework-panel="react" aria-labelledby="framework-tab-react">
             <div class="framework-panel-body">
               <h4>react / next.js</h4>
-              <p>install from npm, then import components by name. they work in next.js server components with no client directive needed. tint with css <code>color</code>.</p>
+              <p>install from npm, then import components by name. <code>bomba-icons</code> is line, <code>/duotone</code> adds the wash, and <code>/bold</code> uses the heavier stroke. they work in next.js server components with no client directive needed. tint with css <code>color</code>.</p>
               <div class="snippet">
                 <pre><code>npm install bomba-icons</code></pre>
                 <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
@@ -209,6 +209,12 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
                 <pre><code>import { Search } from 'bomba-icons';
 
 &lt;Search width={32} height={32} /&gt;</code></pre>
+                <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
+              </div>
+              <div class="snippet">
+                <pre><code>import { Search } from 'bomba-icons/duotone';
+
+&lt;Search width={32} height={32} duotoneColor="#6DBBE8" /&gt;</code></pre>
                 <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
               </div>
             </div>

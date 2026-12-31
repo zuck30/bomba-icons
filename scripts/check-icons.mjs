@@ -33,6 +33,8 @@ let failed = 0;
 for (const style of dirs) {
   const dir = style.dir;
   const failedBefore = failed;
+  const stroke = String(style.stroke || 1.75);
+  const strokeRe = new RegExp(`stroke-width="${stroke.replace('.', '\\.')}"`);
   const files = listSvg(dir);
   totalFiles += files.length;
   const names = files;
@@ -54,7 +56,7 @@ for (const style of dirs) {
         [/height="24"/, 'height="24"'],
         [/fill="none"/, 'fill="none"'],
         [/stroke="currentColor"/, 'stroke="currentColor"'],
-        [/stroke-width="1\.75"/, 'stroke-width="1.75"'],
+        [strokeRe, `stroke-width="${stroke}"`],
         [/stroke-linecap="round"/, 'stroke-linecap="round"'],
         [/stroke-linejoin="round"/, 'stroke-linejoin="round"'],
         [/aria-hidden="true"/, 'aria-hidden="true"'],

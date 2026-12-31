@@ -1152,9 +1152,9 @@ export const Award = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Axe = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M9 3.5L15 16.5"/>
-    <SvgPath d="M13.5 3.5c4 0 7 3 7 7-3-.5-6 .5-7.5 3"/>
-    <SvgPath d="M9 3.5h4.5"/>
+    <SvgPath d="M9 3.5L15 16.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M13.5 3.5c4 0 7 3 7 7-3-.5-6 .5-7.5 3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 3.5h4.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -2663,9 +2663,9 @@ export const Cable = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Cactus = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M10 20.5V8a2 2 0 0 1 4 0v12.5"/>
-    <SvgPath d="M10 12H7.5a2 2 0 0 1-2-2V8M14 10h2.5a2 2 0 0 0 2-2V6.5"/>
-    <SvgPath d="M8 20.5h8"/>
+    <SvgPath d="M10 20.5V8a2 2 0 0 1 4 0v12.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10 12H7.5a2 2 0 0 1-2-2V8M14 10h2.5a2 2 0 0 0 2-2V6.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 20.5h8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -2848,9 +2848,9 @@ export const Candle = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const CandyCane = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M9 4h6a4 4 0 0 1 4 4v1.5"/>
-    <SvgPath d="M9 4v16M15 4v5.5"/>
-    <SvgPath d="M9 9.5h6M9 13h6"/>
+    <SvgPath d="M9 4h6a4 4 0 0 1 4 4v1.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 4v16M15 4v5.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 9.5h6M9 13h6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -2864,9 +2864,9 @@ export const Candy = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Cane = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M15 3.5a3.5 3.5 0 0 0-3.5 3.5v1"/>
-    <SvgPath d="M11.5 8L10 20.5"/>
-    <SvgPath d="M8.5 20.5h4"/>
+    <SvgPath d="M15 3.5a3.5 3.5 0 0 0-3.5 3.5v1" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M11.5 8L10 20.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8.5 20.5h4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -3687,10 +3687,10 @@ export const Chisel = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const Chowder = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M6 10c0 5 2.7 8.5 6 8.5s6-3.5 6-8.5"/>
-    <SvgPath d="M6 10h12"/>
-    <SvgPath d="M8.5 10c1 1.5 2.5 2 3.5 2s2.5-.5 3.5-2"/>
-    <SvgPath d="M9 20.5h6"/>
+    <SvgPath d="M6 10c0 5 2.7 8.5 6 8.5s6-3.5 6-8.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6 10h12" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8.5 10c1 1.5 2.5 2 3.5 2s2.5-.5 3.5-2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 20.5h6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -3879,10 +3879,10 @@ export const Clam = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...
 
 export const Clamp = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M17 5H9.5V14H17"/>
-    <SvgPath d="M17 5v3"/>
-    <SvgPath d="M17 14v5.5"/>
-    <SvgPath d="M13.8 19.5h6.4"/>
+    <SvgPath d="M17 5H9.5V14H17" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M17 5v3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M17 14v5.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M13.8 19.5h6.4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -4013,7 +4013,7 @@ export const Clothesline = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.
 
 export const CloudDownload = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 15a4.5 4.5 0 1 1 .6-8.95A5.5 5.5 0 0 1 18.3 8M12 12v6M9.8 15.8L12 18l2.2-2.2"/>
+    <SvgPath d="M7 15a4.5 4.5 0 1 1 .6-8.95A5.5 5.5 0 0 1 18.3 8M12 12v6M9.8 15.8L12 18l2.2-2.2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -4080,7 +4080,7 @@ export const CloudSun = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const CloudUpload = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 15a4.5 4.5 0 1 1 .6-8.95A5.5 5.5 0 0 1 18.3 8M12 18v-6M9.8 14.2L12 12l2.2 2.2"/>
+    <SvgPath d="M7 15a4.5 4.5 0 1 1 .6-8.95A5.5 5.5 0 0 1 18.3 8M12 18v-6M9.8 14.2L12 12l2.2 2.2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -4249,11 +4249,11 @@ export const ColdSnap = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Colosseum = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M5 9.5a7 5 0 0 1 14 0"/>
-    <SvgPath d="M5 9.5h14"/>
-    <SvgPath d="M6.5 9.5V20M10 9.5V20M14 9.5V20M17.5 9.5V20"/>
-    <SvgPath d="M5 14h14M5 17h14"/>
-    <SvgPath d="M4 20.5h16"/>
+    <SvgPath d="M5 9.5a7 5 0 0 1 14 0" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5 9.5h14" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6.5 9.5V20M10 9.5V20M14 9.5V20M17.5 9.5V20" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5 14h14M5 17h14" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4 20.5h16" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -4926,10 +4926,10 @@ export const Dates = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Dawn = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 17a5 5 0 0 1 10 0"/>
-    <SvgPath d="M3.5 17h17"/>
-    <SvgPath d="M9 20.5h6"/>
-    <SvgPath d="M5.5 11l-1.2-1.8M18.5 11l1.2-1.8M12 8.5V6"/>
+    <SvgPath d="M7 17a5 5 0 0 1 10 0" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M3.5 17h17" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 20.5h6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5.5 11l-1.2-1.8M18.5 11l1.2-1.8M12 8.5V6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -5037,9 +5037,9 @@ export const Delta = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const DentalFloss = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 4v7a5 5 0 0 0 10 0V4"/>
-    <SvgPath d="M9 4v8M12 4v10M15 4v8"/>
-    <SvgPath d="M7 7.5h10"/>
+    <SvgPath d="M7 4v7a5 5 0 0 0 10 0V4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 4v8M12 4v10M15 4v8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M7 7.5h10" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -5224,9 +5224,9 @@ export const Dishwasher = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.1
 
 export const Distillation = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M9 4V8l-3 5.5a2 2 0 0 0 1.8 3h3.4a2 2 0 0 0 1.8-3L12 8"/>
-    <SvgPath d="M12 8l5 3.5"/>
-    <SvgPath d="M17 11.5V16l-1.5 3.5h-3L14 16v-4.5"/>
+    <SvgPath d="M9 4V8l-3 5.5a2 2 0 0 0 1.8 3h3.4a2 2 0 0 0 1.8-3L12 8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 8l5 3.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M17 11.5V16l-1.5 3.5h-3L14 16v-4.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -5737,9 +5737,9 @@ export const Dusk = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...
 
 export const DustDevil = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M8 4.5c3 1.5 4.5 4 4.5 7.5 0 3-1.5 5.5-4 7.5"/>
-    <SvgPath d="M16 4.5c-3 1.5-4.5 4-4.5 7.5 0 3 1.5 5.5 4 7.5"/>
-    <SvgPath d="M9.5 20.5h5"/>
+    <SvgPath d="M8 4.5c3 1.5 4.5 4 4.5 7.5 0 3-1.5 5.5-4 7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M16 4.5c-3 1.5-4.5 4-4.5 7.5 0 3 1.5 5.5 4 7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9.5 20.5h5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -5761,8 +5761,8 @@ export const Eagle = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Ear = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M8 5.5a6.5 6.5 0 0 1 9 6c-.5 3-2 5-5 5.5"/>
-    <SvgPath d="M11 9.5a3 3 0 0 1 4 2.5c-.3 1.8-1.5 3-3.5 3"/>
+    <SvgPath d="M8 5.5a6.5 6.5 0 0 1 9 6c-.5 3-2 5-5 5.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M11 9.5a3 3 0 0 1 4 2.5c-.3 1.8-1.5 3-3.5 3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -6072,8 +6072,8 @@ export const Expand = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const Export = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M12 14V4M8 7.5L12 3.5l4 4"/>
-    <SvgPath d="M4.5 14.5v3A3 3 0 0 0 7.5 20.5h9a3 3 0 0 0 3-3v-3"/>
+    <SvgPath d="M12 14V4M8 7.5L12 3.5l4 4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4.5 14.5v3A3 3 0 0 0 7.5 20.5h9a3 3 0 0 0 3-3v-3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -6709,8 +6709,8 @@ export const Flashcards = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.1
 
 export const FlaskConical = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M10 3.5h4M11 3.5V9L6 18a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3L13 9V3.5"/>
-    <SvgPath d="M8 14h8"/>
+    <SvgPath d="M10 3.5h4M11 3.5V9L6 18a2 2 0 0 0 1.8 3h8.4a2 2 0 0 0 1.8-3L13 9V3.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 14h8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -7830,11 +7830,11 @@ export const GreenScreen = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.
 
 export const Greenhouse = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M6 20.5V13a6 6 0 0 1 12 0v7.5"/>
-    <SvgPath d="M10 8.5V20.5M14 8.5V20.5"/>
-    <SvgPath d="M6 14.5h12"/>
-    <SvgPath d="M4 20.5h16"/>
-    <SvgPath d="M12 20.5v-3M12 17.5c-1.5 0-2.5-1-2.8-2.3 1.5-.3 2.5.5 2.8 1.8"/>
+    <SvgPath d="M6 20.5V13a6 6 0 0 1 12 0v7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10 8.5V20.5M14 8.5V20.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6 14.5h12" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4 20.5h16" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 20.5v-3M12 17.5c-1.5 0-2.5-1-2.8-2.3 1.5-.3 2.5.5 2.8 1.8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -8165,11 +8165,11 @@ export const Harmonica = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18
 
 export const Harp = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 4v15.5"/>
-    <SvgPath d="M7 4c5 1 8 4 8.5 8.5"/>
-    <SvgPath d="M7 19.5h8.5"/>
-    <SvgPath d="M10 5.5v9M12.5 7v7.5"/>
-    <SvgPath d="M15.5 12.5c-.8 2.5-2.5 4.5-5 5.5"/>
+    <SvgPath d="M7 4v15.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M7 4c5 1 8 4 8.5 8.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M7 19.5h8.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10 5.5v9M12.5 7v7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M15.5 12.5c-.8 2.5-2.5 4.5-5 5.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -8445,8 +8445,8 @@ export const HistoryScroll = ({ duotoneColor = 'currentColor', duotoneOpacity = 
 
 export const History = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4.5 4.5v4h4M4.8 8.3A8 8 0 1 1 4 13.5"/>
-    <SvgPath d="M12 8v4.2l3 1.8"/>
+    <SvgPath d="M4.5 4.5v4h4M4.8 8.3A8 8 0 1 1 4 13.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 8v4.2l3 1.8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -8550,12 +8550,12 @@ export const Horseshoes = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.1
 
 export const HospitalBed = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4 15.5h16"/>
-    <SvgPath d="M4 18.5h16"/>
-    <SvgPath d="M5.5 18.5v2M18.5 18.5v2"/>
-    <SvgPath d="M4.5 15.5V11h4v4.5"/>
-    <SvgPath d="M9 15.5c1-2.5 3-4 5.5-4"/>
-    <SvgPath d="M12.5 12.5h4M14.5 10.5v4"/>
+    <SvgPath d="M4 15.5h16" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4 18.5h16" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5.5 18.5v2M18.5 18.5v2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4.5 15.5V11h4v4.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 15.5c1-2.5 3-4 5.5-4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12.5 12.5h4M14.5 10.5v4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -8626,7 +8626,7 @@ export const Hotel = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Hourglass = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 4h10M7 20h10M8.5 4v5.5L12 14l3.5-4.5V4M8.5 20v-5.5L12 10l3.5 4.5V20"/>
+    <SvgPath d="M7 4h10M7 20h10M8.5 4v5.5L12 14l3.5-4.5V4M8.5 20v-5.5L12 10l3.5 4.5V20" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -8738,8 +8738,8 @@ export const Hurling = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, 
 
 export const Hurricane = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M12 12a2.2 2.2 0 1 1 2.2-2.2c2.8 0 5 2.2 5 5s-2.2 5-5 5-6.5-1.8-8-4.8"/>
-    <SvgPath d="M6 15a6.5 6.5 0 0 0 6 4.5c3.5 0 6.5-2.5 7-6"/>
+    <SvgPath d="M12 12a2.2 2.2 0 1 1 2.2-2.2c2.8 0 5 2.2 5 5s-2.2 5-5 5-6.5-1.8-8-4.8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6 15a6.5 6.5 0 0 0 6 4.5c3.5 0 6.5-2.5 7-6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -8896,8 +8896,8 @@ export const Image = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Import = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M12 4v10M8 10.5l4 4 4-4"/>
-    <SvgPath d="M4.5 14.5v3A3 3 0 0 0 7.5 20.5h9a3 3 0 0 0 3-3v-3"/>
+    <SvgPath d="M12 4v10M8 10.5l4 4 4-4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4.5 14.5v3A3 3 0 0 0 7.5 20.5h9a3 3 0 0 0 3-3v-3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -9572,7 +9572,7 @@ export const Lamp = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...
 
 export const Landmark = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4 9l8-4.5L20 9M5.5 9v8M10 9v8M14 9v8M18.5 9v8M4 20.5h16M3 17h18"/>
+    <SvgPath d="M4 9l8-4.5L20 9M5.5 9v8M10 9v8M14 9v8M18.5 9v8M4 20.5h16M3 17h18" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -10469,8 +10469,8 @@ export const MailMinus = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18
 
 export const MailOpen = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M3.5 18.5l4-11h9l4 11"/>
-    <SvgPath d="M3.5 18.5h17M7.5 7.5L12 11l4.5-3.5"/>
+    <SvgPath d="M3.5 18.5l4-11h9l4 11" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M3.5 18.5h17M7.5 7.5L12 11l4.5-3.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -10641,11 +10641,11 @@ export const MarketHall = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.1
 
 export const Market = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4.5 10.5c1-2 2.5-3 4-3h7c1.5 0 3 1 4 3"/>
-    <SvgPath d="M4.5 10.5l1 8M19.5 10.5l-1 8"/>
-    <SvgPath d="M5.5 18.5h13"/>
-    <SvgPath d="M8 10.5v8M12 10.5v8M16 10.5v8"/>
-    <SvgPath d="M7 7.5V5.5M12 7.5V5.2M17 7.5V5.5"/>
+    <SvgPath d="M4.5 10.5c1-2 2.5-3 4-3h7c1.5 0 3 1 4 3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M4.5 10.5l1 8M19.5 10.5l-1 8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5.5 18.5h13" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 10.5v8M12 10.5v8M16 10.5v8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M7 7.5V5.5M12 7.5V5.2M17 7.5V5.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -10865,8 +10865,8 @@ export const Mercury = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, 
 
 export const Merge = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 4v5c0 4 2.5 6 5 6s5-2 5-6V4"/>
-    <SvgPath d="M12 15v4M9.8 16.8L12 19l2.2-2.2"/>
+    <SvgPath d="M7 4v5c0 4 2.5 6 5 6s5-2 5-6V4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 15v4M9.8 16.8L12 19l2.2-2.2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -11923,7 +11923,7 @@ export const Olive = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Omega = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 17.5v-1A6.5 6.5 0 1 1 17 16.5v1h-3M10.5 17.5h3"/>
+    <SvgPath d="M7 17.5v-1A6.5 6.5 0 1 1 17 16.5v1h-3M10.5 17.5h3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -12453,7 +12453,7 @@ export const PaperLantern = ({ duotoneColor = 'currentColor', duotoneOpacity = 0
 
 export const Paperclip = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M18 12.5l-8.5 8.5a4.5 4.5 0 0 1-6.4-6.4l10-10a3.2 3.2 0 0 1 4.6 4.6l-9.4 9.4a1.9 1.9 0 0 1-2.7-2.7L14 7.5"/>
+    <SvgPath d="M18 12.5l-8.5 8.5a4.5 4.5 0 0 1-6.4-6.4l10-10a3.2 3.2 0 0 1 4.6 4.6l-9.4 9.4a1.9 1.9 0 0 1-2.7-2.7L14 7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -12773,10 +12773,10 @@ export const Percent = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, 
 
 export const Periscope = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M9 20.5V10L15 4.5"/>
-    <SvgPath d="M9 10h6"/>
-    <SvgPath d="M15 4.5l2.5 2.5-2.5 3"/>
-    <SvgPath d="M7.5 20.5h3"/>
+    <SvgPath d="M9 20.5V10L15 4.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 10h6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M15 4.5l2.5 2.5-2.5 3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M7.5 20.5h3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -14437,11 +14437,11 @@ export const Power = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ..
 
 export const Pray = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M8 20.5v-9c0-2 1.5-4 4-5 2.5 1 4 3 4 5v9"/>
-    <SvgPath d="M12 6v14.5"/>
-    <SvgPath d="M8 12.5c1.2.8 2.5 1.2 4 1.2s2.8-.4 4-1.2"/>
-    <SvgPath d="M5.5 20.5h3M15.5 20.5h3"/>
-    <SvgPath d="M8.5 20.5v-3M15.5 20.5v-3"/>
+    <SvgPath d="M8 20.5v-9c0-2 1.5-4 4-5 2.5 1 4 3 4 5v9" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 6v14.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 12.5c1.2.8 2.5 1.2 4 1.2s2.8-.4 4-1.2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5.5 20.5h3M15.5 20.5h3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8.5 20.5v-3M15.5 20.5v-3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -14550,7 +14550,7 @@ export const PruningShears = ({ duotoneColor = 'currentColor', duotoneOpacity = 
 
 export const Psi = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M6 5v4a6 6 0 0 0 12 0V5M12 15v6"/>
+    <SvgPath d="M6 5v4a6 6 0 0 0 12 0V5M12 15v6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -15344,9 +15344,9 @@ export const Rooster = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, 
 
 export const Rose = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M12 10a3.8 3.8 0 1 1 3.8-3.8c1 2.6-.3 5.4-2.8 6.3"/>
-    <SvgPath d="M8.5 9a4.5 4.5 0 0 0 7 7c2.5-1 3.5-4 2-6.5"/>
-    <SvgPath d="M9 16.5c0 2 .5 3.5 1.5 5M10.5 21.5h0"/>
+    <SvgPath d="M12 10a3.8 3.8 0 1 1 3.8-3.8c1 2.6-.3 5.4-2.8 6.3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8.5 9a4.5 4.5 0 0 0 7 7c2.5-1 3.5-4 2-6.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 16.5c0 2 .5 3.5 1.5 5M10.5 21.5h0" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -15639,8 +15639,8 @@ export const Satellite = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18
 
 export const Saturn = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 5h10M13 5v4.5c0 2-1 3.5-3 4.5-2.5 1.3-5.5 1.3-8 0"/>
-    <SvgPath d="M9 19c1.5-3 4-4.5 7-4.5"/>
+    <SvgPath d="M7 5h10M13 5v4.5c0 2-1 3.5-3 4.5-2.5 1.3-5.5 1.3-8 0" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9 19c1.5-3 4-4.5 7-4.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -16424,10 +16424,10 @@ export const Shredder = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Shrimp = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 6c5-1 10 2 11 7 .6 3-1 6-4 7.5"/>
-    <SvgPath d="M12 8c2 2 2.5 5 1.5 8"/>
-    <SvgPath d="M8 20.5c1-2 3-3 5-3"/>
-    <SvgPath d="M15 15l4 2M16 18l3.5 1"/>
+    <SvgPath d="M7 6c5-1 10 2 11 7 .6 3-1 6-4 7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 8c2 2 2.5 5 1.5 8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 20.5c1-2 3-3 5-3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M15 15l4 2M16 18l3.5 1" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -16494,7 +16494,7 @@ export const Sidecar = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, 
 
 export const Sigma = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M16.5 5H8l5 7-5 7h8.5"/>
+    <SvgPath d="M16.5 5H8l5 7-5 7h8.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -16710,10 +16710,10 @@ export const Slacklining = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.
 
 export const Sled = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4 14.5h13c2 0 3.5 2 3.5 4.5H6"/>
-    <SvgPath d="M6 14.5c0-2 1.5-3.5 3.5-3.5H12"/>
-    <SvgPath d="M12 11c2.5.5 4 2 4.5 4"/>
-    <SvgPath d="M5 20.5h15"/>
+    <SvgPath d="M4 14.5h13c2 0 3.5 2 3.5 4.5H6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6 14.5c0-2 1.5-3.5 3.5-3.5H12" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 11c2.5.5 4 2 4.5 4" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5 20.5h15" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -17255,7 +17255,7 @@ export const Spikeball = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18
 
 export const Spinner = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M12 4a8 8 0 1 1-5.7 2.3"/>
+    <SvgPath d="M12 4a8 8 0 1 1-5.7 2.3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -17421,8 +17421,8 @@ export const Squash = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const Squid = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M12 3.5c3 2.5 4.5 6 4.5 10l-1.5 5M12 3.5c-3 2.5-4.5 6-4.5 10l1.5 5"/>
-    <SvgPath d="M12 13.5v6M9.5 14.5c0 3 1 5 2.5 6M14.5 14.5c0 3-1 5-2.5 6"/>
+    <SvgPath d="M12 3.5c3 2.5 4.5 6 4.5 10l-1.5 5M12 3.5c-3 2.5-4.5 6-4.5 10l1.5 5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 13.5v6M9.5 14.5c0 3 1 5 2.5 6M14.5 14.5c0 3-1 5-2.5 6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -17985,13 +17985,13 @@ export const Sunglasses = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.1
 
 export const Sunrise = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M5 18a7 7 0 0 1 14 0M12 10V4.5M9.5 7L12 4.5 14.5 7M3.5 18h17M5.5 21.5h13"/>
+    <SvgPath d="M5 18a7 7 0 0 1 14 0M12 10V4.5M9.5 7L12 4.5 14.5 7M3.5 18h17M5.5 21.5h13" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
 export const Sunset = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M5 18a7 7 0 0 1 14 0M12 4.5V10M9.5 7.5L12 10l2.5-2.5M3.5 18h17M5.5 21.5h13"/>
+    <SvgPath d="M5 18a7 7 0 0 1 14 0M12 4.5V10M9.5 7.5L12 10l2.5-2.5M3.5 18h17M5.5 21.5h13" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -18404,11 +18404,11 @@ export const Teapot = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const Teepee = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M6.5 20.5L12 6l5.5 14.5"/>
-    <SvgPath d="M9.5 20.5L12 12l2.5 8.5"/>
-    <SvgPath d="M10.5 9.5L12 6l1.5 3.5"/>
-    <SvgPath d="M12 6V3.5M12 3.5L10 5M12 3.5l2 1.5"/>
-    <SvgPath d="M11 20.5h2"/>
+    <SvgPath d="M6.5 20.5L12 6l5.5 14.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M9.5 20.5L12 12l2.5 8.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10.5 9.5L12 6l1.5 3.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 6V3.5M12 3.5L10 5M12 3.5l2 1.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M11 20.5h2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -18947,9 +18947,9 @@ export const TowTruck = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Towel = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4 6h16"/>
-    <SvgPath d="M8 6v11c0 1.5 1 2.5 2.5 2.5h3c1.5 0 2.5-1 2.5-2.5V6"/>
-    <SvgPath d="M8 16.5h8"/>
+    <SvgPath d="M4 6h16" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 6v11c0 1.5 1 2.5 2.5 2.5h3c1.5 0 2.5-1 2.5-2.5V6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8 16.5h8" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -19074,9 +19074,9 @@ export const Trapezoid = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18
 
 export const Trash2 = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M4.5 6.5h15M9.5 6.5V4.8A1.3 1.3 0 0 1 10.8 3.5h2.4a1.3 1.3 0 0 1 1.3 1.3v1.7"/>
-    <SvgPath d="M6 6.5l1 12a2 2 0 0 0 2 1.8h6a2 2 0 0 0 2-1.8l1-12"/>
-    <SvgPath d="M10 11v6M14 11v6"/>
+    <SvgPath d="M4.5 6.5h15M9.5 6.5V4.8A1.3 1.3 0 0 1 10.8 3.5h2.4a1.3 1.3 0 0 1 1.3 1.3v1.7" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6 6.5l1 12a2 2 0 0 0 2 1.8h6a2 2 0 0 0 2-1.8l1-12" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10 11v6M14 11v6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -19091,9 +19091,9 @@ export const TrashCan = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Trash = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M5 9h14M9.5 9V6.5a1.5 1.5 0 0 1 1.5-1.5h2a1.5 1.5 0 0 1 1.5 1.5V9"/>
-    <SvgPath d="M6.5 9l1 10a2 2 0 0 0 2 1.8h5a2 2 0 0 0 2-1.8l1-10"/>
-    <SvgPath d="M10 12.5v5M14 12.5v5"/>
+    <SvgPath d="M5 9h14M9.5 9V6.5a1.5 1.5 0 0 1 1.5-1.5h2a1.5 1.5 0 0 1 1.5 1.5V9" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6.5 9l1 10a2 2 0 0 0 2 1.8h5a2 2 0 0 0 2-1.8l1-10" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10 12.5v5M14 12.5v5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -19418,7 +19418,7 @@ export const UmbrellaStand = ({ duotoneColor = 'currentColor', duotoneOpacity = 
 
 export const Umbrella = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M5 15a7 7 0 0 1 14 0M5 15a2.3 2.3 0 0 0 4.5 0A2.3 2.3 0 0 1 14 15a2.3 2.3 0 0 0 4.5 0M12 15v4.5a2.5 2.5 0 0 0 5 0"/>
+    <SvgPath d="M5 15a7 7 0 0 1 14 0M5 15a2.3 2.3 0 0 0 4.5 0A2.3 2.3 0 0 1 14 15a2.3 2.3 0 0 0 4.5 0M12 15v4.5a2.5 2.5 0 0 0 5 0" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -19568,9 +19568,9 @@ export const Utensils = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const UvIndex = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 18a5 5 0 0 1 10 0"/>
-    <SvgPath d="M3.5 18h17"/>
-    <SvgPath d="M12 8.5v-2.5M6.8 10.3L5 8.5M17.2 10.3L19 8.5M4.5 14.5H3M21 14.5h-1.5"/>
+    <SvgPath d="M7 18a5 5 0 0 1 10 0" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M3.5 18h17" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 8.5v-2.5M6.8 10.3L5 8.5M17.2 10.3L19 8.5M4.5 14.5H3M21 14.5h-1.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -19854,8 +19854,8 @@ export const Volume = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const VolumetricFlask = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M10.5 3.5h3M11.2 3.5V9a5 5 0 1 0 1.6 0V3.5"/>
-    <SvgPath d="M8.5 14.5h7"/>
+    <SvgPath d="M10.5 3.5h3M11.2 3.5V9a5 5 0 1 0 1.6 0V3.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8.5 14.5h7" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -19987,8 +19987,8 @@ export const Wardrobe = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Warehouse = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M3.5 20V10L12 5l8.5 5v10"/>
-    <SvgPath d="M3.5 10L12 5l8.5 5M10 20v-6h4v6"/>
+    <SvgPath d="M3.5 20V10L12 5l8.5 5v10" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M3.5 10L12 5l8.5 5M10 20v-6h4v6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -20277,9 +20277,9 @@ export const Wifi = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...
 
 export const Wildfire = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M7 20.5h10"/>
-    <SvgPath d="M8.5 20.5c-1-3.5.5-6 3.5-7.5-.5 2 1 3 2.5 3.5-1-3 0-6 2.5-8.5.5 3.5 2.5 6 2.5 9.5"/>
-    <SvgPath d="M6 20.5c-1-2.5-.5-5 1.5-6.5"/>
+    <SvgPath d="M7 20.5h10" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M8.5 20.5c-1-3.5.5-6 3.5-7.5-.5 2 1 3 2.5 3.5-1-3 0-6 2.5-8.5.5 3.5 2.5 6 2.5 9.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M6 20.5c-1-2.5-.5-5 1.5-6.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -20305,10 +20305,10 @@ export const WindDirection = ({ duotoneColor = 'currentColor', duotoneOpacity = 
 
 export const WindGust = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M3 7.5h9a3 3 0 1 0-3-3"/>
-    <SvgPath d="M3 12.5h13a3.5 3.5 0 1 1-3.5 3.5"/>
-    <SvgPath d="M3 18h7"/>
-    <SvgPath d="M2.5 5h3M2.5 15.8h3"/>
+    <SvgPath d="M3 7.5h9a3 3 0 1 0-3-3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M3 12.5h13a3.5 3.5 0 1 1-3.5 3.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M3 18h7" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M2.5 5h3M2.5 15.8h3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -20333,7 +20333,7 @@ export const WindVane = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18,
 
 export const Wind = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M3 8.5h10a3 3 0 1 0-3-3M2.5 12.5h14a3 3 0 1 1-3 3M3 16.5h6"/>
+    <SvgPath d="M3 8.5h10a3 3 0 1 0-3-3M2.5 12.5h14a3 3 0 1 1-3 3M3 16.5h6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -20549,8 +20549,8 @@ export const Wreath = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, .
 
 export const Wrench = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M17.8 4.2a4.5 4.5 0 1 0 4.3 6.1L12 20.4a2 2 0 0 1-2.8 0l-2.6-2.6a2 2 0 0 1 0-2.8l3.2-3.2"/>
-    <SvgPath d="M17.8 4.2L21 7.5"/>
+    <SvgPath d="M17.8 4.2a4.5 4.5 0 1 0 4.3 6.1L12 20.4a2 2 0 0 1-2.8 0l-2.6-2.6a2 2 0 0 1 0-2.8l3.2-3.2" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M17.8 4.2L21 7.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 
@@ -20665,10 +20665,10 @@ export const Yoga = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...
 
 export const Yurt = ({ duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props }) => (
   <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>
-    <SvgPath d="M5 20.5v-6c2-3.5 4.5-5.5 7-5.5s5 2 7 5.5v6"/>
-    <SvgPath d="M5 14.5h14"/>
-    <SvgPath d="M10.5 20.5v-4.5h3v4.5"/>
-    <SvgPath d="M12 9V6.5M10.5 6.5h3"/>
+    <SvgPath d="M5 20.5v-6c2-3.5 4.5-5.5 7-5.5s5 2 7 5.5v6" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M5 14.5h14" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M10.5 20.5v-4.5h3v4.5" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
+    <SvgPath d="M12 9V6.5M10.5 6.5h3" fill={duotoneColor} fillOpacity={duotoneOpacity}/>
   </Svg>
 );
 

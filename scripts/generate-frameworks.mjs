@@ -79,6 +79,7 @@ function jsxAttrs(element, duotone) {
 for (const style of styles) {
   const dir = path.join(root, style.dir);
   const duotone = style.id === 'duotone';
+  const stroke = style.stroke || 1.75;
   const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => f.endsWith('.svg')).sort() : [];
   const seen = new Set();
   const reactBlocks = [];
@@ -97,11 +98,11 @@ for (const style of styles) {
     const rnEls = elements.map((e) => `    <${rnTags[e.tag]}${jsxAttrs(e, duotone)}/>`).join('\n');
 
     if (duotone) {
-      reactBlocks.push(`export const ${name} = ({ duotoneColor = 'currentColor', duotoneOpacity = ${DUOTONE_OPACITY}, ...props }) => (\n  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>\n${reactEls}\n  </svg>\n);`);
-      rnBlocks.push(`export const ${name} = ({ duotoneColor = 'currentColor', duotoneOpacity = ${DUOTONE_OPACITY}, ...props }) => (\n  <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>\n${rnEls}\n  </Svg>\n);`);
+      reactBlocks.push(`export const ${name} = ({ duotoneColor = 'currentColor', duotoneOpacity = ${DUOTONE_OPACITY}, ...props }) => (\n  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="${stroke}" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>\n${reactEls}\n  </svg>\n);`);
+      rnBlocks.push(`export const ${name} = ({ duotoneColor = 'currentColor', duotoneOpacity = ${DUOTONE_OPACITY}, ...props }) => (\n  <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={${stroke}} strokeLinecap="round" strokeLinejoin="round" {...props}>\n${rnEls}\n  </Svg>\n);`);
     } else {
-      reactBlocks.push(`export const ${name} = (props) => (\n  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>\n${reactEls}\n  </svg>\n);`);
-      rnBlocks.push(`export const ${name} = (props) => (\n  <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" {...props}>\n${rnEls}\n  </Svg>\n);`);
+      reactBlocks.push(`export const ${name} = (props) => (\n  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="${stroke}" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" {...props}>\n${reactEls}\n  </svg>\n);`);
+      rnBlocks.push(`export const ${name} = (props) => (\n  <Svg viewBox="0 0 24 24" width={24} height={24} fill="none" stroke="currentColor" strokeWidth={${stroke}} strokeLinecap="round" strokeLinejoin="round" {...props}>\n${rnEls}\n  </Svg>\n);`);
     }
   }
 
