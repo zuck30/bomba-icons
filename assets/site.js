@@ -40,9 +40,11 @@
     return '#icon/' + styleId + '/' + name;
   }
 
-  function uiIcon(name) {
+  function uiIcon(name, styleId) {
     var icon = iconByName.get(name);
-    return icon ? icon.svg : '';
+    if (!icon) return '';
+    if (styleId && icon.styleSvgs && icon.styleSvgs[styleId]) return icon.styleSvgs[styleId];
+    return icon.svg;
   }
   function catLabel(id) {
     var c = categoryById.get(id);
@@ -932,7 +934,10 @@
   });
 
   /* ── boot ──────────────────────────────────────────────────── */
-  $$('[data-ui-icon]').forEach(function (el) { el.innerHTML = uiIcon(el.dataset.uiIcon); });
+  $$('[data-ui-icon]').forEach(function (el) {
+    var nav = el.closest && el.closest('.nav-item');
+    el.innerHTML = uiIcon(el.dataset.uiIcon, nav ? 'duotone' : null);
+  });
   $$('[data-close-dialog]').forEach(function (btn) { btn.innerHTML = uiIcon('x'); });
   if (iconClear) iconClear.innerHTML = uiIcon('x');
   renderThemeBtn();

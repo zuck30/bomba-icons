@@ -318,7 +318,8 @@ h6 {
 .nav-item {
   display: flex;
   align-items: center;
-  height: 38px;
+  min-height: 56px;
+  height: auto;
   gap: var(--spacing-xs);
   padding: var(--spacing-xs) var(--spacing-md);
   font-family: var(--font-mono);
@@ -347,8 +348,8 @@ h6 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 20px;
-  height: 20px;
+  width: 45px;
+  height: 45px;
   flex-shrink: 0;
 }
 
@@ -3067,8 +3068,8 @@ dialog.dialog[open] {
   }
 
   .nav-ico {
-    width: 20px;
-    height: 20px;
+    width: 45px;
+    height: 45px;
   }
 
   .hero-title {
