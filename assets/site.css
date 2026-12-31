@@ -3234,3 +3234,11 @@ dialog.dialog[open] {
 .nav-item:hover .nav-ico {
   color: var(--y-blue);
 }
+
+/* no blue on nav hover */
+.nav-item:hover,
+.nav-item[aria-current='page']:hover,
+.nav-item:hover .nav-ico,
+.nav-item[aria-current='page']:hover .nav-ico {
+  color: var(--nav-ink);
+}
