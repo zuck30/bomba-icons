@@ -47,7 +47,7 @@ standing decisions that are easy to accidentally undo. keep them unless the main
 - keep the accepted yodlee light design and yodlee buttons in both themes, and keep the dark theme preserved.
 - light theme changes colors only in fonts and footer. switching themes must never change fonts or the footer design.
 - no orange or gold in site chrome (header, buttons, borders, dialog).
-- icons render as a lucide-style tile grid of fixed square cards. tiles do not shrink with the selected glyph size; the size control (16–48, default 32) changes only the glyph inside the tile.
+- icons render as a lucide-style tile grid of fixed square cards. tiles do not shrink with the selected glyph size; the size control (32–48, default 32) changes only the glyph inside the tile.
 - above the icons toolbar sits a liquid-glass style switcher (`line`, `duotone`, `bold`); the toolbar itself has no category chips: filtering is search-only (category ids and labels still match through search text). sorting is a single select with popularity (original featured set first, then release order), release date (newest first), and name (a–z), using the `order` field generated from `sources/icons.json` insertion order.
 - icon deep links keep the old `#icon/<name>` form for the default line style; other styles use `#icon/<style>/<name>` (for example `#icon/duotone/search`). the selected style drives the grid, preview, svg download, copy svg and copy jsx; icons missing a style fall back to line.
 - search must work with two words and no `&` (for example `commerce data`); an `&` typed in search is treated as the word "and".
