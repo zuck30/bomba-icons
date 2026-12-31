@@ -2009,7 +2009,7 @@ code {
   padding: 0.7rem 0.8rem;
   background: var(--glass-surface);
   border: 0;
-  border-radius: 20px;
+  border-radius: 999px;
   -webkit-backdrop-filter: saturate(1.8) blur(6px);
   backdrop-filter: saturate(1.8) blur(6px);
   box-shadow:
@@ -2069,7 +2069,11 @@ code {
   overflow: hidden;
   min-height: 52px;
   padding: 0.6rem 1.05rem 0.55rem;
-  border-radius: 11px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
   transition:
     transform 350ms cubic-bezier(0.34, 1.56, 0.64, 1),
     background-color 0.3s ease-in-out,
