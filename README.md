@@ -10,10 +10,9 @@
 [![ruby](https://img.shields.io/badge/ruby-3.3-cc342d?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![node](https://img.shields.io/badge/node-20-339933?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![icons](https://img.shields.io/badge/icons-63-161616)](data/icons.json)
-[![artworks](https://img.shields.io/badge/artworks-23-161616)](data/artworks.json)
 [![license](https://img.shields.io/badge/license-mit-black)](LICENSE)
 
-Hand-drawn stroke icons and layered inline SVG scenes for front-end interfaces, as plain SVG files with transparent canvases shipped with a static Jekyll gallery for browsing, copying, and deep links.
+Hand-drawn stroke icons for front-end interfaces, as plain SVG files with transparent canvases shipped with a static Jekyll gallery for browsing, copying, and deep links.
 
 ## Styles
 
@@ -115,7 +114,7 @@ Every stroke icon in the set, rendered as plain files:
 
 </div>
 
-All icons and artworks are transparent SVG files with no external dependencies.
+All icons are transparent SVG files with no external dependencies.
 
 ## Usage
 
@@ -136,7 +135,7 @@ Or inline it and tint it with `color` on a parent:
 </svg>
 ```
 
-Icons ship with `width="24"` and `height="24"`. Artworks use `viewBox="0 0 400 400"` with `preserveAspectRatio="xMidYMid slice"`.
+Icons ship with `width="24"` and `height="24"` and `viewBox="0 0 24 24"`.
 
 React, React Native and Flutter ship generated bundles or helpers below. Every other frontend stack uses the plain SVG files directly — inlined, fetched, imported raw, or included by the server — because SVG is just text and the files already ship in the npm package under `icons/`. That covers plain HTML, CSS and vanilla JavaScript/TypeScript, Web Components and Lit, htmx, Alpine.js, Vue/Nuxt, Svelte/SvelteKit, Angular, SolidJS, Preact, Qwik, Astro, and server-rendered templates in PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node.
 
@@ -390,7 +389,7 @@ Only mark the result as safe HTML (`html_safe`, `raw`, `<%-`) for these trusted 
 
 ## Gallery
 
-The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, switches between the line and duotone styles, copies SVG or JSX, and shows the scenes on paper, night and sky surfaces at `/artworks/`. It supports deep links such as `#icon/search` and `#icon/duotone/search`, routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
+The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, switches between the line, duotone and bold styles, and copies SVG or JSX. It supports deep links such as `#icon/search`, `#icon/duotone/search` and `#icon/bold/search`, light and dark themes, and a `⌘K` command palette.
 
 ## Development
 
@@ -401,7 +400,7 @@ npm run verify             # Rebuild data/ and validate every SVG
 bundle exec jekyll serve   # Gallery at http://localhost:4000
 ```
 
-`data/icons.json`, `data/artworks.json`, `data/icons.js` and `data/artworks.js` are generated from `icons/`, `artworks/` and `sources/`. `data/icons.js` exposes `window.BOMBA_ICONS`; `data/artworks.js` exposes `window.BOMBA_ARTWORKS`. `npm run verify` also generates the Jekyll pages under `_artworks/` for each artwork route.
+`data/icons.json` and `data/icons.js` are generated from `icons/` and `sources/`. `data/icons.js` exposes `window.BOMBA_ICONS`. `npm run verify` rebuilds `data/` and validates every icon style.
 
 Pushes to `main` deploy the gallery to GitHub Pages through `.github/workflows/jekyll.yml`. The workflow runs `npm run verify`, builds the site with Jekyll, and publishes `_site`.
 
@@ -411,50 +410,6 @@ Add `icons/<name>.svg` in kebab-case with the root attributes shown above. Allow
 
 Add the icon to `sources/icons.json` with a `category` and `tags`. For the duotone style, start with `node scripts/derive-duotone.mjs <name>` (or `npm run derive:duotone -- <name>`) and review `icons/duotone/<name>.svg`; derive bold with `node scripts/derive-bold.mjs <name>` (or `npm run derive:bold -- <name>`). Then run `npm run verify` and `npm run generate:frameworks`.
 
-## Adding an Artwork
-
-Add `artworks/<name>.svg` with `viewBox="0 0 400 400"`, `preserveAspectRatio="xMidYMid slice"` and `aria-hidden="true"` on the root. Keep the canvas transparent: no full-viewBox background rect, no `-bg` gradients, no filters, radial gradients, clip paths, rasters, external references or text. Use two-stop gradients for metal and screens only, prefix every gradient ID per scene, and include at least 20 shapes plus one stroked path.
-
-Describe the scene in `sources/artworks.json` and add its name to `order`, then run `npm run verify`.
-
 ## License
 
 MIT. See `LICENSE`.
-
-## Artworks
-
-<div align="center">
-
-<table align="center">
-  <tr>
-    <td align="center"><img src="artworks/analytics-desk.svg" width="150" alt="analytics desk"><br><code>analytics-desk</code></td>
-    <td align="center"><img src="artworks/design-system.svg" width="150" alt="design system"><br><code>design-system</code></td>
-    <td align="center"><img src="artworks/terminal-desk.svg" width="150" alt="terminal desk"><br><code>terminal-desk</code></td>
-    <td align="center"><img src="artworks/wireframe-to-ui.svg" width="150" alt="wireframe to ui"><br><code>wireframe-to-ui</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/responsive-web.svg" width="150" alt="responsive web"><br><code>responsive-web</code></td>
-    <td align="center"><img src="artworks/commerce-flow.svg" width="150" alt="commerce flow"><br><code>commerce-flow</code></td>
-    <td align="center"><img src="artworks/iphone-18.svg" width="150" alt="iphone 18"><br><code>iphone-18</code></td>
-    <td align="center"><img src="artworks/pixel-10.svg" width="150" alt="google pixel 10"><br><code>pixel-10</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/samsung-galaxy.svg" width="150" alt="samsung galaxy"><br><code>samsung-galaxy</code></td>
-    <td align="center"><img src="artworks/mac-mini.svg" width="150" alt="mac mini"><br><code>mac-mini</code></td>
-    <td align="center"><img src="artworks/macbook-pro.svg" width="150" alt="macbook pro"><br><code>macbook-pro</code></td>
-    <td align="center"><img src="artworks/macbook-air.svg" width="150" alt="macbook air"><br><code>macbook-air</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/windows-pc.svg" width="150" alt="windows pc"><br><code>windows-pc</code></td>
-    <td align="center"><img src="artworks/linux-pc.svg" width="150" alt="linux pc"><br><code>linux-pc</code></td>
-    <td align="center"><img src="artworks/ipod.svg" width="150" alt="ipod"><br><code>ipod</code></td>
-    <td align="center"><img src="artworks/airpods.svg" width="150" alt="airpods"><br><code>airpods</code></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="artworks/manga-face.svg" width="150" alt="manga face"><br><code>manga-face</code></td>
-    <td align="center"><img src="artworks/credit-cards.svg" width="150" alt="credit cards"><br><code>credit-cards</code></td>
-    <td align="center"><img src="artworks/basketball.svg" width="150" alt="basketball"><br><code>basketball</code></td>
-  </tr>
-</table>
-
-</div>

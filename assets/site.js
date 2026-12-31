@@ -3,7 +3,6 @@
   'use strict';
 
   var ICON_DATA = window.BOMBA_ICONS || { categories: [], icons: [] };
-  var ART_DATA = window.BOMBA_ARTWORKS || { artworks: [] };
   var STYLE_DATA = ICON_DATA.styles && ICON_DATA.styles.length ? ICON_DATA.styles : [{ id: 'line', label: 'line', dir: 'icons', default: true }];
   var DEFAULT_STYLE = STYLE_DATA.find(function (s) { return s.default; }) || STYLE_DATA[0];
   var DEFAULT_STYLE_ID = DEFAULT_STYLE.id;
@@ -21,7 +20,6 @@
 
   var root = document.documentElement;
   var iconByName = new Map(ICON_DATA.icons.map(function (i) { return [i.name, i]; }));
-  var artByName = new Map(ART_DATA.artworks.map(function (a) { return [a.name, a]; }));
   var categoryById = new Map(ICON_DATA.categories.map(function (c) { return [c.id, c]; }));
   var styleById = new Map(STYLE_DATA.map(function (s) { return [s.id, s]; }));
 
@@ -49,11 +47,6 @@
   function catLabel(id) {
     var c = categoryById.get(id);
     return c ? c.label : id;
-  }
-  function scopeSvgIds(svg, scope) {
-    return svg
-      .replace(/\bid="([^"]+)"/g, function (m, id) { return 'id="' + scope + '-' + id + '"'; })
-      .replace(/url\(#([^)]+)\)/g, function (m, id) { return 'url(#' + scope + '-' + id + ')'; });
   }
 
   /* ── clipboard + toast ─────────────────────────────────────── */
@@ -396,7 +389,7 @@
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     if (document.querySelector('dialog[open]')) return;
     if ($('#commandPalette').classList.contains('open')) return;
-    var searchTarget = iconSearch || $('#art-search');
+    var searchTarget = iconSearch;
     if (!searchTarget) return;
     e.preventDefault();
     searchTarget.focus();
@@ -641,184 +634,6 @@
   iconPrevBtn.addEventListener('click', function () { stepIcon(-1); });
   iconNextBtn.addEventListener('click', function () { stepIcon(1); });
 
-  /* ── artworks index ──────────────────────────────────────── */
-  var artGrid = $('#art-grid');
-  var surfaceSwitch = $('#surface-switch');
-  var artSearch = $('#art-search');
-  var artClear = $('#art-clear');
-  var artEmpty = $('#art-empty');
-  var artState = { query: '' };
-  var gallerySurface = 'night';
-  try {
-    var storedSurface = localStorage.getItem('bomba-art-surface');
-    if (['paper', 'night', 'sky'].indexOf(storedSurface) !== -1) gallerySurface = storedSurface;
-  } catch (e) {}
-
-  function filterArtworks() {
-    var tokens = artState.query.toLowerCase().split(/\s+/).filter(Boolean);
-    return ART_DATA.artworks.filter(function (art) {
-      if (!tokens.length) return true;
-      var hay = (art.title + ' ' + art.name + ' ' + art.description + ' ' + (art.tags || []).join(' ')).toLowerCase();
-      return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
-    });
-  }
-
-  function renderArtGrid() {
-    if (!artGrid) return;
-    artGrid.dataset.surface = gallerySurface;
-    if (surfaceSwitch) {
-      $$('button', surfaceSwitch).forEach(function (b) {
-        b.setAttribute('aria-pressed', b.dataset.surface === gallerySurface ? 'true' : 'false');
-      });
-    }
-    var results = filterArtworks();
-    artGrid.innerHTML = results.map(function (art) {
-      return '<article class="art-card">' +
-        '<a class="art-card-open" href="' + esc(asset('artworks/' + art.name + '/')) + '" aria-label="open artwork: ' + esc(art.title) + '">' +
-          '<span class="art-stage"><span class="art-mount" aria-hidden="true">' + scopeSvgIds(art.svg, 'idx-' + art.name) + '</span></span>' +
-          '<span class="art-card-meta">' +
-            '<span>' +
-              '<span class="art-card-title">' + esc(art.title) + '</span>' +
-              '<span class="art-card-desc">' + esc(art.description) + '</span>' +
-            '</span>' +
-          '</span>' +
-        '</a>' +
-      '</article>';
-    }).join('');
-
-    if (artEmpty) {
-      var none = results.length === 0;
-      artEmpty.hidden = !none;
-      artGrid.hidden = none;
-      if (none) {
-        $('#art-empty-query').textContent = artState.query ? '\u201C' + artState.query + '\u201D' : 'this search';
-      }
-    }
-    if (artClear) artClear.hidden = !artState.query;
-  }
-
-  if (surfaceSwitch) surfaceSwitch.addEventListener('click', function (e) {
-    var btn = e.target.closest('button[data-surface]');
-    if (!btn) return;
-    gallerySurface = btn.dataset.surface;
-    renderArtGrid();
-    try { localStorage.setItem('bomba-art-surface', gallerySurface); } catch (err) {}
-  });
-
-  if (artSearch) artSearch.addEventListener('input', function () {
-    artState.query = artSearch.value.trim();
-    renderArtGrid();
-  });
-  if (artSearch) artSearch.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && artSearch.value) {
-      e.stopPropagation();
-      artSearch.value = '';
-      artState.query = '';
-      renderArtGrid();
-    }
-  });
-  if (artClear) artClear.addEventListener('click', function () {
-    artSearch.value = '';
-    artState.query = '';
-    renderArtGrid();
-    artSearch.focus();
-  });
-  if ($('#art-empty-reset')) $('#art-empty-reset').addEventListener('click', function () {
-    artSearch.value = '';
-    artState.query = '';
-    renderArtGrid();
-    artSearch.focus();
-  });
-
-  function copyArtworkSvg(name, btn) {
-    var art = artByName.get(name);
-    if (!art) return;
-    copyText(art.svg).then(function (ok) {
-      if (!ok) { toast('copy failed \u2014 open the artwork and copy the source'); return; }
-      toast('copied ' + art.title + ' svg');
-      flashCopied(btn, 'copied');
-    });
-  }
-
-  /* ── artwork detail page ─────────────────────────────────── */
-  var artDetailBox = $('.art-detail');
-  var artPreview = $('#art-preview');
-  var artMount = $('#art-preview-mount');
-  var artTitleEl = $('#dlg-art-title');
-  var artDescEl = $('#dlg-art-desc');
-  var artCodeEl = $('#dlg-art-code');
-  var artCopyBtn = $('#dlg-art-copy');
-  var artDownload = $('#dlg-art-download');
-  var artPrevBtn = $('#dlg-art-prev');
-  var artNextBtn = $('#dlg-art-next');
-  var artDetail = { name: null, surface: 'night' };
-
-  var ART_SURFACES = [
-    { id: 'night', label: 'night', color: '#0E222C' },
-    { id: 'paper', label: 'paper', color: '#F1ECE2' },
-    { id: 'sky', label: 'sky', color: '#D9ECF4' }
-  ];
-  var artSwatches = $('#art-surface-swatches');
-  if (artSwatches) {
-    artSwatches.innerHTML = ART_SURFACES.map(function (s) {
-      return '<button type="button" class="swatch" data-art-surface="' + s.id + '" style="--sw:' + s.color + '" aria-label="' + s.label + ' surface" title="' + s.label + '" aria-pressed="' + (s.id === artDetail.surface) + '"></button>';
-    }).join('');
-    artSwatches.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-art-surface]');
-      if (!btn) return;
-      artDetail.surface = btn.dataset.artSurface;
-      $$('[data-art-surface]', artSwatches).forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
-      if (artPreview) artPreview.dataset.surface = artDetail.surface;
-    });
-  }
-
-  function renderArtworkPage() {
-    if (!artDetailBox) return;
-    var art = artByName.get(artDetailBox.dataset.artwork);
-    if (!art) return;
-    artDetail.name = art.name;
-    var idx = ART_DATA.artworks.indexOf(art);
-
-    if (artTitleEl) artTitleEl.textContent = art.title;
-    if (artDescEl) artDescEl.textContent = art.description;
-    if (artPreview) artPreview.dataset.surface = artDetail.surface;
-    if (artMount) artMount.innerHTML = scopeSvgIds(art.svg, 'page');
-    if (artCodeEl) artCodeEl.textContent = art.svg;
-    $$('[data-art-surface]').forEach(function (b) {
-      b.setAttribute('aria-pressed', b.dataset.artSurface === artDetail.surface ? 'true' : 'false');
-    });
-    if (artCopyBtn) setBtn(artCopyBtn, uiIcon('copy') + '<span>copy svg</span>');
-    if (artDownload) {
-      artDownload.href = asset('artworks/' + art.name + '.svg');
-      artDownload.setAttribute('download', art.name + '.svg');
-    }
-
-    var prev = ART_DATA.artworks[idx - 1];
-    var next = ART_DATA.artworks[idx + 1];
-    if (artPrevBtn) {
-      if (prev) {
-        artPrevBtn.href = asset('artworks/' + prev.name + '/');
-        artPrevBtn.hidden = false;
-        setBtn(artPrevBtn, uiIcon('arrow-left') + '<span>' + esc(prev.title) + '</span>');
-      } else {
-        artPrevBtn.hidden = true;
-        artPrevBtn.removeAttribute('href');
-      }
-    }
-    if (artNextBtn) {
-      if (next) {
-        artNextBtn.href = asset('artworks/' + next.name + '/');
-        artNextBtn.hidden = false;
-        setBtn(artNextBtn, '<span>' + esc(next.title) + '</span>' + uiIcon('arrow-right'));
-      } else {
-        artNextBtn.hidden = true;
-        artNextBtn.removeAttribute('href');
-      }
-    }
-  }
-
-  if (artCopyBtn) artCopyBtn.addEventListener('click', function () { copyArtworkSvg(artDetail.name, artCopyBtn); });
-
   /* ── dialog plumbing + hash routing ────────────────────────── */
   function syncModal() {
     root.classList.toggle('modal-open', iconDialog.open);
@@ -856,7 +671,6 @@
     var m;
     if ((m = h.match(/^#icon\/([a-z0-9-]+)\/([a-z0-9-]+)$/)) && styleById.has(m[1])) return { type: 'icon', style: m[1], name: m[2] };
     if ((m = h.match(/^#icon\/([a-z0-9-]+)$/))) return { type: 'icon', name: m[1] };
-    if ((m = h.match(/^#artwork\/([a-z0-9-]+)$/))) return { type: 'artwork', name: m[1] };
     return null;
   }
   function handleRoute() {
@@ -866,7 +680,6 @@
       openIconDialog(route.name);
       return;
     }
-    if (route && route.type === 'artwork' && artByName.has(route.name)) { location.href = asset('artworks/' + route.name + '/'); return; }
     if (iconDialog.open) iconDialog.close();
   }
   window.addEventListener('hashchange', handleRoute);
@@ -943,12 +756,6 @@
   });
   if (frameworkTabs.length) renderFramework();
 
-  var deskMini = $('#desk-mini');
-  if (deskMini) deskMini.addEventListener('click', function () {
-    usageCurrent = 'artwork';
-    renderUsage();
-  });
-
   // roving tabindex + arrow keys for every tablist
   $$('[role="tablist"]').forEach(function (list) {
     list.addEventListener('keydown', function (e) {
@@ -1004,14 +811,10 @@
 
   var paletteCommands = [
     { label: 'icons', kind: 'section', terms: 'icons svg grid search', href: '#icons' },
-    { label: 'artworks', kind: 'section', terms: 'artworks scenes illustrations', url: asset('artworks/') },
     { label: 'usage', kind: 'section', terms: 'usage code copy install', href: '#usage' }
   ].concat(
     ICON_DATA.icons.map(function (icon) {
       return { label: icon.name, kind: 'icon', terms: icon.name + ' ' + icon.category + ' ' + catLabel(icon.category) + ' ' + (icon.tags || []).join(' '), icon: icon.name };
-    }),
-    ART_DATA.artworks.map(function (art) {
-      return { label: art.title, kind: 'artwork', terms: art.title + ' ' + art.name + ' ' + (art.tags || []).join(' '), url: asset('artworks/' + art.name + '/') };
     })
   );
 
@@ -1132,7 +935,6 @@
   $$('[data-ui-icon]').forEach(function (el) { el.innerHTML = uiIcon(el.dataset.uiIcon); });
   $$('[data-close-dialog]').forEach(function (btn) { btn.innerHTML = uiIcon('x'); });
   if (iconClear) iconClear.innerHTML = uiIcon('x');
-  if (artClear) artClear.innerHTML = uiIcon('x');
   renderThemeBtn();
 
   /* ── hero typewriter ───────────────────────────────────────── */
@@ -1175,9 +977,7 @@
   }
 
   renderIcons();
-  renderArtGrid();
   renderUsage();
-  renderArtworkPage();
   renderIconDialog();
   handleRoute();
 })();

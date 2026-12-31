@@ -9,7 +9,6 @@ vendor/
 _site/
 .jekyll-cache/
 .jekyll-metadata
-_artworks/
 
 # logs and temp files
 *.log

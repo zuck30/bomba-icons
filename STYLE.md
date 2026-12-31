@@ -1,6 +1,6 @@
 # style guide
 
-conventions for drawing new icons and artworks in this repository. read this before generating anything. the hard technical limits are enforced by `scripts/check-icons.mjs` and `scripts/check-svg.mjs`, so anything that passes `npm run verify` is structurally valid; the rest of this file is about looking like the set already here.
+conventions for drawing new icons in this repository. read this before generating anything. the hard technical limits are enforced by `scripts/check-icons.mjs`, so anything that passes `npm run verify` is structurally valid; the rest of this file is about looking like the set already here.
 
 ## icons
 
@@ -40,30 +40,17 @@ the set has a light hand-drawn texture on top of the strict monoline grid. apply
 - simple stroke glyphs (arrows, checks, plus/minus) stay clean monoline. do not force echoes or fills onto shapes that do not support them.
 - before committing a batch, render a contact sheet at 32px and 16px and redraw any glyph that reads as a different object at small size (for example a paddle that reads as a magnifier, or a weight that reads as a padlock).
 
-## artworks
-
-add `artworks/<name>.svg` with `viewBox="0 0 400 400"`, `preserveAspectRatio="xMidYMid slice"` and `aria-hidden="true"` on the root, then register it in `sources/artworks.json` (array order is showcase order).
-
-- keep the canvas transparent: no full-viewbox background rect, no `-bg` gradients, no filters, radial gradients, clip paths, rasters, external references or text.
-- use two-stop linear gradients for metal and screens only. prefix every gradient id per scene (for example `bmA-screen`) and keep ids unique within the file.
-- every artwork needs at least 20 shapes and at least one stroked path. if removing an element drops the only stroked path, add a scene-native stroked detail (a chart line or a cable) on a screen instead.
-- palette: deep teal `#07465F`, screen blues `#0B7FA8` to `#07465F`, sky `#88CBE4`, orange `#F47D41` and yellow `#F1C74F` as accents, ink `#171310`, paper white. yellow is an accent for dots, suns and small highlights, never a large fill.
-- scenes are layered flat illustrations: devices, desks and figures centered on the transparent canvas, with screen content drawn as flat panels, bars and dots.
-- never repeat ambient props across artworks: no yellow sticky notes, no coffee cups, and no ambient star/dot backgrounds. these were removed from every scene on purpose. details that belong to the scene itself (grass under a football, a hoop behind a basketball) are fine.
-- render each finished artwork large and check it visually before committing.
-
 ## site rules
 
 standing decisions that are easy to accidentally undo. keep them unless the maintainer says otherwise.
 
 - keep the accepted yodlee light design and yodlee buttons in both themes, and keep the dark theme preserved.
 - light theme changes colors only in fonts and footer. switching themes must never change fonts or the footer design.
-- no orange or gold in site chrome (header, buttons, borders, dialog). artwork contents chosen by the maintainer are exempt.
+- no orange or gold in site chrome (header, buttons, borders, dialog).
 - icons render as a lucide-style tile grid of fixed square cards. tiles do not shrink with the selected glyph size; the size control (16–48, default 32) changes only the glyph inside the tile.
 - above the icons toolbar sits a liquid-glass style switcher (`line`, `duotone`, `bold`); the toolbar itself has no category chips: filtering is search-only (category ids and labels still match through search text). sorting is a single select with popularity (original featured set first, then release order), release date (newest first), and name (a–z), using the `order` field generated from `sources/icons.json` insertion order.
 - icon deep links keep the old `#icon/<name>` form for the default line style; other styles use `#icon/<style>/<name>` (for example `#icon/duotone/search`). the selected style drives the grid, preview, svg download, copy svg and copy jsx; icons missing a style fall back to line.
 - search must work with two words and no `&` (for example `commerce data`); an `&` typed in search is treated as the word "and".
-- artworks live at `/artworks/` with per-artwork routes at `/artworks/<name>/`, searchable, and not on the homepage.
 - the icon dialog defaults to a white surface, red ink `#E80032` (labelled only "red"), and size 128. the night surface is true black `#000000`. code is always visible in a fixed panel; there is no expanding "view code" step.
 - footer credit stays as: developed and maintained by [Shadrackovsky Takakura](https://zuck30.github.io/zuck30).
 
@@ -73,13 +60,11 @@ these look like mistakes but are deliberate. do not "fix" them:
 
 - the icons badge in `README.md` stays at 63 even though the set is much larger.
 - the examples table in `README.md` stays at the original 63 icons, centered, with light/dark `<picture>` variants under `assets/readme-dark/`.
-- the artwork showcase in `README.md` excludes `man-face`, `woman-face`, `headset` and `football`. those artworks are still live on the site; only the readme showcase omits them.
 
 ## workflow
 
-- edit `sources/`, `icons/` and `artworks/` only. `data/` and `_artworks/` are generated by `scripts/build.mjs`; never hand-edit them.
-- run `npm run verify` after every change (it rebuilds `data/` and runs both checkers). run `bundle exec jekyll build` after site, layout or style changes.
+- edit `sources/` and `icons/` only. `data/` is generated by `scripts/build.mjs`; never hand-edit it.
+- run `npm run verify` after every change (it rebuilds `data/` and checks every icon style). run `bundle exec jekyll build` after site, layout or style changes.
 - after adding or removing icons, add the duotone and bold twins (or confirm duotone stays pure line) and run `npm run generate:frameworks`; commit the regenerated `framework/react/` and `framework/react-native/` bundles with the same change. never edit those bundles by hand.
 - batch icon work in groups, verify after each group, and keep a running count so batches land on round totals.
 - commit with a descriptive message (for example `add batch 11: 200 more icons, 2263 total`), push `main`, then confirm the live site serves the new count at `https://zuck30.github.io/bomba-icons/data/icons.json` and that new files return 200 (removed files should return 404).
-- `_artworks/*.html` pages are generated and gitignored; ci runs `npm run verify` before the jekyll build, so detail routes exist on deploy without committing them.

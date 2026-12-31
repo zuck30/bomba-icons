@@ -1,7 +1,7 @@
 ---
 layout: default
 title: bomba icons | svgs with good taste
-description: hand-drawn stroke icons and layered inline svg scenes for front-end engineers with good taste in ui. plain svg files, transparent canvas, no runtime.
+description: hand-drawn stroke icons for front-end engineers with good taste in ui. plain svg files, transparent canvas, no runtime.
 ---
 
 <section class="hero" id="home" aria-labelledby="hero-title">
@@ -9,14 +9,13 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
     <img class="hero-photo-img" src="{{ '/assets/images/hero-1.webp' | relative_url }}" alt="" width="1600" height="914" fetchpriority="high" decoding="async">
   </div>
   <h1 id="hero-title" class="hero-title">bomba icons</h1>
-  <h2 class="hero-headline">svg icons and scenes with <span class="highlight">good taste</span></h2>
-  <p class="hero-subtitle" aria-label="tools that help make your jobs more professional. hand-drawn stroke icons and layered desk scenes for front-end interfaces. plain svg files, transparent canvas, tint with currentcolor, no runtime.">
-    <span aria-hidden="true">tools that help make your jobs more professional. hand-drawn stroke icons and layered desk scenes for front-end interfaces.</span>
+  <h2 class="hero-headline">svg icons with <span class="highlight">good taste</span></h2>
+  <p class="hero-subtitle" aria-label="tools that help make your jobs more professional. hand-drawn stroke icons for front-end interfaces. plain svg files, transparent canvas, tint with currentcolor, no runtime.">
+    <span aria-hidden="true">tools that help make your jobs more professional. hand-drawn stroke icons for front-end interfaces.</span>
     <span class="hero-typed-row" aria-hidden="true"><span id="hero-typed">plain svg files, zero setup.</span></span>
   </p>
   <div class="hero-buttons">
     <a href="#icons" class="btn btn-primary">browse icons<span class="btn-arrow" aria-hidden="true"></span></a>
-    <a href="{{ '/artworks/' | relative_url }}" class="btn btn-outline">view artworks<span class="btn-arrow" aria-hidden="true"></span></a>
   </div>
 </section>
 
@@ -67,7 +66,7 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
       <p>no icons match <strong id="icon-empty-query"></strong>.</p>
       <button class="btn btn-outline" type="button" id="icon-empty-reset">clear filters</button>
     </div>
-    <noscript><p class="noscript">this gallery renders with javascript. the raw files live in <code>icons/</code>, <code>artworks/</code> and <code>data/</code>.</p></noscript>
+    <noscript><p class="noscript">this gallery renders with javascript. the raw files live in <code>icons/</code> and <code>data/</code>.</p></noscript>
   </div>
 </section>
 
@@ -84,19 +83,19 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
           <li>
             <div>
               <h3>copy</h3>
-              <p>open an icon or artwork and copy svg, or jsx for icons. jsx keeps camelCase attributes and is ready for react or vue. tint an icon by setting <code>color</code> on a parent.</p>
+              <p>open an icon and copy svg, or jsx. jsx keeps camelCase attributes and is ready for react or vue. tint an icon by setting <code>color</code> on a parent.</p>
             </div>
           </li>
           <li>
             <div>
               <h3>reference</h3>
-              <p>load <code>icons/&lt;name&gt;.svg</code>, <code>icons/duotone/&lt;name&gt;.svg</code>, <code>icons/bold/&lt;name&gt;.svg</code> or <code>artworks/&lt;name&gt;.svg</code> from a bundler, cdn or <code>&lt;img&gt;</code>. icons ship at 24 × 24; override size in css when needed.</p>
+              <p>load <code>icons/&lt;name&gt;.svg</code>, <code>icons/duotone/&lt;name&gt;.svg</code> or <code>icons/bold/&lt;name&gt;.svg</code> from a bundler, cdn or <code>&lt;img&gt;</code>. icons ship at 24 × 24; override size in css when needed.</p>
             </div>
           </li>
           <li>
             <div>
               <h3>extend</h3>
-              <p>drop a new svg into <code>icons/</code> or <code>artworks/</code>, add its entry in <code>sources/</code>, then run <code>npm run verify</code>.</p>
+              <p>drop a new svg into <code>icons/</code>, add its entry in <code>sources/</code>, then run <code>npm run verify</code>.</p>
             </div>
           </li>
         </ol>
@@ -128,26 +127,12 @@ description: hand-drawn stroke icons and layered inline svg scenes for front-end
       <span class="t">&lt;path</span> <span class="a">d</span>=<span class="s">"M15.3 15.3l5.2 5.2"</span> <span class="t">/&gt;</span>
     <span class="t">&lt;/svg&gt;</span>
   );
-}</code><code data-code-panel="artwork" hidden><span class="c">&lt;!-- every artwork is self-contained and transparent --&gt;</span>
-<span class="t">&lt;figure</span> <span class="a">class</span>=<span class="s">"artwork"</span><span class="t">&gt;</span>
-  <span class="t">&lt;svg</span> <span class="a">viewBox</span>=<span class="s">"0 0 400 400"</span> <span class="a">preserveAspectRatio</span>=<span class="s">"xMidYMid slice"</span>
-       <span class="a">xmlns</span>=<span class="s">"http://www.w3.org/2000/svg"</span> <span class="a">aria-hidden</span>=<span class="s">"true"</span><span class="t">&gt;</span>
-    <span class="t">&lt;defs&gt;</span>
-      <span class="t">&lt;linearGradient</span> <span class="a">id</span>=<span class="s">"bmA-screen"</span> <span class="a">x1</span>=<span class="s">"0"</span> <span class="a">y1</span>=<span class="s">"0"</span> <span class="a">x2</span>=<span class="s">"1"</span> <span class="a">y2</span>=<span class="s">"1"</span><span class="t">&gt;</span>
-        <span class="t">&lt;stop</span> <span class="a">offset</span>=<span class="s">"0"</span> <span class="a">stop-color</span>=<span class="s">"#0B7FA8"</span><span class="t">/&gt;</span>
-        <span class="t">&lt;stop</span> <span class="a">offset</span>=<span class="s">"1"</span> <span class="a">stop-color</span>=<span class="s">"#07465F"</span><span class="t">/&gt;</span>
-      <span class="t">&lt;/linearGradient&gt;</span>
-    <span class="t">&lt;/defs&gt;</span>
-    <span class="c">&lt;!-- desk, devices, screen ui, accessories --&gt;</span>
-  <span class="t">&lt;/svg&gt;</span>
-<span class="t">&lt;/figure&gt;</span></code></pre>
-        <button class="desk-hotspot" id="desk-mini" type="button" aria-label="show the artwork example on the macbook screen" title="mac mini: show artwork example"></button>
+}</code></pre>
         </div>
         <figcaption class="desk-dock">
           <div class="code-tabs" role="tablist" aria-label="usage examples">
             <button class="code-tab" type="button" role="tab" data-code-tab="html" aria-selected="true">html</button>
             <button class="code-tab" type="button" role="tab" data-code-tab="jsx" aria-selected="false">jsx</button>
-            <button class="code-tab" type="button" role="tab" data-code-tab="artwork" aria-selected="false">artwork</button>
           </div>
           <button class="code-copy" type="button" id="usage-copy"></button>
         </figcaption>
