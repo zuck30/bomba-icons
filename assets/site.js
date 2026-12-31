@@ -4,6 +4,9 @@
 
   var ICON_DATA = window.BOMBA_ICONS || { categories: [], icons: [] };
   var ART_DATA = window.BOMBA_ARTWORKS || { artworks: [] };
+  var STYLE_DATA = ICON_DATA.styles && ICON_DATA.styles.length ? ICON_DATA.styles : [{ id: 'line', label: 'line', dir: 'icons', default: true }];
+  var DEFAULT_STYLE = STYLE_DATA.find(function (s) { return s.default; }) || STYLE_DATA[0];
+  var DEFAULT_STYLE_ID = DEFAULT_STYLE.id;
   var BASE = window.BOMBA_BASE || '/';
 
   var $ = function (sel, root) { return (root || document).querySelector(sel); };
@@ -20,6 +23,24 @@
   var iconByName = new Map(ICON_DATA.icons.map(function (i) { return [i.name, i]; }));
   var artByName = new Map(ART_DATA.artworks.map(function (a) { return [a.name, a]; }));
   var categoryById = new Map(ICON_DATA.categories.map(function (c) { return [c.id, c]; }));
+  var styleById = new Map(STYLE_DATA.map(function (s) { return [s.id, s]; }));
+
+  function hasStyle(icon, styleId) {
+    if (!styleId || styleId === DEFAULT_STYLE_ID) return true;
+    return Boolean(icon.styleSvgs && icon.styleSvgs[styleId]);
+  }
+  function iconSvg(icon, styleId) {
+    if (styleId && styleId !== DEFAULT_STYLE_ID && icon.styleSvgs && icon.styleSvgs[styleId]) return icon.styleSvgs[styleId];
+    return icon.svg;
+  }
+  function styleDir(styleId) {
+    var style = styleById.get(styleId);
+    return style && style.dir ? style.dir : 'icons';
+  }
+  function iconHash(name, styleId) {
+    if (!styleId || styleId === DEFAULT_STYLE_ID) return '#icon/' + name;
+    return '#icon/' + styleId + '/' + name;
+  }
 
   function uiIcon(name) {
     var icon = iconByName.get(name);
@@ -138,8 +159,47 @@
   var iconPagination = $('#icon-pagination');
   var iconPageStatus = $('#icon-pagination-status');
   var iconPageControls = $('#icon-pagination-controls');
+  var styleControl = $('#style-control');
+  var styleControlWrap = $('#style-control-wrap');
   var ICON_PAGE_SIZE = 48;
-  var iconState = { query: '', sort: 'popularity', size: 32, page: 1, results: [] };
+  var storedStyle = null;
+  try { storedStyle = localStorage.getItem('bomba-icon-style'); } catch (e) {}
+  var initialStyle = styleById.has(storedStyle) ? storedStyle : DEFAULT_STYLE_ID;
+  var iconState = { query: '', sort: 'popularity', size: 32, style: initialStyle, page: 1, results: [] };
+
+  function renderStyleControl() {
+    if (!styleControl) return;
+    if (STYLE_DATA.length <= 1) {
+      if (styleControlWrap) styleControlWrap.hidden = true;
+      return;
+    }
+    styleControl.innerHTML = STYLE_DATA.map(function (s) {
+      var count = s.complete ? (s.count || ICON_DATA.icons.length) + ' icons' : (s.count || 0) + ' of ' + ICON_DATA.icons.length + ' icons';
+      return '<button type="button" data-icon-style="' + esc(s.id) + '" aria-pressed="' + (s.id === iconState.style ? 'true' : 'false') + '" title="' + esc((s.blurb || s.label) + ' (' + count + ')') + '">' + esc(s.label) + '</button>';
+    }).join('');
+  }
+  function setIconStyle(styleId, fromUser) {
+    if (!styleById.has(styleId)) return;
+    var changed = iconState.style !== styleId;
+    iconState.style = styleId;
+    if (fromUser) {
+      try { localStorage.setItem('bomba-icon-style', styleId); } catch (e) {}
+    }
+    renderStyleControl();
+    if (changed) renderIcons();
+    if (iconDetail.name) {
+      renderIconDialog();
+      if (iconDialog.open) {
+        try { history.replaceState(null, '', iconHash(iconDetail.name, iconState.style)); } catch (e) {}
+      }
+    }
+  }
+  renderStyleControl();
+  if (styleControl) styleControl.addEventListener('click', function (e) {
+    var btn = e.target.closest('button[data-icon-style]');
+    if (!btn) return;
+    setIconStyle(btn.dataset.iconStyle, true);
+  });
 
   function sortIcons(list) {
     var sorted = list.slice();
@@ -227,7 +287,7 @@
     iconGrid.innerHTML = pageResults.map(function (icon) {
       return '<article class="icon-tile" data-name="' + esc(icon.name) + '">' +
         '<button class="icon-tile-main" type="button" data-open-icon="' + esc(icon.name) + '" aria-label="inspect ' + esc(icon.name) + ' icon">' +
-          '<span class="icon-tile-glyph" aria-hidden="true">' + icon.svg + '</span>' +
+          '<span class="icon-tile-glyph" aria-hidden="true">' + iconSvg(icon, iconState.style) + '</span>' +
           '<span class="icon-tile-name">' + esc(icon.name) + '</span>' +
         '</button>' +
         '<button class="icon-tile-copy" type="button" data-copy-icon="' + esc(icon.name) + '" aria-label="copy ' + esc(icon.name) + ' svg" title="copy svg">' + uiIcon('copy') + '</button>' +
@@ -312,7 +372,7 @@
 
   if (iconGrid) iconGrid.addEventListener('click', function (e) {
     var openBtn = e.target.closest('[data-open-icon]');
-    if (openBtn) { navigateTo('#icon/' + openBtn.dataset.openIcon); return; }
+    if (openBtn) { navigateTo(iconHash(openBtn.dataset.openIcon, iconState.style)); return; }
     var copyBtn = e.target.closest('[data-copy-icon]');
     if (copyBtn) copyQuickIcon(copyBtn.dataset.copyIcon, copyBtn);
   });
@@ -320,7 +380,7 @@
   function copyQuickIcon(name, btn) {
     var icon = iconByName.get(name);
     if (!icon) return;
-    copyText(icon.svg).then(function (ok) {
+    copyText(iconSvg(icon, iconState.style)).then(function (ok) {
       if (ok) { toast('copied ' + name + '.svg'); flashIconOnly(btn); }
       else toast('copy failed \u2014 open the icon and copy the code');
     });
@@ -358,21 +418,31 @@
   function pascal(name) {
     return name.split('-').map(function (p) { return p.charAt(0).toUpperCase() + p.slice(1); }).join('') + 'Icon';
   }
-  function iconToJsx(icon) {
-    var innerMatch = icon.svg.match(/^<svg\b[^>]*>([\s\S]*)<\/svg>$/);
+  function iconToJsx(icon, styleId) {
+    var activeStyle = styleId || iconState.style;
+    var svg = iconSvg(icon, activeStyle);
+    var innerMatch = svg.match(/^<svg\b[^>]*>([\s\S]*)<\/svg>$/);
     var inner = innerMatch ? innerMatch[1].trim() : '';
     var tags = inner.match(/<[^>]+>/g) || [];
+    var duotone = Boolean(activeStyle && activeStyle !== DEFAULT_STYLE_ID && hasStyle(icon, activeStyle));
     var lines = tags.map(function (tag) {
       var m = tag.match(/^<([a-zA-Z]+)\b([^>]*?)\/?>$/);
       if (!m) return tag;
+      var raw = m[2].trim();
+      var isDuoShape = /\bdata-duo=/.test(raw);
       var attrs = '';
-      m[2].trim().replace(/([a-zA-Z:-]+)="([^"]*)"/g, function (mm, k, v) {
+      raw.replace(/([a-zA-Z:-]+)="([^"]*)"/g, function (mm, k, v) {
+        if (isDuoShape && (k === 'data-duo' || k === 'fill' || k === 'fill-opacity')) return '';
         attrs += ' ' + (ATTR_MAP[k] || k) + '="' + v + '"';
         return '';
       });
+      if (isDuoShape) attrs += ' fill={duotoneColor} fillOpacity={duotoneOpacity}';
       return '<' + m[1] + attrs + ' />';
     });
-    return 'export function ' + pascal(icon.name) + '({ size = 24, ...props }) {\n' +
+    var params = duotone
+      ? "size = 24, duotoneColor = 'currentColor', duotoneOpacity = 0.18, ...props"
+      : 'size = 24, ...props';
+    return 'export function ' + pascal(icon.name) + '({ ' + params + ' }) {\n' +
       '  return (\n' +
       '    <svg\n' +
       '      xmlns="http://www.w3.org/2000/svg"\n' +
@@ -479,7 +549,7 @@
   });
 
   function iconCode(icon) {
-    return iconDetail.tab === 'jsx' ? iconToJsx(icon) : icon.svg;
+    return iconDetail.tab === 'jsx' ? iconToJsx(icon) : iconSvg(icon, iconState.style);
   }
 
   function iconNav() {
@@ -497,7 +567,7 @@
     iconPreview.dataset.surface = iconDetail.surface;
     iconGlyph.style.color = iconDetail.ink;
     iconGlyph.style.setProperty('--dlg-size', iconDetail.size);
-    iconGlyph.innerHTML = icon.svg;
+    iconGlyph.innerHTML = iconSvg(icon, iconState.style);
     syncIconPills();
 
     iconTabs.forEach(function (tab) {
@@ -507,7 +577,8 @@
     });
     iconCodeEl.textContent = iconCode(icon);
     setBtn(iconCopyBtn, uiIcon('copy') + '<span>copy ' + iconDetail.tab + '</span>');
-    iconDownload.href = asset('icons/' + icon.name + '.svg');
+    var activeDir = hasStyle(icon, iconState.style) ? styleDir(iconState.style) : styleDir(DEFAULT_STYLE_ID);
+    iconDownload.href = asset(activeDir + '/' + icon.name + '.svg');
     iconDownload.setAttribute('download', icon.name + '.svg');
 
     var nav = iconNav();
@@ -561,7 +632,7 @@
     if (!target) return;
     iconDetail.name = target.name;
     renderIconDialog();
-    try { history.replaceState(null, '', '#icon/' + target.name); } catch (e) {}
+    try { history.replaceState(null, '', iconHash(target.name, iconState.style)); } catch (e) {}
     if (iconPanel) iconPanel.scrollTop = 0;
   }
   iconPrevBtn.addEventListener('click', function () { stepIcon(-1); });
@@ -780,13 +851,18 @@
     var h = location.hash || '';
     try { h = decodeURIComponent(h); } catch (e) {}
     var m;
+    if ((m = h.match(/^#icon\/([a-z0-9-]+)\/([a-z0-9-]+)$/)) && styleById.has(m[1])) return { type: 'icon', style: m[1], name: m[2] };
     if ((m = h.match(/^#icon\/([a-z0-9-]+)$/))) return { type: 'icon', name: m[1] };
     if ((m = h.match(/^#artwork\/([a-z0-9-]+)$/))) return { type: 'artwork', name: m[1] };
     return null;
   }
   function handleRoute() {
     var route = parseHash();
-    if (route && route.type === 'icon' && iconByName.has(route.name)) { openIconDialog(route.name); return; }
+    if (route && route.type === 'icon' && iconByName.has(route.name)) {
+      if (route.style && route.style !== iconState.style) setIconStyle(route.style, false);
+      openIconDialog(route.name);
+      return;
+    }
     if (route && route.type === 'artwork' && artByName.has(route.name)) { location.href = asset('artworks/' + route.name + '/'); return; }
     if (iconDialog.open) iconDialog.close();
   }
@@ -929,7 +1005,7 @@
     { label: 'usage', kind: 'section', terms: 'usage code copy install', href: '#usage' }
   ].concat(
     ICON_DATA.icons.map(function (icon) {
-      return { label: icon.name, kind: 'icon', terms: icon.name + ' ' + icon.category + ' ' + catLabel(icon.category) + ' ' + (icon.tags || []).join(' '), hash: '#icon/' + icon.name };
+      return { label: icon.name, kind: 'icon', terms: icon.name + ' ' + icon.category + ' ' + catLabel(icon.category) + ' ' + (icon.tags || []).join(' '), icon: icon.name };
     }),
     ART_DATA.artworks.map(function (art) {
       return { label: art.title, kind: 'artwork', terms: art.title + ' ' + art.name + ' ' + (art.tags || []).join(' '), url: asset('artworks/' + art.name + '/') };
@@ -962,6 +1038,10 @@
     closePalette(false);
     if (cmd.url) {
       location.href = cmd.url;
+    } else if (cmd.icon) {
+      var hash = iconHash(cmd.icon, iconState.style);
+      if (iconGrid) navigateTo(hash);
+      else location.href = asset('') + hash;
     } else if (cmd.hash) {
       if (iconGrid) navigateTo(cmd.hash);
       else location.href = asset('') + cmd.hash;

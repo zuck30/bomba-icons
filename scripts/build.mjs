@@ -16,6 +16,7 @@ function fail(message) {
 }
 
 const iconMeta = JSON.parse(read('sources', 'icons.json'));
+const styleMeta = JSON.parse(read('sources', 'styles.json'));
 const iconFiles = listSvg('icons');
 const categoryIds = new Set(iconMeta.categories.map(c => c.id));
 
@@ -25,17 +26,52 @@ for (const [name, meta] of Object.entries(iconMeta.icons)) {
   if (!categoryIds.has(meta.category)) fail(`icon "${name}" uses unknown category "${meta.category}"`);
 }
 
+const styles = styleMeta.styles;
+const styleIds = new Set();
+let defaultStyle = null;
+for (const style of styles) {
+  if (!/^[a-z0-9-]+$/.test(style.id)) fail(`invalid style id "${style.id}"`);
+  if (styleIds.has(style.id)) fail(`duplicate style id "${style.id}"`);
+  styleIds.add(style.id);
+  if (style.default) {
+    if (defaultStyle) fail('only one style can be default');
+    defaultStyle = style;
+  }
+}
+if (!defaultStyle) fail('sources/styles.json needs one default style');
+if (defaultStyle.dir !== 'icons') fail('the default style must use icons/');
+
+const styleFiles = new Map();
+for (const style of styles) {
+  const names = listSvg(style.dir);
+  styleFiles.set(style.id, new Set(names));
+  for (const name of names) {
+    if (!iconMeta.icons[name]) fail(`${style.dir}/${name}.svg has no entry in sources/icons.json`);
+  }
+}
+for (const name of Object.keys(iconMeta.icons)) {
+  if (!styleFiles.get(defaultStyle.id).has(name)) fail(`sources/icons.json lists "${name}" but icons/${name}.svg is missing`);
+}
+
 const order = new Map(iconMeta.categories.map((c, i) => [c.id, i]));
 const releaseOrder = new Map(Object.keys(iconMeta.icons).map((name, i) => [name, i]));
 const icons = Object.entries(iconMeta.icons)
   .sort(([a, ma], [b, mb]) => order.get(ma.category) - order.get(mb.category) || a.localeCompare(b))
-  .map(([name, meta]) => ({
-    name,
-    category: meta.category,
-    tags: meta.tags || [],
-    order: releaseOrder.get(name),
-    svg: read('icons', `${name}.svg`).trim(),
-  }));
+  .map(([name, meta]) => {
+    const styleSvgs = {};
+    for (const style of styles) {
+      if (style.default) continue;
+      if (styleFiles.get(style.id).has(name)) styleSvgs[style.id] = read(style.dir, `${name}.svg`).trim();
+    }
+    return {
+      name,
+      category: meta.category,
+      tags: meta.tags || [],
+      order: releaseOrder.get(name),
+      svg: read(defaultStyle.dir, `${name}.svg`).trim(),
+      styleSvgs,
+    };
+  });
 
 const artworkMeta = JSON.parse(read('sources', 'artworks.json'));
 const artworkFiles = listSvg('artworks');
@@ -66,6 +102,18 @@ const iconsData = {
   stroke: 1.75,
   count: icons.length,
   categories: iconMeta.categories,
+  styles: styles.map(style => {
+    const count = [...styleFiles.get(style.id)].filter(name => iconMeta.icons[name]).length;
+    return {
+      id: style.id,
+      label: style.label,
+      blurb: style.blurb || '',
+      default: Boolean(style.default),
+      dir: style.dir,
+      count,
+      complete: count === icons.length,
+    };
+  }),
   icons,
 };
 const artworksData = {

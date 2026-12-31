@@ -1,0 +1,17 @@
+{
+  "styles": [
+    {
+      "id": "line",
+      "label": "line",
+      "blurb": "hand-drawn monoline",
+      "dir": "icons",
+      "default": true
+    },
+    {
+      "id": "duotone",
+      "label": "duotone",
+      "blurb": "hand-drawn line with a tinted wash",
+      "dir": "icons/duotone"
+    }
+  ]
+}

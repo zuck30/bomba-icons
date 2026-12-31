@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="10" cy="10" r="4.2" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <circle cx="15" cy="9" r="3.6" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <circle cx="12.5" cy="13.5" r="4" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <path d="M12 16v4.5M8 20.5h8"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect x="5" y="9" width="14" height="11" rx="1.5" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <polygon points="7,9 12,6 17,9" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <circle cx="12" cy="4.5" r="1.8" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <rect x="9.5" y="12.5" width="5" height="4" rx="1" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <path d="M9.5 18h5"/>
+  <circle cx="7" cy="14.5" r="0.9" fill="currentColor" stroke="none"/>
+  <circle cx="17" cy="14.5" r="0.9" fill="currentColor" stroke="none"/>
+</svg>

@@ -8,10 +8,24 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/check-svg.mjs && node scripts/check-icons.mjs",
     "verify": "npm run build && npm run check",
-    "generate:frameworks": "node scripts/generate-frameworks.mjs"
+    "generate:frameworks": "node scripts/generate-frameworks.mjs",
+    "derive:duotone": "node scripts/derive-duotone.mjs"
   },
   "main": "framework/react/index.js",
   "react-native": "framework/react-native/index.js",
+  "exports": {
+    ".": {
+      "react-native": "./framework/react-native/index.js",
+      "default": "./framework/react/index.js"
+    },
+    "./duotone": {
+      "react-native": "./framework/react-native/duotone.js",
+      "default": "./framework/react/duotone.js"
+    },
+    "./icons/*": "./icons/*",
+    "./framework/*": "./framework/*",
+    "./package.json": "./package.json"
+  },
   "sideEffects": false,
   "files": [
     "framework",

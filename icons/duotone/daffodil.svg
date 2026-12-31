@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <ellipse cx="12" cy="7" rx="1.8" ry="3" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <ellipse cx="12" cy="7" rx="1.8" ry="3" transform="rotate(60 12 12)" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <ellipse cx="12" cy="7" rx="1.8" ry="3" transform="rotate(120 12 12)" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <ellipse cx="12" cy="7" rx="1.8" ry="3" transform="rotate(180 12 12)" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <ellipse cx="12" cy="7" rx="1.8" ry="3" transform="rotate(240 12 12)" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <ellipse cx="12" cy="7" rx="1.8" ry="3" transform="rotate(300 12 12)" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <circle cx="12" cy="12" r="2.2" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+  <circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/>
+  <path d="M12 17v4"/>
+  <path d="M12 19c-2.5.5-4-.5-5-2.5 2-.8 4 0 5 1.8z" fill="currentColor" fill-opacity="0.18" data-duo=""/>
+</svg>

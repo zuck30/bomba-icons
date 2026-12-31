@@ -15,6 +15,13 @@
 
 Hand-drawn stroke icons and layered inline SVG scenes for front-end interfaces, as plain SVG files with transparent canvases shipped with a static Jekyll gallery for browsing, copying, and deep links.
 
+## Styles
+
+Every icon ships in two styles on the same 24 × 24 grid:
+
+- **line** (default): the original hand-drawn monoline in `icons/<name>.svg`.
+- **duotone**: the same line with a light `currentColor` wash on its closed body shapes in `icons/duotone/<name>.svg`. The wash uses `fill="currentColor" fill-opacity="0.18"` and a `data-duo` hook, so it tints with the glyph and can be restyled with CSS. Glyphs without a closed body stay pure line.
+
 ## Examples
 
 Every stroke icon in the set, rendered as plain files:
@@ -148,6 +155,16 @@ import { Search, ArrowRight } from 'bomba-icons';
 ```
 
 Props spread onto the underlying SVG, so `width`, `height`, `className` and `style` all work. Tint with CSS `color`, since icons use `currentColor`. If you would rather not install from npm, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
+
+For the duotone style, import from the `duotone` subpath. Duotone components also accept `duotoneColor` (defaults to `currentColor`) and `duotoneOpacity` (defaults to `0.18`):
+
+```jsx
+import { Search } from 'bomba-icons/duotone';
+
+<Search width={32} height={32} duotoneColor="#88CBE4" duotoneOpacity={0.22} />
+```
+
+The plain SVG equivalent lives at `icons/duotone/search.svg`; override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`.
 
 ### React Native
 
@@ -372,7 +389,7 @@ Only mark the result as safe HTML (`html_safe`, `raw`, `<%-`) for these trusted 
 
 ## Gallery
 
-The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, copies SVG or JSX, and shows the scenes on paper, night and sky surfaces at `/artworks/`. It supports deep links such as `#icon/search` and routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
+The gallery at [zuck30.github.io/bomba-icons](https://zuck30.github.io/bomba-icons/) shows every icon in a searchable grid, switches between the line and duotone styles, copies SVG or JSX, and shows the scenes on paper, night and sky surfaces at `/artworks/`. It supports deep links such as `#icon/search` and `#icon/duotone/search`, routes such as `/artworks/analytics-desk/`, light and dark themes, and a `⌘K` command palette.
 
 ## Development
 
@@ -391,7 +408,7 @@ Pushes to `main` deploy the gallery to GitHub Pages through `.github/workflows/j
 
 Add `icons/<name>.svg` in kebab-case with the root attributes shown above. Allowed elements are `path`, `circle`, `rect`, `ellipse`, `line`, `polyline` and `polygon`. Keep `stroke="currentColor"`, `stroke-width="1.75"`, round caps and joins, and no inline hex, IDs, classes, gradients or text. Filled dots use `fill="currentColor" stroke="none"`.
 
-Add the icon to `sources/icons.json` with a `category` and `tags`, then run `npm run verify`.
+Add the icon to `sources/icons.json` with a `category` and `tags`. For the duotone style, start with `node scripts/derive-duotone.mjs <name>` (or `npm run derive:duotone -- <name>`), review `icons/duotone/<name>.svg`, then run `npm run verify` and `npm run generate:frameworks`.
 
 ## Adding an Artwork
 
