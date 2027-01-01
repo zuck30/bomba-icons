@@ -888,22 +888,25 @@ h6 {
   letter-spacing: 0.02em;
   line-height: 1;
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--y-purple);
   background: transparent;
-  border: 0;
+  border: 2px solid var(--y-purple);
   border-radius: 10px;
   cursor: pointer;
   transition:
     color 180ms ease,
+    border-color 180ms ease,
     transform 220ms cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .glass-switch button:hover {
-  color: var(--text-primary);
+  color: var(--y-blue);
+  border-color: var(--y-blue);
 }
 
 .glass-switch button[aria-pressed='true'] {
   color: var(--y-ink);
+  border-color: var(--y-blue);
 }
 
 .glass-switch button:active {
