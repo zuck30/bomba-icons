@@ -18,7 +18,7 @@ add `icons/<name>.svg` in kebab-case with this exact root:
 
 ### styles
 
-styles live in `sources/styles.json`; `line` is the default in `icons/`, `duotone` mirrors the same names in `icons/duotone/`, `bold` mirrors them in `icons/bold/` with `stroke-width="2.25"` (declared as `stroke` in `sources/styles.json`), and `solid` is a curated filled starter set in `icons/solid/`. every style keeps the same 24px grid and root attributes apart from its style stroke, so `npm run verify` checks every directory.
+styles live in `sources/styles.json`; `line` is the default in `icons/`, `duotone` mirrors the same names in `icons/duotone/`, `bold` mirrors them in `icons/bold/` with `stroke-width="2.25"` (declared as `stroke` in `sources/styles.json`), and `solid` mirrors them in `icons/solid/` at the same 2.25 stroke with filled silhouettes. every style keeps the same 24px grid and root attributes apart from its style stroke, so `npm run verify` checks every directory.
 
 - duotone adds a light wash to closed body shapes: `fill="currentColor" fill-opacity="0.18" data-duo=""`. preserve existing solid accents (`fill="currentColor" stroke="none"`) as they are; never put `data-duo` on them.
 - start from `node scripts/derive-duotone.mjs <name> ...` (or `--all`, `--category <id>`, `--force`), then review the result at 32px and 16px and hand-fix any glyph whose wash reads wrong. committed svgs are the source of truth; the script is only a first pass.
@@ -31,7 +31,7 @@ styles live in `sources/styles.json`; `line` is the default in `icons/`, `duoton
 
 ### solid
 
-`solid` is a deliberately partial, curated starter set, not a mass-generated style. derive a candidate from the line icon with `node scripts/derive-solid.mjs <name>` (or `npm run derive:solid -- <name>`): closed non-solid body shapes become `fill="currentColor"` at the 2.25 stroke. keep only glyphs that still read cleanly as filled silhouettes at 32px; icons full of interior detail stay line for now. record accepted names in `sources/solid-icons.json`. icons missing from `icons/solid/` fall back to line in the gallery.
+`solid` covers every icon. derive it with `node scripts/derive-solid.mjs --all` (or `npm run derive:solid -- --all --force`): closed body shapes become `fill="currentColor"` at the 2.25 stroke, and a closed body is only filled when no other shape sits inside it; detail-dense glyphs therefore keep the bold hand-drawn form instead of collapsing into a blob. names in `sources/solid-icons.json` are reviewed silhouettes where filling every closed body is forced. when adding an icon, derive its solid twin and check it at 32px; add it to the forced list only if it reads cleanly as a filled silhouette.
 
 ### texture
 

@@ -23,7 +23,7 @@
     {
       "id": "solid",
       "label": "solid",
-      "blurb": "filled silhouettes (curated starter set)",
+      "blurb": "filled silhouettes with heavier detail lines",
       "dir": "icons/solid",
       "stroke": 2.25
     }
