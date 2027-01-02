@@ -4,6 +4,10 @@
   "description": "hand-built inline svg icons for front-end engineers with good taste in ui.",
   "type": "module",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zuck30/bomba-icons.git"
+  },
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/check-icons.mjs",
