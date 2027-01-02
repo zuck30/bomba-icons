@@ -3,6 +3,7 @@
 
 # dependencies and local bundles
 node_modules/
+dist/
 vendor/
 
 # jekyll build output

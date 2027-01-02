@@ -64,6 +64,7 @@ these look like mistakes but are deliberate. do not "fix" them:
 
 - the icons badge in `README.md` stays at 63 even though the set is much larger.
 - the examples table in `README.md` stays at the original 63 icons, centered, with light/dark `<picture>` variants under `assets/readme-dark/`. the style comparison below it shows seven of those icons in all four styles, with dark variants under `assets/readme-dark/<style>/` (line stays flat in `assets/readme-dark/`).
+- no em dashes anywhere: readme, site copy, code comments and generated headers included. use a colon, comma, period, parentheses or a rewrite instead.
 
 ## workflow
 
@@ -72,3 +73,4 @@ these look like mistakes but are deliberate. do not "fix" them:
 - after adding or removing icons, add the duotone and bold twins (or confirm duotone stays pure line), consider the solid starter set for clean silhouettes, and run `npm run generate:frameworks`; commit the regenerated `framework/react/` and `framework/react-native/` bundles with the same change. never edit those bundles by hand.
 - batch icon work in groups, verify after each group, and keep a running count so batches land on round totals.
 - commit with a descriptive message (for example `add batch 11: 200 more icons, 2263 total`), push `main`, then confirm the live site serves the new count at `https://zuck30.github.io/bomba-icons/data/icons.json` and that new files return 200 (removed files should return 404).
+- to release to npm, bump `version` in `package.json`, commit, then push a matching `v<version>` tag. `.github/workflows/publish.yml` checks the tag against `package.json`, runs `npm run verify`, regenerates frameworks (including the per-icon modules in gitignored `dist/`, built by the `prepack` script at pack time), fails if committed generated files are out of sync, and publishes with provenance. it needs an `NPM_TOKEN` repository secret.

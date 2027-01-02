@@ -268,6 +268,18 @@ import { Search } from 'bomba-icons/duotone';
 
 The plain SVG equivalent lives at `icons/duotone/search.svg`; override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`. Bold and solid work the same way: `import { Search } from 'bomba-icons/bold';` for the heavier stroke, or `import { Search } from 'bomba-icons/solid';` for filled silhouettes.
 
+All bundles ship TypeScript declarations, so strict TypeScript projects type-check icons and the duotone props out of the box. For web apps that import only a few icons, per-icon React modules load a single icon instead of a whole style bundle. Named and default imports both work, and the style segment changes the same way as the bundles:
+
+```jsx
+import { Search } from 'bomba-icons/react/Search';
+// or: import Search from 'bomba-icons/react/Search';
+import { Search as SearchDuotone } from 'bomba-icons/react/duotone/Search';
+
+<SearchDuotone width={32} duotoneColor="#88CBE4" duotoneOpacity={0.22} />
+```
+
+Per-icon modules are generated into `dist/` at pack time (`npm run generate:frameworks` builds them locally) and ship in the npm tarball. React Native keeps using the style bundles above: Metro resolves them automatically, and their declarations live in `framework/react-native/*.d.ts`.
+
 ### React Native
 
 Install `react-native-svg`, then install the icons the same way. The `react-native` field in `package.json` points Metro at the generated bundle in `framework/react-native/`:

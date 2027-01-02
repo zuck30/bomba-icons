@@ -1,6 +1,6 @@
 {
   "name": "bomba-icons",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "hand-built inline svg icons for front-end engineers with good taste in ui.",
   "type": "module",
   "license": "MIT",
@@ -9,28 +9,50 @@
     "check": "node scripts/check-icons.mjs",
     "verify": "npm run build && npm run check",
     "generate:frameworks": "node scripts/generate-frameworks.mjs",
+    "prepack": "node scripts/generate-frameworks.mjs",
     "derive:duotone": "node scripts/derive-duotone.mjs",
     "derive:bold": "node scripts/derive-bold.mjs",
     "derive:solid": "node scripts/derive-solid.mjs"
   },
   "main": "framework/react/index.js",
+  "types": "./framework/react/index.d.ts",
   "react-native": "framework/react-native/index.js",
   "exports": {
     ".": {
+      "types": "./framework/react/index.d.ts",
       "react-native": "./framework/react-native/index.js",
       "default": "./framework/react/index.js"
     },
     "./duotone": {
+      "types": "./framework/react/duotone.d.ts",
       "react-native": "./framework/react-native/duotone.js",
       "default": "./framework/react/duotone.js"
     },
     "./bold": {
+      "types": "./framework/react/bold.d.ts",
       "react-native": "./framework/react-native/bold.js",
       "default": "./framework/react/bold.js"
     },
     "./solid": {
+      "types": "./framework/react/solid.d.ts",
       "react-native": "./framework/react-native/solid.js",
       "default": "./framework/react/solid.js"
+    },
+    "./react/duotone/*": {
+      "types": "./dist/react/duotone/*.d.ts",
+      "default": "./dist/react/duotone/*.js"
+    },
+    "./react/bold/*": {
+      "types": "./dist/react/bold/*.d.ts",
+      "default": "./dist/react/bold/*.js"
+    },
+    "./react/solid/*": {
+      "types": "./dist/react/solid/*.d.ts",
+      "default": "./dist/react/solid/*.js"
+    },
+    "./react/*": {
+      "types": "./dist/react/icons/*.d.ts",
+      "default": "./dist/react/icons/*.js"
     },
     "./icons/*": "./icons/*",
     "./framework/*": "./framework/*",
@@ -39,6 +61,7 @@
   "sideEffects": false,
   "files": [
     "framework",
-    "icons"
+    "icons",
+    "dist"
   ]
 }
