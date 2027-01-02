@@ -63,7 +63,7 @@ standing decisions that are easy to accidentally undo. keep them unless the main
 these look like mistakes but are deliberate. do not "fix" them:
 
 - the icons badge in `README.md` stays at 63 even though the set is much larger.
-- the examples table in `README.md` stays at the original 63 icons, centered, with light/dark `<picture>` variants under `assets/readme-dark/`.
+- the examples table in `README.md` stays at the original 63 icons, centered, with light/dark `<picture>` variants under `assets/readme-dark/`. the style comparison below it shows seven of those icons in all four styles, with dark variants under `assets/readme-dark/<style>/` (line stays flat in `assets/readme-dark/`).
 
 ## workflow
 

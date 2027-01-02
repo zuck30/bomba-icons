@@ -1500,6 +1500,11 @@ code {
   color: var(--text-secondary);
 }
 
+.styles-guide {
+  max-width: 660px;
+  margin: 0 auto var(--spacing-xl);
+}
+
 /* exhibit frame, like the usage desk: a bordered panel with a tab dock on top */
 .framework-showcase {
   background: transparent;

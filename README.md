@@ -115,6 +115,73 @@ Every stroke icon in the set, rendered as plain files:
 
 </div>
 
+### Same icons, every style
+
+The table above is the default **line** style. These seven icons show the other three types side by side — **duotone** (line with a light wash), **bold** (heavier stroke) and **solid** (filled silhouettes) — with the same light/dark variants. Every icon in the set ships in all four styles; see [Picking a style](#picking-a-style) for how to load each one.
+
+<div align="center">
+
+<table align="center">
+  <tr>
+    <th align="center">icon</th>
+    <th align="center">line</th>
+    <th align="center">duotone</th>
+    <th align="center">bold</th>
+    <th align="center">solid</th>
+  </tr>
+  <tr>
+    <td align="center"><code>bag</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bag.svg"><img src="icons/bag.svg" width="30" alt="bag line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/bag.svg"><img src="icons/duotone/bag.svg" width="30" alt="bag duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/bag.svg"><img src="icons/bold/bag.svg" width="30" alt="bag bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/bag.svg"><img src="icons/solid/bag.svg" width="30" alt="bag solid"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><code>bell</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bell.svg"><img src="icons/bell.svg" width="30" alt="bell line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/bell.svg"><img src="icons/duotone/bell.svg" width="30" alt="bell duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/bell.svg"><img src="icons/bold/bell.svg" width="30" alt="bell bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/bell.svg"><img src="icons/solid/bell.svg" width="30" alt="bell solid"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><code>cloud</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/cloud.svg"><img src="icons/cloud.svg" width="30" alt="cloud line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/cloud.svg"><img src="icons/duotone/cloud.svg" width="30" alt="cloud duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/cloud.svg"><img src="icons/bold/cloud.svg" width="30" alt="cloud bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/cloud.svg"><img src="icons/solid/cloud.svg" width="30" alt="cloud solid"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><code>folder</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/folder.svg"><img src="icons/folder.svg" width="30" alt="folder line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/folder.svg"><img src="icons/duotone/folder.svg" width="30" alt="folder duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/folder.svg"><img src="icons/bold/folder.svg" width="30" alt="folder bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/folder.svg"><img src="icons/solid/folder.svg" width="30" alt="folder solid"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><code>lock</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/lock.svg"><img src="icons/lock.svg" width="30" alt="lock line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/lock.svg"><img src="icons/duotone/lock.svg" width="30" alt="lock duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/lock.svg"><img src="icons/bold/lock.svg" width="30" alt="lock bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/lock.svg"><img src="icons/solid/lock.svg" width="30" alt="lock solid"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><code>package</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/package.svg"><img src="icons/package.svg" width="30" alt="package line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/package.svg"><img src="icons/duotone/package.svg" width="30" alt="package duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/package.svg"><img src="icons/bold/package.svg" width="30" alt="package bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/package.svg"><img src="icons/solid/package.svg" width="30" alt="package solid"></picture></td>
+  </tr>
+  <tr>
+    <td align="center"><code>shield-check</code></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/shield-check.svg"><img src="icons/shield-check.svg" width="30" alt="shield-check line"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/duotone/shield-check.svg"><img src="icons/duotone/shield-check.svg" width="30" alt="shield-check duotone"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/bold/shield-check.svg"><img src="icons/bold/shield-check.svg" width="30" alt="shield-check bold"></picture></td>
+    <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme-dark/solid/shield-check.svg"><img src="icons/solid/shield-check.svg" width="30" alt="shield-check solid"></picture></td>
+  </tr>
+</table>
+
+</div>
+
 All icons are transparent SVG files with no external dependencies.
 
 ## Usage
@@ -139,6 +206,40 @@ Or inline it and tint it with `color` on a parent:
 Icons ship with `width="24"` and `height="24"` and `viewBox="0 0 24 24"`.
 
 React, React Native and Flutter ship generated bundles or helpers below. Every other frontend stack uses the plain SVG files directly — inlined, fetched, imported raw, or included by the server — because SVG is just text and the files already ship in the npm package under `icons/`. That covers plain HTML, CSS and vanilla JavaScript/TypeScript, Web Components and Lit, htmx, Alpine.js, Vue/Nuxt, Svelte/SvelteKit, Angular, SolidJS, Preact, Qwik, Astro, and server-rendered templates in PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node.
+
+### Picking a style
+
+A style is picked by import path or folder, not by a prop — the only style-specific props are duotone's `duotoneColor` and `duotoneOpacity`. Every style uses the same icon name: a PascalCase component in React and React Native (`Search`), a kebab-case file everywhere else (`search.svg`). All four styles tint with `currentColor`, so CSS `color` works the same way for each one.
+
+| Style | Raw SVG | React / Next.js | React Native |
+| --- | --- | --- | --- |
+| line (default) | `icons/<name>.svg` | `bomba-icons` | `bomba-icons` |
+| duotone | `icons/duotone/<name>.svg` | `bomba-icons/duotone` | `bomba-icons/duotone` |
+| bold | `icons/bold/<name>.svg` | `bomba-icons/bold` | `bomba-icons/bold` |
+| solid | `icons/solid/<name>.svg` | `bomba-icons/solid` | `bomba-icons/solid` |
+
+In React Native, Metro resolves the `react-native` entry in `package.json` for each subpath automatically. Because every bundle exports the same component names, alias them when you use more than one style in a file:
+
+```jsx
+import { Search as SearchLine } from 'bomba-icons';
+import { Search as SearchDuotone } from 'bomba-icons/duotone';
+import { Search as SearchBold } from 'bomba-icons/bold';
+import { Search as SearchSolid } from 'bomba-icons/solid';
+
+<SearchDuotone width={32} height={32} duotoneColor="#88CBE4" duotoneOpacity={0.22} />
+```
+
+Every other framework and language uses the plain SVG files, so swapping style is just swapping the folder segment — in an `<img>` or CSS mask, a raw import, a fetch, or a server-side include:
+
+```js
+import searchSvg from 'bomba-icons/icons/duotone/search.svg?raw';
+```
+
+```js
+const path = style === 'line' ? `icons/${name}.svg` : `icons/${style}/${name}.svg`;
+```
+
+For inline duotone SVG, override the wash from CSS with `svg [data-duo] { fill: #88CBE4; }`. In Flutter, point `SvgPicture.asset` at the style folder (see Flutter below). Two quirks are not bugs: duotone glyphs with no closed body shape stay pure line, and detail-dense solid glyphs keep the heavier bold form instead of filling into a blob, so a style occasionally renders identically to another.
 
 ### React / Next.js
 
@@ -181,9 +282,11 @@ import { Search } from 'bomba-icons';
 <Search width={32} height={32} stroke="#333" />
 ```
 
+The same subpaths pick the other styles: `bomba-icons/duotone` (which also accepts `duotoneColor` and `duotoneOpacity`), `bomba-icons/bold` and `bomba-icons/solid`. Metro resolves each one to its React Native bundle automatically.
+
 ### Flutter
 
-Icons are plain SVG files, so `flutter_svg` works directly. Copy `icons/` into your project as `assets/icons/`, declare them in `pubspec.yaml`, and tint with a color filter:
+Icons are plain SVG files, so `flutter_svg` works directly. Copy `icons/` into your project as `assets/icons/`, declare the folders you ship in `pubspec.yaml`, and tint with a color filter:
 
 ```yaml
 dependencies:
@@ -191,6 +294,9 @@ dependencies:
 flutter:
   assets:
     - assets/icons/
+    - assets/icons/duotone/
+    - assets/icons/bold/
+    - assets/icons/solid/
 ```
 
 ```dart
@@ -202,7 +308,9 @@ SvgPicture.asset(
 )
 ```
 
-Or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color.
+For another style, point the asset path at its folder — `assets/icons/duotone/search.svg`, `assets/icons/bold/search.svg` or `assets/icons/solid/search.svg` — and drop the prefix for line.
+
+Or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color. The helper loads `assets/icons/$name.svg`, so it renders line only; use `SvgPicture.asset` directly for the other styles, or extend the helper with a style parameter locally.
 
 ### Plain HTML, CSS and Vanilla JavaScript / TypeScript
 
