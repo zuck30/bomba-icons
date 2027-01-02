@@ -117,7 +117,7 @@ Every stroke icon in the set, rendered as plain files:
 
 ### Same icons, every style
 
-The table above is the default **line** style. These seven icons show the other three types side by side — **duotone** (line with a light wash), **bold** (heavier stroke) and **solid** (filled silhouettes) — with the same light/dark variants. Every icon in the set ships in all four styles; see [Picking a style](#picking-a-style) for how to load each one.
+The table above is the default **line** style. These seven icons show the other three types side by side: **duotone** (line with a light wash), **bold** (heavier stroke) and **solid** (filled silhouettes), with the same light/dark variants. Every icon in the set ships in all four styles; see [Picking a style](#picking-a-style) for how to load each one.
 
 <div align="center">
 
@@ -205,11 +205,11 @@ Or inline it and tint it with `color` on a parent:
 
 Icons ship with `width="24"` and `height="24"` and `viewBox="0 0 24 24"`.
 
-React, React Native and Flutter ship generated bundles or helpers below. Every other frontend stack uses the plain SVG files directly — inlined, fetched, imported raw, or included by the server — because SVG is just text and the files already ship in the npm package under `icons/`. That covers plain HTML, CSS and vanilla JavaScript/TypeScript, Web Components and Lit, htmx, Alpine.js, Vue/Nuxt, Svelte/SvelteKit, Angular, SolidJS, Preact, Qwik, Astro, and server-rendered templates in PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node.
+React, React Native and Flutter ship generated bundles or helpers below. Every other frontend stack uses the plain SVG files directly: inlined, fetched, imported raw, or included by the server, because SVG is just text and the files already ship in the npm package under `icons/`. That covers plain HTML, CSS and vanilla JavaScript/TypeScript, Web Components and Lit, htmx, Alpine.js, Vue/Nuxt, Svelte/SvelteKit, Angular, SolidJS, Preact, Qwik, Astro, and server-rendered templates in PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node.
 
 ### Picking a style
 
-A style is picked by import path or folder, not by a prop — the only style-specific props are duotone's `duotoneColor` and `duotoneOpacity`. Every style uses the same icon name: a PascalCase component in React and React Native (`Search`), a kebab-case file everywhere else (`search.svg`). All four styles tint with `currentColor`, so CSS `color` works the same way for each one.
+A style is picked by import path or folder, not by a prop. The only style-specific props are duotone's `duotoneColor` and `duotoneOpacity`. Every style uses the same icon name: a PascalCase component in React and React Native (`Search`), a kebab-case file everywhere else (`search.svg`). All four styles tint with `currentColor`, so CSS `color` works the same way for each one.
 
 | Style | Raw SVG | React / Next.js | React Native |
 | --- | --- | --- | --- |
@@ -229,7 +229,7 @@ import { Search as SearchSolid } from 'bomba-icons/solid';
 <SearchDuotone width={32} height={32} duotoneColor="#88CBE4" duotoneOpacity={0.22} />
 ```
 
-Every other framework and language uses the plain SVG files, so swapping style is just swapping the folder segment — in an `<img>` or CSS mask, a raw import, a fetch, or a server-side include:
+Every other framework and language uses the plain SVG files, so swapping style is just swapping the folder segment (in an `<img>` or CSS mask, a raw import, a fetch, or a server-side include):
 
 ```js
 import searchSvg from 'bomba-icons/icons/duotone/search.svg?raw';
@@ -256,7 +256,7 @@ import { Search, ArrowRight } from 'bomba-icons';
 <ArrowRight className="icon" />
 ```
 
-Props spread onto the underlying SVG, so `width`, `height`, `className` and `style` all work. Tint with CSS `color`, since icons use `currentColor`. If you would rather not install from npm, copy `framework/react/index.js` into your project wholesale — it is one self-contained file with one component per icon (2260 at last count).
+Props spread onto the underlying SVG, so `width`, `height`, `className` and `style` all work. Tint with CSS `color`, since icons use `currentColor`. If you would rather not install from npm, copy `framework/react/index.js` into your project wholesale: it is one self-contained file with one component per icon (2260 at last count).
 
 For the duotone style, import from the `duotone` subpath. Duotone components also accept `duotoneColor` (defaults to `currentColor`) and `duotoneOpacity` (defaults to `0.18`):
 
@@ -308,7 +308,7 @@ SvgPicture.asset(
 )
 ```
 
-For another style, point the asset path at its folder — `assets/icons/duotone/search.svg`, `assets/icons/bold/search.svg` or `assets/icons/solid/search.svg` — and drop the prefix for line.
+For another style, point the asset path at its folder: `assets/icons/duotone/search.svg`, `assets/icons/bold/search.svg` or `assets/icons/solid/search.svg`, and drop the prefix for line.
 
 Or copy `framework/flutter/bomba_icons.dart` into your project and use the `BombaIcon` widget, which wraps the same call and defaults to the ambient icon theme color. The helper loads `assets/icons/$name.svg`, so it renders line only; use `SvgPicture.asset` directly for the other styles, or extend the helper with a style parameter locally.
 
@@ -363,7 +363,7 @@ In Lit, a `<bomba-icon>` tag works as-is inside a template, or return the inline
 
 ### HTMX
 
-You need no icon JavaScript with htmx at all: the server returns a small HTML fragment containing the inline SVG, and htmx swaps it in. Any backend can serve that fragment — read the SVG file and return it as `text/html`, or include it from a template (see Server-Rendered Templates below).
+You need no icon JavaScript with htmx at all: the server returns a small HTML fragment containing the inline SVG, and htmx swaps it in. Any backend can serve that fragment: read the SVG file and return it as `text/html`, or include it from a template (see Server-Rendered Templates below).
 
 Load one on page load:
 
@@ -432,7 +432,7 @@ Pasting the inline SVG straight into a `.svelte` file works too, with `export le
 
 ### Angular
 
-Paste the inline SVG into a component template — Angular templates accept SVG elements and attributes natively:
+Paste the inline SVG into a component template. Angular templates accept SVG elements and attributes natively:
 
 ```ts
 import { Component } from '@angular/core';
@@ -481,7 +481,7 @@ React, Vue and Svelte islands inside Astro can use their own patterns above.
 
 ### Server-Rendered Templates
 
-Any backend that can read or include a text file can return the inline SVG — PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node templating all work the same way. Make one partial or helper per icon name, include the file, and tint the result with CSS `color`. Typical includes:
+Any backend that can read or include a text file can return the inline SVG: PHP, Python, Ruby, Go, Elixir, Java, ASP.NET and Node templating all work the same way. Make one partial or helper per icon name, include the file, and tint the result with CSS `color`. Typical includes:
 
 | Backend | Inline include |
 | --- | --- |

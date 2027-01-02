@@ -164,7 +164,7 @@ description: hand-drawn stroke icons for front-end engineers with good taste in 
       <p class="framework-lede">one set of plain svg files, a snippet for every stack. react and react native ship generated bundles; everywhere else, inline the svg, import it raw, or let your server include the file.</p>
       <div class="framework-panel-body styles-guide">
         <h4>using a different style</h4>
-        <p>a style is picked by import path or folder, not by a prop — the only style props are duotone's <code>duotoneColor</code> and <code>duotoneOpacity</code>. every style uses the same name: <code>Search</code> in react and react native, <code>search.svg</code> everywhere else, and all four tint with <code>currentcolor</code>. line is the default (<code>icons/&lt;name&gt;.svg</code>, <code>bomba-icons</code>), duotone adds a light wash at <code>icons/duotone/</code> or <code>bomba-icons/duotone</code>, bold uses the heavier stroke at <code>icons/bold/</code> or <code>bomba-icons/bold</code>, and solid uses filled silhouettes at <code>icons/solid/</code> or <code>bomba-icons/solid</code>. in react native, metro resolves each subpath to its bundle automatically.</p>
+        <p>a style is picked by import path or folder, not by a prop. the only style props are duotone's <code>duotoneColor</code> and <code>duotoneOpacity</code>. every style uses the same name: <code>Search</code> in react and react native, <code>search.svg</code> everywhere else, and all four tint with <code>currentcolor</code>. line is the default (<code>icons/&lt;name&gt;.svg</code>, <code>bomba-icons</code>), duotone adds a light wash at <code>icons/duotone/</code> or <code>bomba-icons/duotone</code>, bold uses the heavier stroke at <code>icons/bold/</code> or <code>bomba-icons/bold</code>, and solid uses filled silhouettes at <code>icons/solid/</code> or <code>bomba-icons/solid</code>. in react native, metro resolves each subpath to its bundle automatically.</p>
         <div class="snippet">
           <pre><code>import { Search as SearchLine } from 'bomba-icons';
 import { Search as SearchDuotone } from 'bomba-icons/duotone';
@@ -174,7 +174,7 @@ import { Search as SearchSolid } from 'bomba-icons/solid';
 &lt;SearchDuotone width={32} duotoneColor="#6DBBE8" /&gt;</code></pre>
           <button class="btn btn-outline snippet-copy" type="button" data-copy-snippet>copy</button>
         </div>
-        <p>everywhere else — vue, svelte, astro, vanilla js, server templates — swap the folder segment and the snippet below stays the same. build the path from a variable to switch styles at runtime. in flutter, point <code>SvgPicture.asset</code> at the style folder, e.g. <code>assets/icons/solid/search.svg</code>; the <code>BombaIcon</code> helper loads the line folder only, so use <code>SvgPicture.asset</code> directly for the other styles.</p>
+        <p>everywhere else (vue, svelte, astro, vanilla js, server templates) swap the folder segment and the snippet below stays the same. build the path from a variable to switch styles at runtime. in flutter, point <code>SvgPicture.asset</code> at the style folder, e.g. <code>assets/icons/solid/search.svg</code>; the <code>BombaIcon</code> helper loads the line folder only, so use <code>SvgPicture.asset</code> directly for the other styles.</p>
         <div class="snippet">
           <pre><code>import searchSvg from 'bomba-icons/icons/duotone/search.svg?raw';
 
@@ -246,7 +246,7 @@ const path = style === 'line'
           <article class="framework-panel" id="framework-panel-flutter" role="tabpanel" data-framework-panel="flutter" aria-labelledby="framework-tab-flutter" hidden>
             <div class="framework-panel-body">
               <h4>flutter</h4>
-              <p>icons are plain svg files. copy <code>icons/</code> into your project as <code>assets/icons/</code>, declare each style folder you ship, tint with a color filter, or copy in the <code>BombaIcon</code> helper from <code>framework/flutter/</code>. the helper loads <code>assets/icons/$name.svg</code>, so it renders line only — for duotone, bold or solid, point <code>SvgPicture.asset</code> at that style's folder (for example <code>assets/icons/duotone/search.svg</code>), or extend the helper locally.</p>
+              <p>icons are plain svg files. copy <code>icons/</code> into your project as <code>assets/icons/</code>, declare each style folder you ship, tint with a color filter, or copy in the <code>BombaIcon</code> helper from <code>framework/flutter/</code>. the helper loads <code>assets/icons/$name.svg</code>, so it renders line only: for duotone, bold or solid, point <code>SvgPicture.asset</code> at that style's folder (for example <code>assets/icons/duotone/search.svg</code>), or extend the helper locally.</p>
               <div class="snippet">
                 <pre><code>dependencies:
   flutter_svg:

@@ -1578,7 +1578,7 @@ code {
   }
 }
 
-/* desk image on the left (static), doc words on the right — only the right side changes */
+/* desk image on the left (static), doc words on the right; only the right side changes */
 .framework-stage {
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);

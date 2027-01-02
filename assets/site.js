@@ -1,4 +1,4 @@
-/* bomba icons — showcase site interactions (no dependencies) */
+/* bomba icons: showcase site interactions (no dependencies) */
 (function () {
   'use strict';
 
@@ -733,7 +733,7 @@
       if (!code) return;
       copyText(code.textContent.trim()).then(function (ok) {
         if (ok) { toast('copied snippet'); flashCopied(btn, 'copied'); }
-        else toast('copy failed — select the code and copy manually');
+        else toast('copy failed: select the code and copy manually');
       });
     });
   });
